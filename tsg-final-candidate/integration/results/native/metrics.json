@@ -1,0 +1,168 @@
+{
+  "benchmark": [
+    {
+      "adaptive": false,
+      "gpu_median_ms": 3.45900011062622,
+      "gpu_p95_ms": 4.09100008010864,
+      "levels": [
+        36,
+        0,
+        0
+      ],
+      "render_cpu_median_ms": 0.140000000596046,
+      "select_median_us": 0.0,
+      "triangles": 9664262,
+      "wall_median_ms": 16.665,
+      "wall_p95_ms": 17.452
+    },
+    {
+      "adaptive": true,
+      "gpu_median_ms": 1.91400003433228,
+      "gpu_p95_ms": 2.4449999332428,
+      "levels": [
+        0,
+        0,
+        36
+      ],
+      "render_cpu_median_ms": 0.136000007390976,
+      "select_median_us": 184.0,
+      "triangles": 5304482,
+      "wall_median_ms": 16.637,
+      "wall_p95_ms": 17.398
+    },
+    {
+      "adaptive": true,
+      "gpu_median_ms": 1.64100003242493,
+      "gpu_p95_ms": 1.74800002574921,
+      "levels": [
+        0,
+        0,
+        36
+      ],
+      "render_cpu_median_ms": 0.136000007390976,
+      "select_median_us": 162.0,
+      "triangles": 5304482,
+      "wall_median_ms": 16.63,
+      "wall_p95_ms": 17.235
+    },
+    {
+      "adaptive": false,
+      "gpu_median_ms": 3.90100002288818,
+      "gpu_p95_ms": 5.20300006866455,
+      "levels": [
+        36,
+        0,
+        0
+      ],
+      "render_cpu_median_ms": 0.136999994516373,
+      "select_median_us": 0.0,
+      "triangles": 9664262,
+      "wall_median_ms": 16.633,
+      "wall_p95_ms": 17.305
+    }
+  ],
+  "stages": [
+    {
+      "levels": [
+        0,
+        0,
+        0
+      ],
+      "stage": "stage-18",
+      "trees": 3,
+      "wall_load_capture_ms": 644.818
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "stage-36",
+      "trees": 3,
+      "wall_load_capture_ms": 119.959
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "stage-52",
+      "trees": 3,
+      "wall_load_capture_ms": 241.417
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "stage-96",
+      "trees": 3,
+      "wall_load_capture_ms": 318.224
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "stage-200",
+      "trees": 3,
+      "wall_load_capture_ms": 316.327
+    }
+  ],
+  "transitions": [
+    {
+      "distance": 21.0,
+      "fov": 45.0,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 0.911111111111111
+    },
+    {
+      "distance": 150.0,
+      "fov": 45.0,
+      "levels": [
+        0,
+        3,
+        0
+      ],
+      "wind_time": 1.042493
+    },
+    {
+      "distance": 500.0,
+      "fov": 45.0,
+      "levels": [
+        0,
+        0,
+        3
+      ],
+      "wind_time": 1.177731
+    },
+    {
+      "distance": 500.0,
+      "fov": 3.5,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 1.31189966666667
+    },
+    {
+      "distance": 21.0,
+      "fov": 45.0,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 1.445233
+    }
+  ]
+}

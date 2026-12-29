@@ -1,0 +1,135 @@
+{
+  "groups": 1136,
+  "leaves": 9521,
+  "full_triangles": 161857,
+  "full_vertices": 142815,
+  "original_hash": "b93e529199dc9053fe15f7bb4ee00062211b2e174fea6973e9818b5b19297983",
+  "cases": [
+    {
+      "name": "near",
+      "distance": 14,
+      "fov": 45,
+      "levels": [
+        1136,
+        0,
+        0
+      ],
+      "leaf_levels": [
+        9521,
+        0,
+        0
+      ],
+      "max_px": 69.3198039573235,
+      "min_px": 27.716063555725423,
+      "triangles": 161857,
+      "vertices": 142815,
+      "select_ms": 0.9333330672234297,
+      "assemble_ms": 0.24154200218617916
+    },
+    {
+      "name": "mid",
+      "distance": 110,
+      "fov": 45,
+      "levels": [
+        0,
+        1136,
+        0
+      ],
+      "leaf_levels": [
+        0,
+        9521,
+        0
+      ],
+      "max_px": 5.116880857523388,
+      "min_px": 3.3942506667327366,
+      "triangles": 85689,
+      "vertices": 85689,
+      "select_ms": 1.210167072713375,
+      "assemble_ms": 46.03620804846287
+    },
+    {
+      "name": "far",
+      "distance": 350,
+      "fov": 45,
+      "levels": [
+        0,
+        0,
+        1136
+      ],
+      "leaf_levels": [
+        0,
+        0,
+        9521
+      ],
+      "max_px": 1.5607926873649516,
+      "min_px": 1.0457620326253538,
+      "triangles": 19042,
+      "vertices": 38084,
+      "select_ms": 1.1884579434990883,
+      "assemble_ms": 20.671417005360126
+    },
+    {
+      "name": "telephoto",
+      "distance": 350,
+      "fov": 5,
+      "levels": [
+        1136,
+        0,
+        0
+      ],
+      "leaf_levels": [
+        9521,
+        0,
+        0
+      ],
+      "max_px": 14.807319652430618,
+      "min_px": 9.921197621448387,
+      "triangles": 161857,
+      "vertices": 142815,
+      "select_ms": 1.227624947205186,
+      "assemble_ms": 0.3037499263882637
+    },
+    {
+      "name": "far_reverse",
+      "distance": 350,
+      "fov": 45,
+      "levels": [
+        0,
+        0,
+        1136
+      ],
+      "leaf_levels": [
+        0,
+        0,
+        9521
+      ],
+      "max_px": 1.569364719852896,
+      "min_px": 1.0448003105538206,
+      "triangles": 19042,
+      "vertices": 38084,
+      "select_ms": 1.1906248982995749,
+      "assemble_ms": 21.08166692778468
+    },
+    {
+      "name": "near_return",
+      "distance": 14,
+      "fov": 45,
+      "levels": [
+        1136,
+        0,
+        0
+      ],
+      "leaf_levels": [
+        9521,
+        0,
+        0
+      ],
+      "max_px": 69.3198039573235,
+      "min_px": 27.716063555725423,
+      "triangles": 161857,
+      "vertices": 142815,
+      "select_ms": 1.1742920614778996,
+      "assemble_ms": 0.2888748422265053
+    }
+  ]
+}

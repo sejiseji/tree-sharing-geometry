@@ -1,0 +1,33 @@
+# Reproduction / 再現方法
+
+This candidate preserves the study directory layout, source, finite inputs, and selected original results. Use a **disposable copy** because the reproduction scripts overwrite generated files. The numerical verification uses Python 3.14, Rust/Cargo 1.101, and Lean 4.19.0; Blender 4.3.2 and Godot 4.8 (Metal Forward Mobile) were used for the integrated demo on arm64 macOS (M4 Pro).
+
+## Core numerical checks
+
+```sh
+python3 reproduce-core.py
+```
+
+Rust crates have no external dependency download requirement. The script checks seven crates in debug and release (48 named unit tests per build, plus repeats in chapter-level checks), all 14 Lean files (116 named theorem/lemma statements), independently decodes nine organ-array fixtures, checks NES allocations, growth grants, finite depth-layer cases, transport, and the coupled history. Lean proves finite statements; the model, Rust code and renderer are not claimed to be fully formally verified.
+
+## Native demo
+
+Put Blender and Godot in PATH, or set `BLENDER` and `GODOT` to their executable paths.
+
+```sh
+python3 reproduce-demo.py --test
+```
+
+Without `--test`, the script generates GLBs only; open `tsg-final-candidate/integration/game/project.godot` in Godot to interact. The bundled saved meshes and the regenerated radial/pruning/coupled geometry are enough for the lab. Meshes are generated rather than committed as large duplicate GLBs. The demo includes no source game, audio or external content. The same input state/triangles/diagnostic counts are checked across native repeats; video frames need not match byte-for-byte (wind clock and renderer timing).
+
+## Historical experiments
+
+Individual README/NOTES describe the inputs, command sequence and limitations. The preserved Blender originals and saved NES models are the authoritative fixtures; generating new meshes from the seed is not a guarantee of exact equality to those stored references. Older visual comparisons are preserved as evidence; the top-level commands do not regenerate every historical render. DLFS raw RGB files are in each matching `results-approx*/raw.zip`; extract in that directory before running the chapter's NumPy analysis. These optional high-volume analyses are not required by the core or demo script.
+
+The repository copies exclude third-party papers, private game assets unrelated to this research, build caches, original logs, and large generated GLBs. The 16 saved Blender files were reopened and checked for linked images/libraries/audio/text blocks; personal home-directory metadata was replaced without changing geometry arrays, and 73 PNG outputs had only private-path text chunks removed. Older audit references to whole-file SHA-256 values are historical source values, not necessarily hashes of redacted copies. No image pixel content was changed by this metadata redaction.
+
+## 日本語
+
+`reproduce-core.py` は有限モデルの数値再現、`reproduce-demo.py --test` はBlenderの保存原本から統合Godot検証台を生成して実描画します。旧試作のすべてのレンダーを再生成する手順ではありません。計算の一致と画面のピクセル一致、観測時間と全フレーム時間を分けて読みます。別OS・異なるGPUの再現性は未確認です。
+
+配布用コピーのライセンスは未確定です。公開判断前に権利者・ライセンスを確定し、外部公開後に匿名取得でマニフェストを再確認する必要があります。

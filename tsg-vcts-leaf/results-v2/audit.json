@@ -1,0 +1,22 @@
+{
+  "projection_cases": 120000,
+  "max_measured_to_upper_bound": 0.9663837239673528,
+  "wind_cases": 40000,
+  "wind_extent_bound_m": 0.279,
+  "wind_displacement_lipschitz_upper_bound": 0.19962103092973754,
+  "max_measured_wind_distance_ratio": 1.075321773501888,
+  "phase_image_diff": {
+    "pixels": 105429,
+    "total": 921600,
+    "mae": 4.849784,
+    "max": 210,
+    "psnr": 20.999
+  },
+  "phase_times": [
+    4.63746233333332,
+    4.74444444444443,
+    4.83663194805194,
+    4.9137041111111,
+    4.99894822222221
+  ]
+}

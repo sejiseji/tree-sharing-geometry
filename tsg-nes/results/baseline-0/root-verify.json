@@ -1,0 +1,21 @@
+{
+  "organs": 525,
+  "seams": 9,
+  "socket_count": 516,
+  "max_socket_gap_m": 2.6656007498500226e-07,
+  "max_nonstock_z_m": -0.03401535004377365,
+  "max_measured_radius_rise_m": 0,
+  "minimum_z_m": -1.9238812923431396,
+  "max_horizontal_radius_m": 3.7206962240165584,
+  "descending_count": 6,
+  "descending_from_lateral": 4,
+  "root_sha": "161863a218edd09b07786042e1f82ceaf629e3b59ecf18ff1c8ff50158b769ea",
+  "old_wood_sha": "1c3693aab8540b68d61b4e01e61ccf00a2379db36f3eacb6c4ef6531255d0a2e",
+  "old_leaf_sha": "d72fff297aa39592b17510e622645b7c12f7af7aaef35f1f6182f8efc4ecd3c0",
+  "negative_cases": {
+    "detached": "detached socket",
+    "wrong_parent": "parent order or slot",
+    "old_seam_shift": "old ring seam mismatch",
+    "cross_organ": "cross organ"
+  }
+}

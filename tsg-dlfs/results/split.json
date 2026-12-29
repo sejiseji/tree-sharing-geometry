@@ -1,0 +1,11 @@
+{
+  "cut_y": -0.5683851679166158,
+  "cut_godot_z": 0.5683851679166158,
+  "full_triangles": 161857,
+  "front_triangles": 50916,
+  "rear_triangles": 115485,
+  "split_triangles": 2272,
+  "front_vertices": 45704,
+  "rear_vertices": 102619,
+  "old_leaf_sha": "b93e529199dc9053fe15f7bb4ee00062211b2e174fea6973e9818b5b19297983"
+}

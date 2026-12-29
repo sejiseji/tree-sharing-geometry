@@ -1,0 +1,71 @@
+{
+  "bake": {
+    "crop_bytes": 2281220,
+    "prepare_ms_wall": 25.482,
+    "rect": [
+      193,
+      76,
+      683,
+      835
+    ]
+  },
+  "bake_without_wood": {
+    "crop_bytes": 1669252,
+    "prepare_ms_wall": 63.101,
+    "rect": [
+      193,
+      76,
+      683,
+      611
+    ]
+  },
+  "cache_contract_checks": true,
+  "rebake": {
+    "crop_bytes": 2281220,
+    "prepare_ms_wall": 26.227,
+    "rect": [
+      193,
+      76,
+      683,
+      835
+    ]
+  },
+  "runs": [
+    {
+      "cpu_median_ms": 0.159999996423721,
+      "gpu_median_ms": 0.935000002384186,
+      "gpu_p95_ms": 1.13399994373322,
+      "name": "direct0",
+      "triangles": 294657,
+      "wall_median_ms": 16.691,
+      "wall_p95_ms": 17.557
+    },
+    {
+      "cpu_median_ms": 0.131999999284744,
+      "gpu_median_ms": 0.59799998998642,
+      "gpu_p95_ms": 0.830999970436096,
+      "name": "proxy1",
+      "triangles": 183718,
+      "wall_median_ms": 16.648,
+      "wall_p95_ms": 18.327
+    },
+    {
+      "cpu_median_ms": 0.122000001370907,
+      "gpu_median_ms": 0.423000007867813,
+      "gpu_p95_ms": 0.718999981880188,
+      "name": "proxy2",
+      "triangles": 183718,
+      "wall_median_ms": 16.425,
+      "wall_p95_ms": 17.348
+    },
+    {
+      "cpu_median_ms": 0.14300000667572,
+      "gpu_median_ms": 0.804000020027161,
+      "gpu_p95_ms": 1.06400001049042,
+      "name": "direct3",
+      "triangles": 294657,
+      "wall_median_ms": 16.66,
+      "wall_p95_ms": 17.599
+    }
+  ]
+}

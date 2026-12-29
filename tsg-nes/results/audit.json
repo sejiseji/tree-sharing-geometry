@@ -1,0 +1,13 @@
+{
+  "allocation_cases": 5000,
+  "snapshot_cases": 400,
+  "changed_columns": 595,
+  "total_columns": 55524,
+  "changed_soil_cells": 396,
+  "total_soil_cells": 67458,
+  "negative_cases": [
+    "vertical downstream dependency",
+    "same demand distinct support",
+    "integer indivisible symmetry"
+  ]
+}

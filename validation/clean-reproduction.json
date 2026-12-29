@@ -1,0 +1,22 @@
+{
+  "core": "PASS",
+  "native": "PASS integration",
+  "exact_reproduced_files": [
+    "tsg-final-candidate/integration/results/coupled-normal.json",
+    "tsg-final-candidate/integration/results/coupled-dry.json",
+    "tsg-final-candidate/integration/results/coupled-geometry-audit.json",
+    "tsg-final-candidate/forest_dynamic/timeline.json",
+    "tsg-growth-history/results/grants.csv"
+  ],
+  "stage_states_match": true,
+  "forest_diagnostic_counts_match": true,
+  "triangle_counts_match": true,
+  "lean_files": 14,
+  "named_theorems": 116,
+  "rust_crates": 7,
+  "named_tests_per_build": 48,
+  "blender_files_reopened": 16,
+  "private_path_png_metadata_removed": 73,
+  "images_byte_match_required": false,
+  "anonymous_public_retrieval": "not yet published"
+}

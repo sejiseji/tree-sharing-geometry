@@ -1,0 +1,303 @@
+[
+  {
+    "tick": 18,
+    "changed_payloads": 30165,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 1070,
+        "faces": 936
+      },
+      "(0, 'root')": {
+        "vertices": 3418,
+        "faces": 3002
+      },
+      "(0, 'leaf')": {
+        "vertices": 0,
+        "faces": 0
+      },
+      "(1, 'wood')": {
+        "vertices": 1048,
+        "faces": 914
+      },
+      "(1, 'root')": {
+        "vertices": 1011,
+        "faces": 871
+      },
+      "(1, 'leaf')": {
+        "vertices": 0,
+        "faces": 0
+      },
+      "(2, 'wood')": {
+        "vertices": 1116,
+        "faces": 967
+      },
+      "(2, 'root')": {
+        "vertices": 4386,
+        "faces": 3850
+      },
+      "(2, 'leaf')": {
+        "vertices": 0,
+        "faces": 0
+      }
+    }
+  },
+  {
+    "tick": 36,
+    "changed_payloads": 5187,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 19101,
+        "faces": 17112
+      },
+      "(0, 'root')": {
+        "vertices": 15386,
+        "faces": 13748
+      },
+      "(0, 'leaf')": {
+        "vertices": 14925,
+        "faces": 8955
+      },
+      "(1, 'wood')": {
+        "vertices": 18517,
+        "faces": 16570
+      },
+      "(1, 'root')": {
+        "vertices": 1011,
+        "faces": 871
+      },
+      "(1, 'leaf')": {
+        "vertices": 11400,
+        "faces": 6840
+      },
+      "(2, 'wood')": {
+        "vertices": 19209,
+        "faces": 17231
+      },
+      "(2, 'root')": {
+        "vertices": 20762,
+        "faces": 18638
+      },
+      "(2, 'leaf')": {
+        "vertices": 15540,
+        "faces": 9324
+      }
+    }
+  },
+  {
+    "tick": 52,
+    "changed_payloads": 17756,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 57047,
+        "faces": 52265
+      },
+      "(0, 'root')": {
+        "vertices": 26912,
+        "faces": 24200
+      },
+      "(0, 'leaf')": {
+        "vertices": 82095,
+        "faces": 49257
+      },
+      "(1, 'wood')": {
+        "vertices": 50208,
+        "faces": 45740
+      },
+      "(1, 'root')": {
+        "vertices": 4114,
+        "faces": 3606
+      },
+      "(1, 'leaf')": {
+        "vertices": 52710,
+        "faces": 31626
+      },
+      "(2, 'wood')": {
+        "vertices": 55054,
+        "faces": 50452
+      },
+      "(2, 'root')": {
+        "vertices": 32328,
+        "faces": 29358
+      },
+      "(2, 'leaf')": {
+        "vertices": 82335,
+        "faces": 49401
+      }
+    }
+  },
+  {
+    "tick": 72,
+    "changed_payloads": 14471,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 68120,
+        "faces": 63086
+      },
+      "(0, 'root')": {
+        "vertices": 33030,
+        "faces": 29940
+      },
+      "(0, 'leaf')": {
+        "vertices": 124605,
+        "faces": 74763
+      },
+      "(1, 'wood')": {
+        "vertices": 63679,
+        "faces": 58715
+      },
+      "(1, 'root')": {
+        "vertices": 20000,
+        "faces": 17936
+      },
+      "(1, 'leaf')": {
+        "vertices": 85410,
+        "faces": 51246
+      },
+      "(2, 'wood')": {
+        "vertices": 66357,
+        "faces": 61461
+      },
+      "(2, 'root')": {
+        "vertices": 32712,
+        "faces": 29742
+      },
+      "(2, 'leaf')": {
+        "vertices": 123480,
+        "faces": 74088
+      }
+    }
+  },
+  {
+    "tick": 96,
+    "changed_payloads": 4443,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 69255,
+        "faces": 64215
+      },
+      "(0, 'root')": {
+        "vertices": 35024,
+        "faces": 31826
+      },
+      "(0, 'leaf')": {
+        "vertices": 129345,
+        "faces": 77607
+      },
+      "(1, 'wood')": {
+        "vertices": 67536,
+        "faces": 62542
+      },
+      "(1, 'root')": {
+        "vertices": 32912,
+        "faces": 29876
+      },
+      "(1, 'leaf')": {
+        "vertices": 98655,
+        "faces": 59193
+      },
+      "(2, 'wood')": {
+        "vertices": 67312,
+        "faces": 62416
+      },
+      "(2, 'root')": {
+        "vertices": 32712,
+        "faces": 29742
+      },
+      "(2, 'leaf')": {
+        "vertices": 128385,
+        "faces": 77031
+      }
+    }
+  },
+  {
+    "tick": 150,
+    "changed_payloads": 1385,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 69390,
+        "faces": 64350
+      },
+      "(0, 'root')": {
+        "vertices": 35032,
+        "faces": 31834
+      },
+      "(0, 'leaf')": {
+        "vertices": 130185,
+        "faces": 78111
+      },
+      "(1, 'wood')": {
+        "vertices": 68726,
+        "faces": 63723
+      },
+      "(1, 'root')": {
+        "vertices": 33584,
+        "faces": 30536
+      },
+      "(1, 'leaf')": {
+        "vertices": 103335,
+        "faces": 62001
+      },
+      "(2, 'wood')": {
+        "vertices": 67392,
+        "faces": 62496
+      },
+      "(2, 'root')": {
+        "vertices": 32712,
+        "faces": 29742
+      },
+      "(2, 'leaf')": {
+        "vertices": 128985,
+        "faces": 77391
+      }
+    }
+  },
+  {
+    "tick": 200,
+    "changed_payloads": 168,
+    "all_organs": 30165,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 69390,
+        "faces": 64350
+      },
+      "(0, 'root')": {
+        "vertices": 35032,
+        "faces": 31834
+      },
+      "(0, 'leaf')": {
+        "vertices": 130185,
+        "faces": 78111
+      },
+      "(1, 'wood')": {
+        "vertices": 68881,
+        "faces": 63878
+      },
+      "(1, 'root')": {
+        "vertices": 33584,
+        "faces": 30536
+      },
+      "(1, 'leaf')": {
+        "vertices": 104145,
+        "faces": 62487
+      },
+      "(2, 'wood')": {
+        "vertices": 67392,
+        "faces": 62496
+      },
+      "(2, 'root')": {
+        "vertices": 32712,
+        "faces": 29742
+      },
+      "(2, 'leaf')": {
+        "vertices": 128985,
+        "faces": 77391
+      }
+    }
+  }
+]

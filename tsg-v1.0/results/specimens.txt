@@ -1,0 +1,3 @@
+cherry: 151 occurrence sections incl collar; 32 reachable records
+pine: 260 occurrence sections incl collar; 44 reachable records
+willow: 235 occurrence sections incl collar; 48 reachable records

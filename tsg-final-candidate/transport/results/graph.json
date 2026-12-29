@@ -1,0 +1,127 @@
+{
+  "source_count": 30165,
+  "groups": [
+    {
+      "tree": 0,
+      "node": "root",
+      "role_counts": {
+        "root": 525
+      }
+    },
+    {
+      "tree": 0,
+      "node": "trunk",
+      "role_counts": {
+        "wood": 1
+      }
+    },
+    {
+      "tree": 0,
+      "node": "crown",
+      "role_counts": {
+        "wood": 1494,
+        "leaf": 8679
+      }
+    },
+    {
+      "tree": 1,
+      "node": "root",
+      "role_counts": {
+        "root": 500
+      }
+    },
+    {
+      "tree": 1,
+      "node": "trunk",
+      "role_counts": {
+        "wood": 1
+      }
+    },
+    {
+      "tree": 1,
+      "node": "crown",
+      "role_counts": {
+        "wood": 1486,
+        "leaf": 6943
+      }
+    },
+    {
+      "tree": 2,
+      "node": "root",
+      "role_counts": {
+        "root": 487
+      }
+    },
+    {
+      "tree": 2,
+      "node": "trunk",
+      "role_counts": {
+        "wood": 1
+      }
+    },
+    {
+      "tree": 2,
+      "node": "crown",
+      "role_counts": {
+        "wood": 1449,
+        "leaf": 8599
+      }
+    }
+  ],
+  "contracted_edges": [
+    {
+      "tree": 0,
+      "from": "crown",
+      "to": "root",
+      "count": 8
+    },
+    {
+      "tree": 0,
+      "from": "trunk",
+      "to": "crown",
+      "count": 24
+    },
+    {
+      "tree": 0,
+      "from": "trunk",
+      "to": "root",
+      "count": 1
+    },
+    {
+      "tree": 1,
+      "from": "crown",
+      "to": "root",
+      "count": 8
+    },
+    {
+      "tree": 1,
+      "from": "trunk",
+      "to": "crown",
+      "count": 23
+    },
+    {
+      "tree": 1,
+      "from": "trunk",
+      "to": "root",
+      "count": 1
+    },
+    {
+      "tree": 2,
+      "from": "crown",
+      "to": "root",
+      "count": 8
+    },
+    {
+      "tree": 2,
+      "from": "trunk",
+      "to": "crown",
+      "count": 22
+    },
+    {
+      "tree": 2,
+      "from": "trunk",
+      "to": "root",
+      "count": 1
+    }
+  ]
+}

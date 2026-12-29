@@ -1,0 +1,332 @@
+{
+  "d14_bake": {
+    "crop_bytes": 30152720,
+    "prepare_ms_wall": 344.51,
+    "rect": [
+      576,
+      228,
+      2054,
+      1835
+    ]
+  },
+  "d50_bake": {
+    "crop_bytes": 2283528,
+    "prepare_ms_wall": 108.177,
+    "rect": [
+      1201,
+      1101,
+      563,
+      507
+    ]
+  },
+  "samples": [
+    {
+      "distance": 14.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d14-0",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.01,
+      "dy": 0.0,
+      "label": "d14-1",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.025,
+      "dy": 0.0,
+      "label": "d14-2",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.05,
+      "dy": 0.0,
+      "label": "d14-3",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.1,
+      "dy": 0.0,
+      "label": "d14-4",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.2,
+      "dy": 0.0,
+      "label": "d14-5",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.4,
+      "dy": 0.0,
+      "label": "d14-6",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.65,
+      "dy": 0.0,
+      "label": "d14-7",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.4,
+      "dy": 0.0,
+      "label": "d14-8",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.2,
+      "dy": 0.0,
+      "label": "d14-9",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.1,
+      "dy": 0.0,
+      "label": "d14-10",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.05,
+      "dy": 0.0,
+      "label": "d14-11",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.025,
+      "dy": 0.0,
+      "label": "d14-12",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.01,
+      "dy": 0.0,
+      "label": "d14-13",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d14-14",
+      "type": "path"
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.03,
+      "dy": 0.0,
+      "label": "d14-15",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.0,
+      "dy": 0.03,
+      "label": "d14-16",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.021,
+      "dy": 0.021,
+      "label": "d14-17",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.04,
+      "dy": -0.02,
+      "label": "d14-18",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.06,
+      "dy": 0.04,
+      "label": "d14-19",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.12,
+      "dy": 0.08,
+      "label": "d14-20",
+      "type": "held"
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.2,
+      "dy": -0.12,
+      "label": "d14-21",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d50-0",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.01,
+      "dy": 0.0,
+      "label": "d50-1",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.025,
+      "dy": 0.0,
+      "label": "d50-2",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.05,
+      "dy": 0.0,
+      "label": "d50-3",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.1,
+      "dy": 0.0,
+      "label": "d50-4",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.2,
+      "dy": 0.0,
+      "label": "d50-5",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.4,
+      "dy": 0.0,
+      "label": "d50-6",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.65,
+      "dy": 0.0,
+      "label": "d50-7",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.4,
+      "dy": 0.0,
+      "label": "d50-8",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.2,
+      "dy": 0.0,
+      "label": "d50-9",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.1,
+      "dy": 0.0,
+      "label": "d50-10",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.05,
+      "dy": 0.0,
+      "label": "d50-11",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.025,
+      "dy": 0.0,
+      "label": "d50-12",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.01,
+      "dy": 0.0,
+      "label": "d50-13",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d50-14",
+      "type": "path"
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.03,
+      "dy": 0.0,
+      "label": "d50-15",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.0,
+      "dy": 0.03,
+      "label": "d50-16",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.021,
+      "dy": 0.021,
+      "label": "d50-17",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.04,
+      "dy": -0.02,
+      "label": "d50-18",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.06,
+      "dy": 0.04,
+      "label": "d50-19",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.12,
+      "dy": 0.08,
+      "label": "d50-20",
+      "type": "held"
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.2,
+      "dy": -0.12,
+      "label": "d50-21",
+      "type": "held"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+extends Node3D
+const SIZE=960
+const FOV=45.0
+const DEPTH=14.0
+var cut:float
+var out_dir:String
+var camera:Camera3D
+var wood:MeshInstance3D
+var direct:MeshInstance3D
+var front:MeshInstance3D
+var rear:MeshInstance3D
+var proxy:MeshInstance3D
+var material:ShaderMaterial
+var proxy_mat:ShaderMaterial
+var sub:SubViewport
+var subcam:Camera3D
+var subwood:MeshInstance3D
+var subrear:MeshInstance3D
+var objects:Node3D
+var bake_key:Transform3D
+var scene_revision:int=0
+var baked_revision:int=0
+var metrics:Dictionary={}
+func attach_mesh(parent:Node,mesh:Mesh)->MeshInstance3D:
+ var node=MeshInstance3D.new()
+ node.mesh=mesh;node.material_override=material;parent.add_child(node)
+ return node
+func configure_cam(c:Camera3D):
+ c.fov=FOV;c.near=.1;c.far=200.;c.keep_aspect=Camera3D.KEEP_HEIGHT
+func original_camera():
+ camera.position=Vector3(0,4.6,DEPTH);camera.look_at(Vector3(0,4.6,0))
+func configure_background():
+ var e=WorldEnvironment.new();e.environment=Environment.new()
+ e.environment.background_mode=Environment.BG_COLOR;e.environment.background_color=Color("#e8e5dc")
+ add_child(e)
+func _ready():
+ var args=OS.get_cmdline_user_args();out_dir=args[0];cut=float(args[2]);DirAccess.make_dir_recursive_absolute(out_dir)
+ var doc=GLTFDocument.new();var st=GLTFState.new()
+ if doc.append_from_file(args[1],st)!=OK:get_tree().quit(2);return
+ var asset=doc.generate_scene(st)
+ assert(asset!=null)
+ material=ShaderMaterial.new();material.shader=load("res://Plain.gdshader")
+ var wm=(asset.find_child("Wood",true,false) as MeshInstance3D).mesh
+ var rm=(asset.find_child("Rear",true,false) as MeshInstance3D).mesh
+ direct=attach_mesh(self,(asset.find_child("Direct",true,false) as MeshInstance3D).mesh)
+ front=attach_mesh(self,(asset.find_child("Front",true,false) as MeshInstance3D).mesh)
+ rear=attach_mesh(self,rm);wood=attach_mesh(self,wm);asset.free()
+ configure_background()
+ camera=Camera3D.new();configure_cam(camera);add_child(camera);camera.current=true;original_camera()
+ bake_key=camera.global_transform
+ sub=SubViewport.new();sub.size=Vector2i(SIZE,SIZE);sub.own_world_3d=true;sub.transparent_bg=true
+ sub.render_target_update_mode=SubViewport.UPDATE_DISABLED;add_child(sub)
+ subcam=Camera3D.new();configure_cam(subcam);sub.add_child(subcam);subcam.global_transform=camera.global_transform;subcam.current=true
+ subwood=attach_mesh(sub,wm);subrear=attach_mesh(sub,rm)
+ proxy=MeshInstance3D.new();proxy_mat=ShaderMaterial.new();proxy_mat.shader=load("res://Proxy.gdshader");proxy.material_override=proxy_mat;add_child(proxy)
+ objects=Node3D.new();add_child(objects)
+ for j in range(3):
+  for i in range(5):
+   var o=MeshInstance3D.new();var msh=BoxMesh.new();msh.size=Vector3(.24,.24,.12);o.mesh=msh
+   var mat=StandardMaterial3D.new();mat.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED;mat.albedo_color=Color("#f13335");o.material_override=mat
+   o.position=Vector3((i-2)*.68,4.4+j*.84,cut-.28);objects.add_child(o)
+ objects.visible=false
+ DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED);Engine.max_fps=0
+ RenderingServer.viewport_set_measure_render_time(get_viewport().get_viewport_rid(),true)
+ call_deferred("run")
+func set_mode(mode:String):
+ direct.visible=mode=="direct";front.visible=mode!="direct";rear.visible=mode=="split";proxy.visible=mode=="proxy";wood.visible=true
+func valid_cache()->bool:
+ return camera.global_transform==bake_key and camera.fov==FOV and get_viewport().get_visible_rect().size==Vector2(SIZE,SIZE) and scene_revision==baked_revision and not objects.visible
+func select_auto()->String:
+ return "proxy" if valid_cache() else "direct"
+func snap(label:String):
+ for i in range(5):await RenderingServer.frame_post_draw
+ var e=get_viewport().get_texture().get_image().save_png(out_dir.path_join(label+".png"))
+ assert(e==OK)
+func bake(include_wood:bool,tag:String)->Dictionary:
+ var start=Time.get_ticks_usec()
+ subwood.visible=include_wood
+ subcam.global_transform=bake_key
+ sub.render_target_update_mode=SubViewport.UPDATE_ONCE
+ await RenderingServer.frame_post_draw
+ var image=sub.get_texture().get_image()
+ if image==null or image.is_empty():
+  push_error("No baked texture");get_tree().quit(4);return {}
+ # All source geometry is opaque and MSAA disabled. Cut only visible pixels; alpha binary by design, verify later.
+ var rect=image.get_used_rect()
+ assert(rect.size.x>0 and rect.size.y>0)
+ var crop=image.get_region(rect)
+ crop.save_png(out_dir.path_join(tag+"-bake.png"))
+ var it=ImageTexture.create_from_image(crop);proxy_mat.set_shader_parameter("baked_color",it)
+ var view_size=2.0*(DEPTH-cut)*tan(deg_to_rad(FOV*.5))
+ var uv=(Vector2(rect.position)+Vector2(rect.size)*.5)/float(SIZE)-Vector2(.5,.5)
+ var q=QuadMesh.new();q.size=Vector2(rect.size)*view_size/float(SIZE);proxy.mesh=q
+ proxy.position=Vector3(uv.x*view_size,4.6-uv.y*view_size,cut)
+ var ms=(Time.get_ticks_usec()-start)/1000.0
+ sub.render_target_update_mode=SubViewport.UPDATE_DISABLED
+ return {"rect":[rect.position.x,rect.position.y,rect.size.x,rect.size.y],"crop_bytes":crop.get_data_size(),"prepare_ms_wall":ms}
+func quant(v:Array,f:float)->float:
+ v.sort();return float(v[int((v.size()-1)*f)])
+func probe(mode:String,label:String)->Dictionary:
+ set_mode(mode)
+ for i in range(20):await RenderingServer.frame_post_draw
+ var v:Array=[];var g:Array=[];var c:Array=[]
+ var vp=get_viewport().get_viewport_rid();var prev=Time.get_ticks_usec()
+ for i in range(48):
+  await RenderingServer.frame_post_draw
+  var now=Time.get_ticks_usec();v.append((now-prev)/1000.0);prev=now
+  g.append(RenderingServer.viewport_get_measured_render_time_gpu(vp));c.append(RenderingServer.viewport_get_measured_render_time_cpu(vp))
+ return {"name":label,"gpu_median_ms":quant(g,.5),"gpu_p95_ms":quant(g,.95),"wall_median_ms":quant(v,.5),"wall_p95_ms":quant(v,.95),"cpu_median_ms":quant(c,.5),"triangles":RenderingServer.viewport_get_render_info(vp,RenderingServer.VIEWPORT_RENDER_INFO_TYPE_VISIBLE,RenderingServer.VIEWPORT_RENDER_INFO_PRIMITIVES_IN_FRAME)}
+func run():
+ set_mode("direct");await snap("fixed-direct")
+ set_mode("split");await snap("fixed-split")
+ metrics["bake"]=await bake(true,"with-wood");baked_revision=scene_revision
+ set_mode(select_auto());assert(valid_cache());await snap("fixed-proxy")
+ var runs=[]
+ for mode in ["direct","proxy","proxy","direct"]:
+  var m=await probe(mode,mode+str(runs.size()));runs.append(m);print(m)
+ metrics["runs"]=runs
+ # Negative control: rear leaves only, wood can be erased incorrectly by fixed depth.
+ metrics["bake_without_wood"]=await bake(false,"no-wood")
+ set_mode("proxy");await snap("no-wood-proxy")
+ metrics["rebake"]=await bake(true,"rebuild")
+ # Negative control: an intervening object not present in the bake.
+ objects.visible=true;scene_revision+=1
+ set_mode("direct");await snap("object-direct")
+ set_mode("proxy");await snap("object-stale")
+ var automatic=select_auto();assert(automatic=="direct");set_mode(automatic);await snap("object-auto")
+ objects.visible=false;scene_revision-=1
+ # Negative control: camera moves laterally; cached near-depth geometry and image plane no longer valid.
+ camera.position.x+=.65;camera.look_at(Vector3(0,4.6,0))
+ set_mode("direct");await snap("moved-direct")
+ set_mode("proxy");await snap("moved-stale")
+ automatic=select_auto();assert(automatic=="direct");set_mode(automatic);await snap("moved-auto")
+ original_camera();assert(valid_cache());set_mode(select_auto());await snap("return-cached")
+ metrics["cache_contract_checks"]=true
+ var f=FileAccess.open(out_dir.path_join("metrics.json"),FileAccess.WRITE);f.store_string(JSON.stringify(metrics,"  "));f.close()
+ print("DLFS complete",metrics);get_tree().quit(0)

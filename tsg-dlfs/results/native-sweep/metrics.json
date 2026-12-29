@@ -1,0 +1,73 @@
+{
+  "bake": {
+    "bake_gpu_ms": 0.0,
+    "crop_bytes": 2281220,
+    "png_save_ms": 19.619,
+    "prepare_excluding_png_ms": 12.484,
+    "prepare_ms_wall": 32.103,
+    "readback_ms": 1.665,
+    "rect": [
+      193,
+      76,
+      683,
+      835
+    ],
+    "render_wait_ms": 8.195
+  },
+  "runs": [
+    {
+      "cpu_median_ms": 0.168999999761581,
+      "gpu_median_ms": 0.483999997377396,
+      "gpu_p95_ms": 1.09099996089935,
+      "name": "direct0",
+      "triangles": 294657,
+      "wall_median_ms": 16.652,
+      "wall_p95_ms": 17.23
+    },
+    {
+      "cpu_median_ms": 0.127000004053116,
+      "gpu_median_ms": 0.595000028610229,
+      "gpu_p95_ms": 0.842000007629395,
+      "name": "proxy1",
+      "triangles": 183718,
+      "wall_median_ms": 16.548,
+      "wall_p95_ms": 18.564
+    },
+    {
+      "cpu_median_ms": 0.144999995827675,
+      "gpu_median_ms": 0.561999976634979,
+      "gpu_p95_ms": 0.800000011920929,
+      "name": "proxy2",
+      "triangles": 183718,
+      "wall_median_ms": 16.645,
+      "wall_p95_ms": 17.942
+    },
+    {
+      "cpu_median_ms": 0.144999995827675,
+      "gpu_median_ms": 0.800999999046326,
+      "gpu_p95_ms": 1.07200002670288,
+      "name": "direct3",
+      "triangles": 294657,
+      "wall_median_ms": 16.706,
+      "wall_p95_ms": 17.91
+    },
+    {
+      "cpu_median_ms": 0.138999998569489,
+      "gpu_median_ms": 0.853999972343445,
+      "gpu_p95_ms": 1.20799994468689,
+      "name": "direct4",
+      "triangles": 294657,
+      "wall_median_ms": 16.603,
+      "wall_p95_ms": 18.547
+    },
+    {
+      "cpu_median_ms": 0.140000000596046,
+      "gpu_median_ms": 0.560999989509583,
+      "gpu_p95_ms": 0.809000015258789,
+      "name": "proxy5",
+      "triangles": 183718,
+      "wall_median_ms": 16.642,
+      "wall_p95_ms": 18.733
+    }
+  ]
+}

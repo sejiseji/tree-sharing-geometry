@@ -1,0 +1,86 @@
+{
+  "near": {
+    "roi_pixels": 264006,
+    "bbox": [
+      191,
+      69,
+      880,
+      908
+    ],
+    "changed": 59223,
+    "mae_rgb": 0.11512490877732577,
+    "max_rgb": 4,
+    "alpha_mae": 0.07895653886654092,
+    "soft_silhouette_iou": 0.9996568488282207
+  },
+  "mid": {
+    "roi_pixels": 4654,
+    "bbox": [
+      443,
+      426,
+      530,
+      532
+    ],
+    "changed": 4129,
+    "mae_rgb": 2.9664088239507236,
+    "max_rgb": 39,
+    "alpha_mae": 3.0906746884400516,
+    "soft_silhouette_iou": 0.9841862991168558
+  },
+  "far": {
+    "roi_pixels": 559,
+    "bbox": [
+      468,
+      462,
+      496,
+      497
+    ],
+    "changed": 474,
+    "mae_rgb": 3.1496720333929638,
+    "max_rgb": 20,
+    "alpha_mae": 4.107334525939177,
+    "soft_silhouette_iou": 0.9741958686416867
+  },
+  "telephoto": {
+    "roi_pixels": 37032,
+    "bbox": [
+      371,
+      320,
+      628,
+      632
+    ],
+    "changed": 0,
+    "mae_rgb": 0.0,
+    "max_rgb": 0,
+    "alpha_mae": 0.0,
+    "soft_silhouette_iou": 1.0
+  },
+  "far_reverse": {
+    "roi_pixels": 592,
+    "bbox": [
+      462,
+      463,
+      491,
+      497
+    ],
+    "changed": 511,
+    "mae_rgb": 2.6829954954954953,
+    "max_rgb": 16,
+    "alpha_mae": 3.64527027027027,
+    "soft_silhouette_iou": 0.9760336728007729
+  },
+  "near_return": {
+    "roi_pixels": 263978,
+    "bbox": [
+      191,
+      69,
+      880,
+      908
+    ],
+    "changed": 0,
+    "mae_rgb": 0.0,
+    "max_rgb": 0,
+    "alpha_mae": 0.0,
+    "soft_silhouette_iou": 1.0
+  }
+}

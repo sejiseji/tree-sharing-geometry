@@ -1,0 +1,25 @@
+{
+  "old": [
+    1495,
+    8679
+  ],
+  "preserved": [
+    1395,
+    8079
+  ],
+  "removed": [
+    100,
+    600
+  ],
+  "new": [
+    141,
+    736
+  ],
+  "root_geometry_identical": true,
+  "socket_max_m": 7.562981570034933e-07,
+  "leaf_max_m": 5.840038639982171e-07,
+  "independent_ancestry_trials": 300,
+  "invalid_transactions_refused": 1200,
+  "retained_geometry_material_colors_exact": true,
+  "new_catalog_matches_saved_geometry": true
+}

@@ -1,0 +1,86 @@
+# 樹形共有幾何（Tree Sharing Geometry; TSG）
+
+[English README](README.md) | [定義・用語索引](GLOSSARY.md) | [適用限界](LIMITATIONS.md) | [公開前確認](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
+
+TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象とした、AI支援の研究プロトタイプです。幹、枝、葉、地下根を一つの構成として扱い、**共有できる構造・計算、個体ごとに保持する状態、観測に応じた表現を明示的な契約で分離する**ことを目指します。
+
+この研究は、既存の植物モデリング・DAG圧縮・インスタンシング・LOD・画像ベース描画を置き換える新理論として主張するものではありません。初期の単純な樹形が自然な造形に結び付かなかった反例を踏まえ、以前のCanopy実モデルの形状規則、器官間の接続、独立計測、描画比較から積み直しています。
+
+## 1. 共通モデル
+
+個体の状態を `S_i = (T_i, B_i, L_i, R_i, E_i, X_i)` と分けます。
+
+- `T` 幹：中心線、断面半径、姿勢、局所形状。
+- `B` 枝：親器官、接続ソケット、分岐と局所形状。
+- `L` 葉：付着位置、密度、向き、形、色。
+- `R` 根：幹・露出根との境界、地下根の形状と接続。
+- `E` 環境：有限な光・空間・土壌の要求、供給、競合、依存関係。
+- `X` 配置：個体の世界座標への変換。
+
+器官ID、単位、親子関係、ソケット、属性を持つ有限構造とし、格納が独立であっても無条件に組み替えられるとはみなしません。器官間の接続契約や、対象となる有限環境の完全な依存キーを検査します。異なる個体が同じ接続型を使っても、位置や形、色は個別に保持できます。
+
+観測契約 `O`（カメラ位置・姿勢、画角、解像度、光、時刻、遮蔽、評価対象）から描画表現を選択します。観測のために葉を簡略化しても、元の生育状態は変更しません。影・反射・別カメラは別の契約です。
+
+生育の更新は、**不変スナップショット → 純粋な提案 → 競合解決・割当 → 次状態の確定**という順序を基本とします。局所提案の共有は、資源の個別配分結果や個体の履歴を複製する権利を意味しません。
+
+## 2. 小構成
+
+| 系統 | 定義 |
+|---|---|
+| 構造 | C01 STS 部分樹形共有、C02 OCTS 器官接続型共有、C03 FOCS 森林器官契約共有 |
+| 更新 | U01 PCS 局所経路分離・再結合、U02 CGS 条件付き成長共有、U03 POGS 段階器官成長共有、U04 RGS 断面肥大共有、U05 剪定・再成長 |
+| 環境 | E01 NES 近隣環境契約、E02 器官間資源輸送契約、E03 森林経時応答共有 |
+| 観測 | V01 VCTS 視点条件付き樹形共有、V02 DLFS 深度層葉群共有、その下位条件 V02-A 許容誤差付き有限視点契約 |
+
+安定ID、英語名、旧称、成立条件は[定義・用語索引](GLOSSARY.md)に整理しています。FOCSは構成契約の層であり、単独の圧縮アルゴリズムではありません。VCTS・DLFSは観測表現の選択であり、生育規則ではありません。
+
+## 3. 個別試作で確認したこと
+
+以下は各実験の指定標本・入力・条件で測定した値です。統合動作の結果とは区別します。
+
+| 試作 | 確認した内容 |
+|---|---|
+| [初期有限木・STS/PCS/CGS](tsg-v1.0/README.ja.md) | 整数骨格の直接・DAG展開、局所編集、抽象予算の照合。対称人工例16,383節→51到達代表。全体速度の一般的な優位はなし。 |
+| [Canopy/OCTS](tsg-canopy-foundation/NOTES.ja.md) | broad/openの旧メッシュ4配列の復元SHA一致。2樹形×2方向の実描画2,683,200画素差0。面接続型だけを共有し個体位置・色を保持。 |
+| [地下根・FOCS](tsg-root-foundation/NOTES.ja.md) | 2個体22,245器官、独立辞書28型→共通14型、6メッシュの復元ハッシュ一致。旧幹／露出根の境界を実測。指定配列31,049,939→25,101,861 B（ファイル全体やVRAMではない）。 |
+| [近隣環境・NES](tsg-nes/NOTES.ja.md) | 5,000有限配分ケースと400スナップショットの全場／差分比較。3個体で1スナップショット応答を描画。共有葉セル87→23、根終端共有セル11→4。混在セル数は衝突測定ではない。 |
+| [段階器官成長・POGS](tsg-growth-history/NOTES.ja.md) | 30,165器官、200ティック、147,534成長許可を直接・局所・独立Rustで照合。成熟9メッシュの原本ハッシュ一致。監査用全計算を双方から除いたPython局所版は1.994→0.224秒、全組立・描画は含まない。 |
+| [断面肥大・RGS](tsg-final-candidate/radial/README.ja.md) | 5,944木質／根器官、151,968リング総検査、81/81境界完全一致、内部ソケット最大0.862µm。成熟9メッシュ完全一致。 |
+| [資源輸送・E02](tsg-final-candidate/transport/README.ja.md) | 3個体×3ノードの整数トークン輸送と1ティック遅延、独立参照と保存則。80ティック2条件480行、長期600ティック3,600行を照合。小規模時はキャッシュが遅く、直接を既定とする。 |
+| [剪定・再成長・U05](tsg-final-candidate/prune/README.ja.md) | 成熟木から100木部・600葉を除去、新規141木部・736葉。保持器官の座標・色・接続と地下根不変。永続ID、独立保存モデル計測、1,200不正操作拒否。 |
+| [森林経時応答・E03](tsg-final-candidate/forest_dynamic/README.ja.md) | 遮光・乾燥・個体除去・回復の32時刻、1,280器官応答と329追加節を独立照合。500乱数場遷移、既成列の保持。評価回数減であり、実時間高速化の実証ではない。 |
+| [VCTS・投影LODと風](tsg-vcts-leaf/NOTES.ja.md) | 9,521葉の三角形161,857→19,042（遠景）、前景alphaソフトIoU約0.974。Godot Metalの個別遠景16本試験で直接GPU中央値1.691–2.012ms、適応0.792–0.815ms。全フレームは約16.6msで改善未確認。 |
+| [DLFS・奥行き代理](tsg-dlfs/NOTES.ja.md) / [有限視点近似](tsg-dlfs/NOTES-APPROX.ja.md) | 固定視点で分割対照とRGBA代理のPNG完全一致、直接描画との差は398画素。深度代理は中間遮蔽の負例を改善するが、自由視点は保証されない。事前校正した動線24点中15点で代理採用、9点で直接に復帰。GPU性能逆転・準備費あり。 |
+
+統合の結果は、個別演算の再現結果と分けて読みます。個別の合格を足し合わせても全演算の組合せの精緻化証明にはなりません。実測は対象となる統合モデル・実行経路・シーン・測定条件ごとに示すものです。
+
+**[統合検証台と実描画・実測](tsg-final-candidate/integration/README.ja.md)**。コア検査は `python3 reproduce-core.py`、Godot検証台の資産生成は `python3 reproduce-demo.py`（BLENDER/GODOT環境変数で実行ファイルを指定可）。別の作業用コピーで実行してください。
+
+## 4. 再現と検証の読み方
+
+個別フォルダのREADMEまたはNOTESに実装・入力・再現コマンド・結果・負例を収録します。Rust/Lean 4.19/Python 3、Blender 4.3.2、Godot 4.8を使ったMacでの試作です（個別の依存は各章参照）。
+
+- Leanは記述した有限不変量・条件についての証明です。実装全体の形式的精緻化や生物学的正しさを証明したものではありません。
+- 直接参照計算、保存ファイル再読込、独立オラクル、実レンダーを区別します。
+- 旧Canopyは同じseedの再生成が旧保存メッシュとビット一致しないため、保存された原本を基準とする試験と生成器の試験を分けています。
+- 画像差は特定カメラ・光・レンダラーの条件です。別GPUで画像ハッシュ再現を無条件に要求しません。
+- 各章の原本依存や任意の外部データの有無を確認してから再実行してください。配布物に入らない入力が必要な試験は、その試験の完全再現を未確認と区別します。
+
+## 5. 先行研究に対する位置付け
+
+植物環境の双方向モデル、自己組織化、空間競合、植物群インスタンシング、木のDAG圧縮、LOD、深度画像は既存の研究・技術です。本研究はそれらと比較可能な有限契約および実装の一例として公開する意図であり、学術的新規性・先行技術に対する一般優位を主張しません。
+
+- [Visual Models of Plants Interacting with Their Environment (1996)](https://www.algorithmicbotany.org/papers/enviro.sig96.html)
+- [Modeling Trees with a Space Colonization Algorithm (2007)](https://www.algorithmicbotany.org/papers/colonization.egwnp2007.html)
+- [Self-organizing Tree Models for Image Synthesis (2009)](https://www.algorithmicbotany.org/papers/selforg.sig2009.html)
+- [Realistic Modeling and Rendering of Plant Ecosystems (1998)](https://algorithmicbotany.org/papers/ecosys.sig98.html)
+- [Tree self-nestedness / DAG research (2010)](https://algorithmicbotany.org/papers/selfnest.cbb2010.html)
+- [Layered Depth Images (1998)](https://grail.cs.washington.edu/projects/ldi/)
+- Godot公式の[Mesh LOD](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html)・[HLOD / visibility ranges](https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html)
+- 林業試験場研究報告94号「樹木の根の形態と分布」[クスノキ発掘図 Fig.30, p.100](https://www.ffpri.go.jp/labs/kanko/94-1.pdf#page=103)（定性的な造形参照。原典の画像・PDFを配布する趣旨ではない）。
+
+## 6. 適用範囲・ライセンス
+
+有限ゲーム造形研究です。実植物の生長、物質輸送、力学、実時間の成長速度、種の同定、衝突の完全防止、自由視点の画質、一般的な高速化を保証しません。[適用限界](LIMITATIONS.md)を参照してください。
+
+本READMEは公開候補の整理資料です。ライセンスの確定・素材と依存の権利確認を別途行い、確定したライセンスを配布時に明記します。

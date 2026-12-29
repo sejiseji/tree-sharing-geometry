@@ -1,0 +1,27 @@
+{
+  "ticks": 200,
+  "ready_scans": 327177,
+  "changed_light_columns": 4646,
+  "full_light_columns": 20333,
+  "incremental_seconds": 3.510971208103001,
+  "total_organs": 30165,
+  "total_growth_steps": 147534,
+  "snapshots": [
+    0,
+    18,
+    36,
+    52,
+    72,
+    96,
+    120,
+    150,
+    180,
+    200
+  ],
+  "full_visible_organs": 30165,
+  "direct_scans": 6033000,
+  "direct_seconds": 2.110220832983032,
+  "no_drought_ticks": 200,
+  "drought_region_grants": 0,
+  "no_drought_region_grants": 2469
+}

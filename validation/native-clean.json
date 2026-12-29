@@ -1,0 +1,220 @@
+{
+  "benchmark": [
+    {
+      "adaptive": false,
+      "gpu_median_ms": 3.08299994468689,
+      "gpu_p95_ms": 3.19700002670288,
+      "levels": [
+        36,
+        0,
+        0
+      ],
+      "render_cpu_median_ms": 0.135000005364418,
+      "select_median_us": 0.0,
+      "triangles": 9664262,
+      "wall_median_ms": 16.66,
+      "wall_p95_ms": 17.44
+    },
+    {
+      "adaptive": true,
+      "gpu_median_ms": 2.1159999370575,
+      "gpu_p95_ms": 3.09200000762939,
+      "levels": [
+        0,
+        0,
+        36
+      ],
+      "render_cpu_median_ms": 0.135000005364418,
+      "select_median_us": 173.0,
+      "triangles": 5304482,
+      "wall_median_ms": 16.647,
+      "wall_p95_ms": 17.33
+    },
+    {
+      "adaptive": true,
+      "gpu_median_ms": 2.17400002479553,
+      "gpu_p95_ms": 2.57599997520447,
+      "levels": [
+        0,
+        0,
+        36
+      ],
+      "render_cpu_median_ms": 0.136999994516373,
+      "select_median_us": 179.0,
+      "triangles": 5304482,
+      "wall_median_ms": 16.657,
+      "wall_p95_ms": 17.279
+    },
+    {
+      "adaptive": false,
+      "gpu_median_ms": 3.28500008583069,
+      "gpu_p95_ms": 4.02799987792969,
+      "levels": [
+        36,
+        0,
+        0
+      ],
+      "render_cpu_median_ms": 0.136000007390976,
+      "select_median_us": 0.0,
+      "triangles": 9664262,
+      "wall_median_ms": 16.678,
+      "wall_p95_ms": 17.497
+    }
+  ],
+  "forest_diagnostics": [
+    {
+      "segments": 0,
+      "t": 0
+    },
+    {
+      "segments": 178,
+      "t": 15
+    },
+    {
+      "segments": 287,
+      "t": 31
+    }
+  ],
+  "side_trials": [
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "radial-0",
+      "trees": 3
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "radial-100",
+      "trees": 3
+    },
+    {
+      "levels": [
+        1,
+        0,
+        0
+      ],
+      "stage": "pruned",
+      "trees": 1
+    },
+    {
+      "levels": [
+        1,
+        0,
+        0
+      ],
+      "stage": "regrown",
+      "trees": 1
+    }
+  ],
+  "stages": [
+    {
+      "levels": [
+        0,
+        0,
+        0
+      ],
+      "stage": "coupled-dry-18",
+      "trees": 3,
+      "wall_load_capture_ms": 31.496
+    },
+    {
+      "levels": [
+        2,
+        0,
+        0
+      ],
+      "stage": "coupled-dry-36",
+      "trees": 3,
+      "wall_load_capture_ms": 108.423
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "coupled-dry-72",
+      "trees": 3,
+      "wall_load_capture_ms": 240.597
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "coupled-dry-120",
+      "trees": 3,
+      "wall_load_capture_ms": 337.972
+    },
+    {
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "stage": "coupled-dry-226",
+      "trees": 3,
+      "wall_load_capture_ms": 351.697
+    }
+  ],
+  "transitions": [
+    {
+      "distance": 21.0,
+      "fov": 45.0,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 2.019283
+    },
+    {
+      "distance": 150.0,
+      "fov": 45.0,
+      "levels": [
+        0,
+        3,
+        0
+      ],
+      "wind_time": 2.15254066666667
+    },
+    {
+      "distance": 500.0,
+      "fov": 45.0,
+      "levels": [
+        0,
+        0,
+        3
+      ],
+      "wind_time": 2.285874
+    },
+    {
+      "distance": 500.0,
+      "fov": 3.5,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 2.41920733333333
+    },
+    {
+      "distance": 21.0,
+      "fov": 45.0,
+      "levels": [
+        3,
+        0,
+        0
+      ],
+      "wind_time": 2.55254066666666
+    }
+  ]
+}

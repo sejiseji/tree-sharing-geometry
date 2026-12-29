@@ -1,0 +1,37 @@
+[
+  {
+    "tick": 18,
+    "radial_age": 18,
+    "connections": 113,
+    "external_seams_exact": 27,
+    "max_gap_m": 1.6019122619772368e-07
+  },
+  {
+    "tick": 36,
+    "radial_age": 36,
+    "connections": 2237,
+    "external_seams_exact": 27,
+    "max_gap_m": 5.331534689379442e-07
+  },
+  {
+    "tick": 72,
+    "radial_age": 72,
+    "connections": 18580,
+    "external_seams_exact": 27,
+    "max_gap_m": 1.1446596870313426e-06
+  },
+  {
+    "tick": 120,
+    "radial_age": 120,
+    "connections": 29686,
+    "external_seams_exact": 27,
+    "max_gap_m": 1.0491264099639252e-06
+  },
+  {
+    "tick": 226,
+    "radial_age": 200,
+    "connections": 30162,
+    "external_seams_exact": 27,
+    "max_gap_m": 9.53973456865197e-07
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "vertices": 35032,
+  "faces": 31834,
+  "occurrences": 525,
+  "templates": 7,
+  "raw_topology_bytes": 558362,
+  "shared_topology_bytes": 17419,
+  "raw_arrays_bytes": 1042414,
+  "shared_arrays_bytes": 501471,
+  "raw_zlib_bytes": 551449,
+  "shared_zlib_bytes": 388400,
+  "hash": "161863a218edd09b07786042e1f82ceaf629e3b59ecf18ff1c8ff50158b769ea",
+  "original_canopy": {
+    "wood": "56c88266e7e915249e9536bcd8e85a5604c6f2c3dccd625258f56924714b8f08",
+    "leaves": "b93e529199dc9053fe15f7bb4ee00062211b2e174fea6973e9818b5b19297983"
+  }
+}

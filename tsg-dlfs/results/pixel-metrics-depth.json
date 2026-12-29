@@ -1,0 +1,62 @@
+{
+  "fixed-split": {
+    "roi": 236469,
+    "changed": 398,
+    "above8": 398,
+    "mae": 0.05893231952884592,
+    "max": 198
+  },
+  "fixed-proxy": {
+    "roi": 236469,
+    "changed": 402,
+    "above8": 402,
+    "mae": 0.05938199087406806,
+    "max": 198
+  },
+  "no-wood-proxy": {
+    "roi": 236469,
+    "changed": 402,
+    "above8": 402,
+    "mae": 0.05938199087406806,
+    "max": 198
+  },
+  "object-stale": {
+    "roi": 237053,
+    "changed": 402,
+    "above8": 402,
+    "mae": 0.0595970802591263,
+    "max": 198
+  },
+  "object-auto": {
+    "roi": 237053,
+    "changed": 402,
+    "above8": 402,
+    "mae": 0.0595970802591263,
+    "max": 198
+  },
+  "moved-stale": {
+    "roi": 244385,
+    "changed": 38087,
+    "above8": 38087,
+    "mae": 9.32192919641822,
+    "max": 198
+  },
+  "moved-auto": {
+    "roi": 237271,
+    "changed": 0,
+    "above8": 0,
+    "mae": 0.0,
+    "max": 0
+  },
+  "return-cached": {
+    "roi": 236469,
+    "changed": 402,
+    "above8": 402,
+    "mae": 0.05938199087406806,
+    "max": 198
+  },
+  "bake_alpha_values": [
+    0,
+    255
+  ]
+}

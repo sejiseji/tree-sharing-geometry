@@ -1,0 +1,11 @@
+{
+  "trunk_edit_ring": 2,
+  "trunk_radius_before_m": 0.34366056877112816,
+  "trunk_radius_after_m": 0.3574069802679787,
+  "leaf_counts": [
+    9521,
+    4774
+  ],
+  "wood_identical_under_leaf_density_edit": true,
+  "negative_seam_edit_rejected": true
+}

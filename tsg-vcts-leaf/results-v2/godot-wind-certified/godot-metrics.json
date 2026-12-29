@@ -1,0 +1,102 @@
+{
+  "renderer": "mobile",
+  "runs": [
+    {
+      "gpu_median_ms": 2.29299998283386,
+      "gpu_p95_ms": 3.18700003623962,
+      "levels": [
+        16,
+        0,
+        0
+      ],
+      "mode": "full-1",
+      "render_cpu_median_ms": 0.108999997377396,
+      "select_median_us": 0.0,
+      "triangles": 4714512,
+      "wall_median_ms": 16.688,
+      "wall_p95_ms": 17.196
+    },
+    {
+      "gpu_median_ms": 0.777999997138977,
+      "gpu_p95_ms": 0.839999973773956,
+      "levels": [
+        0,
+        0,
+        16
+      ],
+      "mode": "adaptive-1",
+      "render_cpu_median_ms": 0.104999996721745,
+      "select_median_us": 44.0,
+      "triangles": 2429472,
+      "wall_median_ms": 16.736,
+      "wall_p95_ms": 17.23
+    },
+    {
+      "gpu_median_ms": 0.922999978065491,
+      "gpu_p95_ms": 1.16400003433228,
+      "levels": [
+        0,
+        0,
+        16
+      ],
+      "mode": "adaptive-2",
+      "render_cpu_median_ms": 0.108999997377396,
+      "select_median_us": 44.0,
+      "triangles": 2429472,
+      "wall_median_ms": 16.642,
+      "wall_p95_ms": 17.466
+    },
+    {
+      "gpu_median_ms": 1.60399997234344,
+      "gpu_p95_ms": 1.682000041008,
+      "levels": [
+        16,
+        0,
+        0
+      ],
+      "mode": "full-2",
+      "render_cpu_median_ms": 0.103000000119209,
+      "select_median_us": 0.0,
+      "triangles": 4714512,
+      "wall_median_ms": 16.677,
+      "wall_p95_ms": 17.474
+    }
+  ],
+  "transitions": [
+    {
+      "label": "near",
+      "level": 0,
+      "near_resource": true,
+      "wind_detail": 1.0,
+      "wind_time": 4.63746233333332
+    },
+    {
+      "label": "mid",
+      "level": 1,
+      "near_resource": false,
+      "wind_detail": 0.447447696264514,
+      "wind_time": 4.74444444444443
+    },
+    {
+      "label": "far",
+      "level": 2,
+      "near_resource": false,
+      "wind_detail": 0.0,
+      "wind_time": 4.83663194805194
+    },
+    {
+      "label": "zoom",
+      "level": 0,
+      "near_resource": true,
+      "wind_detail": 1.0,
+      "wind_time": 4.9137041111111
+    },
+    {
+      "label": "return",
+      "level": 0,
+      "near_resource": true,
+      "wind_detail": 1.0,
+      "wind_time": 4.99894822222221
+    }
+  ]
+}

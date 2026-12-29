@@ -1,0 +1,106 @@
+{
+  "stage_checks": [
+    {
+      "rings": 17196,
+      "exact_seams": 9,
+      "sockets": 2010,
+      "max_socket_gap_m": 5.727015641043462e-07,
+      "max_center_shift_m": 3.844384076704755e-07,
+      "max_radius_error_m": 2.5408325005993673e-07,
+      "max_taper_rise_m": 0,
+      "tree": 0,
+      "tick": 0
+    },
+    {
+      "rings": 16941,
+      "exact_seams": 9,
+      "sockets": 1977,
+      "max_socket_gap_m": 6.040460175408747e-07,
+      "max_center_shift_m": 3.8222567747783277e-07,
+      "max_radius_error_m": 2.2029150965581848e-07,
+      "max_taper_rise_m": 0,
+      "tree": 1,
+      "tick": 0
+    },
+    {
+      "rings": 16519,
+      "exact_seams": 9,
+      "sockets": 1927,
+      "max_socket_gap_m": 7.809826072717584e-07,
+      "max_center_shift_m": 3.8462318771156123e-07,
+      "max_radius_error_m": 2.40911036063305e-07,
+      "max_taper_rise_m": 0,
+      "tree": 2,
+      "tick": 0
+    },
+    {
+      "rings": 17196,
+      "exact_seams": 9,
+      "sockets": 2010,
+      "max_socket_gap_m": 6.04006040204995e-07,
+      "max_center_shift_m": 3.844384076704755e-07,
+      "max_radius_error_m": 2.603301613736918e-07,
+      "max_taper_rise_m": 0,
+      "tree": 0,
+      "tick": 100
+    },
+    {
+      "rings": 16941,
+      "exact_seams": 9,
+      "sockets": 1977,
+      "max_socket_gap_m": 6.049895925841449e-07,
+      "max_center_shift_m": 3.818420742299092e-07,
+      "max_radius_error_m": 2.3339912101887766e-07,
+      "max_taper_rise_m": 0,
+      "tree": 1,
+      "tick": 100
+    },
+    {
+      "rings": 16519,
+      "exact_seams": 9,
+      "sockets": 1927,
+      "max_socket_gap_m": 8.612911276724462e-07,
+      "max_center_shift_m": 3.851770010285283e-07,
+      "max_radius_error_m": 2.2901874494008975e-07,
+      "max_taper_rise_m": 0,
+      "tree": 2,
+      "tick": 100
+    },
+    {
+      "rings": 17196,
+      "exact_seams": 9,
+      "sockets": 2010,
+      "max_socket_gap_m": 5.727014866960935e-07,
+      "max_center_shift_m": 0,
+      "max_radius_error_m": 0,
+      "max_taper_rise_m": 0,
+      "tree": 0,
+      "tick": 200
+    },
+    {
+      "rings": 16941,
+      "exact_seams": 9,
+      "sockets": 1977,
+      "max_socket_gap_m": 4.768464738049682e-07,
+      "max_center_shift_m": 0,
+      "max_radius_error_m": 0,
+      "max_taper_rise_m": 0,
+      "tree": 1,
+      "tick": 200
+    },
+    {
+      "rings": 16519,
+      "exact_seams": 9,
+      "sockets": 1927,
+      "max_socket_gap_m": 5.754241170272342e-07,
+      "max_center_shift_m": 0,
+      "max_radius_error_m": 0,
+      "max_taper_rise_m": 0,
+      "tree": 2,
+      "tick": 200
+    }
+  ],
+  "negative_mismatched_seam_gap_m": 0.12488275902506578,
+  "finite_coefficients_checked": 205824,
+  "maturity": "all nine original object meshes exact including leaves and attributes"
+}

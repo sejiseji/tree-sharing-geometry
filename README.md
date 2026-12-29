@@ -1,0 +1,86 @@
+# Tree Sharing Geometry (TSG)
+
+[日本語 README](README.ja.md) | [Definitions and glossary](GLOSSARY.md) | [Limitations](LIMITATIONS.md) | [Release checklist](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
+
+TSG is an AI-assisted research prototype for finite three-dimensional tree modeling in games and visual media. It treats trunks, branches, leaves and underground roots as a connected composition, while separating **shareable structures or computations, individual state, and view-dependent representations** through explicit contracts.
+
+The project does not claim to replace established plant modeling, DAG compression, instancing, level-of-detail systems, or image-based rendering. Early skeletal trials yielded visually unconvincing results. Later trials build on the earlier Canopy meshes, their organ-level geometry rules, explicit attachment conditions, independent measurements, and rendered comparisons.
+
+## 1. Common model
+
+An individual tree has state `S_i = (T_i, B_i, L_i, R_i, E_i, X_i)`:
+
+- `T`: trunk centerline, cross-section radii, pose and local geometry.
+- `B`: branch parent, attachment socket, branching and local geometry.
+- `L`: leaf attachment, density, orientation, shape and color.
+- `R`: root boundary with trunk and exposed roots, underground geometry and connectivity.
+- `E`: finite light, space and soil demands, supplies, competition and dependencies.
+- `X`: the individual's world transform.
+
+The finite structure has organ IDs, units, parent relations, sockets and attributes. Components being separately stored does not mean that arbitrary substitution is valid. Attachment contracts and complete environment dependency keys must be checked. Individuals can share a connectivity template while retaining distinct coordinates, shapes and colors.
+
+An observation contract `O` (camera position and orientation, field of view, resolution, light, time, occlusion and evaluation target) selects a rendering representation without modifying stored growth state. Shadow, reflection and additional camera observations need their own contracts.
+
+Updates follow a snapshot, pure proposals, competition or allocation, and commit pattern. Sharing a local proposal is not permission to duplicate each individual's allocated resources or history.
+
+## 2. Composition
+
+| Family | Definitions |
+|---|---|
+| Structure | C01 STS Subtree Sharing; C02 OCTS Organ Connectivity Template Sharing; C03 FOCS Forest Organ Contract Sharing |
+| Update | U01 PCS Path-Copy Sharing; U02 CGS Conditional Growth Sharing; U03 POGS Progressive Organ Growth Sharing; U04 RGS Radial Growth Sharing; U05 pruning and regrowth |
+| Environment | E01 NES Neighborhood Environment Sharing; E02 Organ Resource Transport Contract; E03 Forest Temporal Response Sharing |
+| Observation | V01 VCTS View-Conditioned Tree Sharing; V02 DLFS Depth-Layer Foliage Sharing; subordinate V02-A finite-view approximate observation contract |
+
+The [glossary](GLOSSARY.md) preserves stable method IDs and historical aliases. FOCS is a composition-contract layer, not a standalone compression algorithm. VCTS and DLFS select observed representations; they are not growth rules.
+
+## 3. Evidence from the individual prototypes
+
+The following are results for the stated finite specimens, inputs and conditions, not measurements of the integrated system.
+
+| Study | Evidence |
+|---|---|
+| [Initial finite tree / STS, PCS, CGS](tsg-v1.0/README.ja.md) | Direct and DAG skeleton expansion, local edits, abstract budget checks. Symmetric artificial example: 16,383 occurrences and 51 reachable records. No general runtime advantage. |
+| [Canopy / OCTS](tsg-canopy-foundation/NOTES.ja.md) | Four normalized broad/open mesh payloads recover the original SHA-256 values. Four Blender render comparisons total 2,683,200 identical pixels. Only the connectivity templates are shared; position and color remain individual. |
+| [Underground roots / FOCS](tsg-root-foundation/NOTES.ja.md) | Two specimens, 22,245 organs, separate dictionaries with 28 templates versus 14 shared templates; six mesh hashes match. Selected raw arrays: 31,049,939 to 25,101,861 bytes, not entire files or VRAM. |
+| [Neighborhood environment / NES](tsg-nes/NOTES.ja.md) | 5,000 allocation cases and 400 full versus incremental snapshot transitions. Three individuals' one-snapshot response geometry was rendered; mixed leaf cells fell from 87 to 23 and mixed root-tip cells from 11 to 4. Mixed-cell counts do not measure actual collisions. |
+| [Progressive organ growth / POGS](tsg-growth-history/NOTES.ja.md) | 30,165 organs, 200 ticks and 147,534 growth grants compared with direct, incremental and independent Rust calculations. Nine mature meshes match originals. A Python state-only median of 1.994 to 0.224 s excludes the audit oracle from both paths and excludes assembly or drawing. |
+| [Radial growth / RGS](tsg-final-candidate/radial/README.ja.md) | 5,944 woody/root organs, 151,968 ring measurements across three stages, 81/81 boundary rings match exactly, maximum internal socket discrepancy 0.862 µm; nine mature mesh payloads match. |
+| [Resource transport / E02](tsg-final-candidate/transport/README.ja.md) | A three-node-per-tree abstract integer-token model with one-tick arrival delay and conservation checks. Independent references match 480 rows over two 80-tick scenarios and 3,600 rows of the longer 600-tick run. At small scale, caching was slower; direct computation is the default. |
+| [Pruning and regrowth / U05](tsg-final-candidate/prune/README.ja.md) | Removed 100 woody organs and 600 leaves, generated 141 woody organs and 736 leaves with fresh IDs; retained geometry, color, sockets and the underground root payload match. Includes 1,200 invalid-operation rejections. |
+| [Forest temporal response / E03](tsg-final-candidate/forest_dynamic/README.ja.md) | 32 times with shading, drought, tree removal and recovery; 1,280 organ responses and 329 added segments, independently checked. Includes 500 random field transitions. Reduced evaluation counts are not measured time reductions. |
+| [VCTS / projected LOD and shared wind phase](tsg-vcts-leaf/NOTES.ja.md) | 9,521 leaves: 161,857 versus 19,042 triangles in the far view; foreground soft alpha IoU about 0.974. In a separate 16-tree far-view Godot Metal trial, direct median GPU times were 1.691–2.012 ms, adaptive 0.792–0.815 ms. Full frame times did not improve in the approximately 16.6 ms runs. |
+| [DLFS / depth proxies](tsg-dlfs/NOTES.ja.md) and [finite-view approximation](tsg-dlfs/NOTES-APPROX.ja.md) | Under a fixed view, the split reference and RGBA proxy image files match exactly; 398 foreground pixels differ from the unsplit direct render. A depth proxy improves the intermediate-occluder counterexample, not arbitrary viewpoints. A calibrated trajectory accepts a proxy at 15 of 24 positions, reverting to direct at nine. Performance reversals and preparation costs remain. |
+
+Individual and integrated results are separate evidence categories. Passing each component does not prove refinement of every possible composition. An integrated measurement must identify its actual combined model, execution path, scene and conditions.
+
+**[Integrated lab and measured results](tsg-final-candidate/integration/README.md)**. Run `python3 reproduce-core.py` and `python3 reproduce-demo.py` in an expendable checkout; BLENDER/GODOT can designate executable paths.
+
+## 4. Reproduction and evidence
+
+Individual study folders document their inputs, implementation, reproduction commands, results and counterexamples. Prototype dependencies include Rust, Lean 4.19, Python 3, Blender 4.3.2 and Godot 4.8 on Mac; refer to each study for its specific requirements.
+
+- Lean proves the finite propositions written in the respective files, not full formal correctness of the implementations or plant biology.
+- Direct reference evaluations, independent oracles, reloaded saved mesh data, and actual rendered images are distinct checks.
+- Regenerating the old Canopy from its seed did not bit-match the originally saved assets. Tests against those assets use the saved payload as the authoritative baseline; generator tests are separately scoped.
+- Pixel equality is conditioned on the particular camera, illumination and renderer. Cross-GPU image-hash equality is not assumed.
+- Check the original-input dependencies and whether they are included before rerunning any study. Full reproduction is not established for a study that needs an omitted input.
+
+## 5. Related work
+
+Bidirectional plant-environment models, self-organization, space competition, plant instancing, tree DAG compression, LOD and depth images all have substantial prior work. TSG is an experimental composition of explicit, finite contracts and implementations. It does not claim general superiority or establish academic novelty.
+
+- [Visual Models of Plants Interacting with Their Environment (1996)](https://www.algorithmicbotany.org/papers/enviro.sig96.html)
+- [Modeling Trees with a Space Colonization Algorithm (2007)](https://www.algorithmicbotany.org/papers/colonization.egwnp2007.html)
+- [Self-organizing Tree Models for Image Synthesis (2009)](https://www.algorithmicbotany.org/papers/selforg.sig2009.html)
+- [Realistic Modeling and Rendering of Plant Ecosystems (1998)](https://algorithmicbotany.org/papers/ecosys.sig98.html)
+- [Tree self-nestedness / DAG research (2010)](https://algorithmicbotany.org/papers/selfnest.cbb2010.html)
+- [Layered Depth Images (1998)](https://grail.cs.washington.edu/projects/ldi/)
+- Official Godot [Mesh LOD](https://docs.godotengine.org/en/stable/tutorials/3d/mesh_lod.html) and [HLOD / visibility ranges](https://docs.godotengine.org/en/stable/tutorials/3d/visibility_ranges.html)
+- Forestry and Forest Products Research Institute, historical research report 94, [camphor tree root excavation, Fig. 30, p. 100](https://www.ffpri.go.jp/labs/kanko/94-1.pdf#page=103) (qualitative shape reference, not an image/PDF redistribution or calibration source).
+
+## 6. Limitations and license
+
+This is finite game-oriented geometric research. Real plant growth, physiology, mechanics, material transport, calibrated time scales, species identification, collision-free geometry, arbitrary-view image equivalence, and general acceleration are not established. See [limitations](LIMITATIONS.md).
+
+This README accompanies a release candidate. The distribution license and rights to included materials and dependencies must be verified and made explicit for the eventual distribution.

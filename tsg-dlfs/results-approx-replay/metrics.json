@@ -1,0 +1,126 @@
+{
+  "d14_load_wall_ms": 62.616,
+  "d50_load_wall_ms": 12.006,
+  "replay": [
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d14-0"
+    },
+    {
+      "chosen": "warp",
+      "expected": "warp",
+      "key": "d14-1"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d14-2"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d14-3"
+    },
+    {
+      "chosen": "warp",
+      "expected": "warp",
+      "key": "d14-4"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d14-5"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d14-6"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d14-7"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d14-8"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d14-9"
+    },
+    {
+      "chosen": "warp",
+      "expected": "warp",
+      "key": "d14-10"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d14-11"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-0"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d50-1"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-2"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d50-3"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-4"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-5"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-6"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-7"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d50-8"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-9"
+    },
+    {
+      "chosen": "direct",
+      "expected": "direct",
+      "key": "d50-10"
+    },
+    {
+      "chosen": "naive",
+      "expected": "naive",
+      "key": "d50-11"
+    }
+  ]
+}

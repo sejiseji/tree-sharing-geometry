@@ -1,0 +1,13 @@
+{
+  "baseline_overlap": 87,
+  "responsive_overlap": 23,
+  "random_density_only_trials": 200,
+  "random_thinning_min": 83,
+  "random_thinning_median": 86.0,
+  "random_thinning_max": 87,
+  "same_counts": [
+    8679,
+    6943,
+    8599
+  ]
+}

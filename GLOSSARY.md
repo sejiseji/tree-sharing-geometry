@@ -1,0 +1,42 @@
+# Definitions and glossary / 定義・用語索引
+
+## Stable method identifiers / 安定ID
+
+TSG-C* = composition/structure（構造）, TSG-U* = updates（更新）, TSG-E* = environment（環境）, TSG-V* = observation（観測）. 以前の記録・コードと対応できるよう、略称は歴史的識別子として保存する。自然な日本語表示名・版の追記は構わないが、過去定義を黙って変更しない。新たな略称を付与していないE02・E03・U05について、既存担当資料の見出しを採用する。
+
+| ID | Historical acronym / English | 日本語表示名 | Contract and scope / 成立条件と責務 |
+|---|---|---|---|
+| TSG-C01 | STS / Subtree Sharing | 部分樹形共有 | Exact interning of ordered finite subtree records; uniform local attributes and ordered child IDs. 順序付き局所レコードの厳密一致。 |
+| TSG-C02 | OCTS / Organ Connectivity Template Sharing | 器官接続型共有 | Identical vertex count and ordered local face-index lists; other measured attributes retained per organ. 頂点数と順序付き局所面添字が同一の接続だけを共有。 |
+| TSG-C03 | FOCS / Forest Organ Contract Sharing | 森林器官契約共有（器官別構成共有） | Composition and attachment contracts across trunk/branch/leaf/root; shared dictionary of exact connectivity templates. 器官間契約を満たす構成層。 |
+| TSG-U01 | PCS / Path-Copy Sharing | 局所経路分離・再結合 | Transactional local occurrence-path update; unchanged records retained and candidate validated prior to commit. 経路上の祖先のみ再構成し、全候補検査・拒否・ロールバック。 |
+| TSG-U02 | CGS / Conditional Growth Sharing | 条件付き成長共有 | Memoization under matching complete local attributes, assigned budget and signals. 有限整数成長規則、局所属性・割当・外部信号の一致。 |
+| TSG-U03 | POGS / Progressive Organ Growth Sharing | 段階器官成長共有 | Prefix of an immutable guide; preceding-tick parent socket condition and finite cell grants; maturity restores original payload. 不変ガイドの整数接頭部・親の前時刻条件・有限資源枠。 |
+| TSG-U04 | RGS / Radial Growth Sharing | 断面肥大共有 | Ring-centered scale with bounded integer coefficient, synchronized seam and taper, exact original at maturity. 同中心断面・整数係数・対応境界・時刻同期。 |
+| TSG-U05 | Pruning and regrowth (research candidate; English display description) | 剪定・再成長（研究候補） | Remove target and descendants; retain untouched IDs and state; generate fresh IDs at valid sockets. 対象＋子孫除去、残存器官不変、新規ID。 |
+| TSG-E01 | NES / Neighborhood Environment Sharing | 近隣環境契約 | Complete dependency keys for finite shared demands and supplies; pure proposal is separate from allocation. 近隣光列・土壌セルの完全な依存キー、配分保存。 |
+| TSG-E02 | Organ Resource Transport Contract | 器官間資源輸送契約 | Separate integer token ledgers and one-tick transit in a three-node-per-individual abstraction. 物理量でない水・炭素トークン、1ティック遅延、独立収支。 |
+| TSG-E03 | Forest Temporal Response Sharing | 森林経時応答共有 | Time-snapshot, bounded target changes, residual credit and append-only finite guides; updates support-dependent fields. 有限目標変化・残差・既成接頭列保持、支持の差分。 |
+| TSG-V01 | VCTS / View-Conditioned Tree Sharing | 視点条件付き樹形共有（視点依存詳細度選択） | Conservative projected-size selection and hysteresis for tested perspective settings; immutable growth state. 葉の幾何投影上限と表現切替。 |
+| TSG-V02 | DLFS / Depth-Layer Foliage Sharing | 深度層葉群共有（奥行き層による葉群代理描画） | Fixed observation, near geometry and rear color/optional depth proxy; direct fallback outside contract. 固定視点と遮蔽条件、奥行き層代理、契約外は直接法。 |
+| TSG-V02-A | DLFS finite-view approximate contract | 許容誤差付きDLFS（有限視点契約） | Explicit pixel/temporal budgets on individually certified observation states; direct fallback. V02下位条件であって独立生育演算ではない。 |
+
+The term “DLFS-D” in the depth experiment denotes the optional nearest-depth extension of DLFS; it is not an additional top-level operator. 「DLFS-D」は最近接深度付加方式の実験名。
+
+## Concept boundaries / 概念境界
+
+- **Organ / 器官**: finite modeled element such as a branch tube or leaf blade, not a biological tissue claim.
+- **Occurrence / 出現**: an instance/path of a record; exact sharing of a record is distinct from object/world placement.
+- **Socket / ソケット**: explicitly indexed attachment site, with separately checked geometry/attributes. Parent relations do not ensure a water-tight union.
+- **Stable ID / 永続ID**: introduced in the pruning/regrowth study; old PCS occurrence paths and bank-local record IDs are not persistent IDs.
+- **Exact payload / 厳密配列**: byte- or value-equal declared arrays under the study's normalization; no automatic guarantee for whole Blender files, GLB, all attributes, or render output.
+- **Observation / 観測契約**: the view, rendering conditions, required outputs and relevant history. A view camera does not define shadows or reflections automatically.
+- **Approximate representation / 近似表示**: accepted only against specified error/observation criteria; projected geometry bounds are not pixel-color or perceptual guarantees.
+- **Growth / 成長**: deterministic finite growth ticks or guided-prefix updates, not elapsed biological years.
+- **Water and carbon / 水・炭素**: abstract independent tokens in E02; no physical units or validated biological transport equations.
+- **Dependency key / 依存キー**: all inputs that determine a pure result, including changed/removed support; shape similarity and distance alone are not enough.
+- **Shared proposal / 提案共有**: memoization of a pure proposal function under identical keys. A global allocation or individual's history cannot be duplicated from that key alone.
+
+## Versioning / 版管理
+
+Keep the stable method ID and original term in all references. A redefinition must state the previous version, changed assumptions, compatibility/rollback semantics, and tests. Display aliases do not change an implementation contract. The initial v1.0 finite-tree prototype is historical evidence; later Canopy-based work is not silently substituted for its original artifacts.

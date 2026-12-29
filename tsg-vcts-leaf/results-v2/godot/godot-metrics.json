@@ -1,0 +1,92 @@
+{
+  "renderer": "mobile",
+  "runs": [
+    {
+      "gpu_median_ms": 2.01200008392334,
+      "gpu_p95_ms": 2.47099995613098,
+      "levels": [
+        16,
+        0,
+        0
+      ],
+      "mode": "full-1",
+      "render_cpu_median_ms": 0.111000001430511,
+      "select_median_us": 0.0,
+      "triangles": 4714512,
+      "wall_median_ms": 16.613,
+      "wall_p95_ms": 17.385
+    },
+    {
+      "gpu_median_ms": 0.791999995708466,
+      "gpu_p95_ms": 0.842999994754791,
+      "levels": [
+        0,
+        0,
+        16
+      ],
+      "mode": "adaptive-1",
+      "render_cpu_median_ms": 0.112999998033047,
+      "select_median_us": 38.0,
+      "triangles": 2429472,
+      "wall_median_ms": 16.645,
+      "wall_p95_ms": 17.331
+    },
+    {
+      "gpu_median_ms": 0.814999997615814,
+      "gpu_p95_ms": 1.71000003814697,
+      "levels": [
+        0,
+        0,
+        16
+      ],
+      "mode": "adaptive-2",
+      "render_cpu_median_ms": 0.115000002086163,
+      "select_median_us": 43.0,
+      "triangles": 2429472,
+      "wall_median_ms": 16.663,
+      "wall_p95_ms": 17.592
+    },
+    {
+      "gpu_median_ms": 1.69099998474121,
+      "gpu_p95_ms": 1.942999958992,
+      "levels": [
+        16,
+        0,
+        0
+      ],
+      "mode": "full-2",
+      "render_cpu_median_ms": 0.115000002086163,
+      "select_median_us": 0.0,
+      "triangles": 4714512,
+      "wall_median_ms": 16.639,
+      "wall_p95_ms": 17.267
+    }
+  ],
+  "transitions": [
+    {
+      "label": "near",
+      "level": 0,
+      "near_resource": true
+    },
+    {
+      "label": "mid",
+      "level": 1,
+      "near_resource": false
+    },
+    {
+      "label": "far",
+      "level": 2,
+      "near_resource": false
+    },
+    {
+      "label": "zoom",
+      "level": 0,
+      "near_resource": true
+    },
+    {
+      "label": "return",
+      "level": 0,
+      "near_resource": true
+    }
+  ]
+}

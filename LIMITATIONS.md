@@ -1,0 +1,33 @@
+# Scope and limitations / 適用範囲と限界
+
+## Evidence boundaries / 検証の区別
+
+| Claim category | What is established | What is not established |
+|---|---|---|
+| Finite mathematics | Lean verifies stated finite arithmetic, order, bounds and contract propositions. | Full Rust/Python/Godot refinement, formal floating-point rounding, broad physical theorems. |
+| Declared mesh payload | Exact restoration and independent hashes for selected Canopy/FOCS and mature guided-growth arrays in tested samples. | Whole project/file equivalence, all mesh attributes, arbitrary transformations, watertight geometry, collision-free surfaces. |
+| Geometric design | Root/branch/leaf placement, sockets, sampled radii, selected invariants and actual renders. | Biological identification, generally natural-looking geometry, calibrated botanical morphology, mechanics or soil resistance. |
+| Environment & growth | Deterministic finite demands, supply budgets, allocation, delayed transport tokens, bounded stage or target updates. | Real water transport, photosynthesis, carbon metabolism, root physiology, response to actual soil/weather, validated time or scaling. |
+| Observation | Exact or measured approximation for specified render conditions; finite calibrated trajectories with fallback. | General image equivalence under arbitrary views, dynamic light, shadow, wind, reflection, translucent foliage, new occluders or movement outside the tested contract. |
+| Performance | Individual case measurements on Mac M4 Pro, separately reported CPU/GPU/wall times, counts and sizes. | General FPS/RAM/VRAM improvements, device-independent timings, real-game benefits, universal advantage of sharing. |
+| Integration | The combined execution path requires its own tests and conditions. | Combining separately verified components is not a proof of every possible combination, nor a field validation. |
+
+## Negative examples worth retaining / 残すべき反例
+
+- Early finite-tree skeletal art was visually unconvincing; form design and a valid sharing contract are different goals.
+- Natural shape variation can reduce exact subtree reuse. Equal topology does not imply interchangeable geometry: swapping branches between same-connectivity specimens can violate sockets.
+- An old saved mesh may not be bit-identical to a regenerated specimen. The two baselines must not be mixed.
+- Congruent organs with different environments, or different allocation results, must not automatically share their updates.
+- A resource proposal cache may increase computation costs even with numerous hits. Reduced evaluation counts are not a measured runtime reduction.
+- A newly introduced obstacle in an empty upstream light cell may affect existing downstream dependencies; old and new supports matter.
+- A growth tick does not certify an arbitrary new branch; POGS uses an immutable guide, RGS a separate radial deformation, U05 a finite local regrowth heuristic.
+- Independent radial factors or times at a seam can create unacceptable gaps; finite synchronization is tested, not all growth histories.
+- Depth and view distance alone do not justify discarding a rear surface. Holes, new occlusion, angular changes, shadows, and parallax can invalidate a proxy.
+- A nearest-depth texture cannot reconstruct unobserved disoccluded surfaces. Small geometric parallax can still exceed pixel-error budgets.
+- Far-view triangle and GPU-time reductions did not establish full-frame improvement. Proxy time can be slower, and bake/readback/storage costs matter.
+
+## 日本語の要約
+
+本研究の「厳密」は、指定した有限データや成立条件についての語です。実植物の生理・力学・成長時間・適用可能樹種を保証しません。造形の接続条件が正しくても、視覚的な美しさや水密性は別の評価です。カメラ用の描画省略は影・反射・衝突や生育状態にまで適用しないよう分離します。計算量・評価数・保存配列の減少と、同一条件の実測CPU/GPU時間・フレームレートを混同しないことが重要です。
+
+初期試作の不自然な形状、接続不一致、予算競合、差分依存キーの失敗、キャッシュによる速度逆転、DLFSの未知視点不合格を隠さず、直接法への復帰と限定条件を確認する研究として扱います。

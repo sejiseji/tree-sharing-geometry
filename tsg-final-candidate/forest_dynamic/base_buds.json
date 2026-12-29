@@ -1,0 +1,914 @@
+[
+  {
+    "id": "0-wood-0",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 343,
+    "start_mm": [
+      -7597,
+      -518,
+      5006
+    ],
+    "step_mm": [
+      -120,
+      -8,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-1",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 804,
+    "start_mm": [
+      -5542,
+      -3669,
+      6049
+    ],
+    "step_mm": [
+      -39,
+      -114,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-2",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 106,
+    "start_mm": [
+      -2431,
+      -4717,
+      4176
+    ],
+    "step_mm": [
+      49,
+      -110,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-3",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 493,
+    "start_mm": [
+      -1283,
+      -1126,
+      5869
+    ],
+    "step_mm": [
+      116,
+      -31,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-4",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 929,
+    "start_mm": [
+      -1518,
+      554,
+      7007
+    ],
+    "step_mm": [
+      115,
+      34,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-5",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 244,
+    "start_mm": [
+      -2972,
+      3567,
+      5968
+    ],
+    "step_mm": [
+      42,
+      113,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-6",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 229,
+    "start_mm": [
+      -4625,
+      3023,
+      4304
+    ],
+    "step_mm": [
+      -8,
+      120,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-wood-7",
+    "tree": 0,
+    "role": "wood",
+    "guide_id": 334,
+    "start_mm": [
+      -7169,
+      182,
+      4126
+    ],
+    "step_mm": [
+      -118,
+      21,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-0",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1656,
+    "start_mm": [
+      -6248,
+      -836,
+      -166
+    ],
+    "step_mm": [
+      -115,
+      -33,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-1",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1978,
+    "start_mm": [
+      -6159,
+      -3487,
+      -585
+    ],
+    "step_mm": [
+      -58,
+      -105,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-2",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1618,
+    "start_mm": [
+      -2806,
+      -2146,
+      -207
+    ],
+    "step_mm": [
+      78,
+      -91,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-3",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1965,
+    "start_mm": [
+      -1182,
+      -926,
+      -432
+    ],
+    "step_mm": [
+      118,
+      -23,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-4",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1574,
+    "start_mm": [
+      -1808,
+      -279,
+      -411
+    ],
+    "step_mm": [
+      120,
+      1,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-5",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1884,
+    "start_mm": [
+      -2949,
+      1767,
+      -324
+    ],
+    "step_mm": [
+      69,
+      98,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-6",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1805,
+    "start_mm": [
+      -5880,
+      1502,
+      -358
+    ],
+    "step_mm": [
+      -76,
+      93,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "0-root-7",
+    "tree": 0,
+    "role": "root",
+    "guide_id": 1971,
+    "start_mm": [
+      -6958,
+      1550,
+      -253
+    ],
+    "step_mm": [
+      -97,
+      70,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-0",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 11413,
+    "start_mm": [
+      -2681,
+      258,
+      5083
+    ],
+    "step_mm": [
+      -119,
+      -15,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-1",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 11105,
+    "start_mm": [
+      -731,
+      -2780,
+      4696
+    ],
+    "step_mm": [
+      -25,
+      -117,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-2",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 11110,
+    "start_mm": [
+      462,
+      -2627,
+      3986
+    ],
+    "step_mm": [
+      17,
+      -119,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-3",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 10817,
+    "start_mm": [
+      1989,
+      41,
+      3774
+    ],
+    "step_mm": [
+      116,
+      -32,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-4",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 10842,
+    "start_mm": [
+      2615,
+      2064,
+      4584
+    ],
+    "step_mm": [
+      105,
+      59,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-5",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 11231,
+    "start_mm": [
+      780,
+      2828,
+      6107
+    ],
+    "step_mm": [
+      40,
+      113,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-6",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 10958,
+    "start_mm": [
+      -2481,
+      3776,
+      3803
+    ],
+    "step_mm": [
+      -74,
+      95,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-wood-7",
+    "tree": 1,
+    "role": "wood",
+    "guide_id": 10942,
+    "start_mm": [
+      -2482,
+      3003,
+      4488
+    ],
+    "step_mm": [
+      -86,
+      83,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-0",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12350,
+    "start_mm": [
+      -1320,
+      -660,
+      -143
+    ],
+    "step_mm": [
+      -87,
+      -83,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-1",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12296,
+    "start_mm": [
+      -93,
+      -1572,
+      -512
+    ],
+    "step_mm": [
+      -5,
+      -120,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-2",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12364,
+    "start_mm": [
+      806,
+      -2689,
+      -474
+    ],
+    "step_mm": [
+      29,
+      -117,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-3",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12368,
+    "start_mm": [
+      2027,
+      -1022,
+      -301
+    ],
+    "step_mm": [
+      94,
+      -75,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-4",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12623,
+    "start_mm": [
+      3152,
+      1410,
+      -379
+    ],
+    "step_mm": [
+      116,
+      30,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-5",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12658,
+    "start_mm": [
+      425,
+      3300,
+      -209
+    ],
+    "step_mm": [
+      19,
+      119,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-6",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12346,
+    "start_mm": [
+      -953,
+      2448,
+      -282
+    ],
+    "step_mm": [
+      -55,
+      107,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "1-root-7",
+    "tree": 1,
+    "role": "root",
+    "guide_id": 12357,
+    "start_mm": [
+      -2580,
+      1721,
+      -362
+    ],
+    "step_mm": [
+      -110,
+      48,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-0",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 20111,
+    "start_mm": [
+      1894,
+      -2145,
+      7244
+    ],
+    "step_mm": [
+      -101,
+      -65,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-1",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 19873,
+    "start_mm": [
+      3606,
+      -5907,
+      4622
+    ],
+    "step_mm": [
+      -21,
+      -118,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-2",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 19858,
+    "start_mm": [
+      5066,
+      -5431,
+      4905
+    ],
+    "step_mm": [
+      11,
+      -119,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-3",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 20257,
+    "start_mm": [
+      8601,
+      -2578,
+      6137
+    ],
+    "step_mm": [
+      105,
+      -57,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-4",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 19956,
+    "start_mm": [
+      7307,
+      1251,
+      4498
+    ],
+    "step_mm": [
+      102,
+      62,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-5",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 19998,
+    "start_mm": [
+      6028,
+      2941,
+      5741
+    ],
+    "step_mm": [
+      47,
+      110,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-6",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 20335,
+    "start_mm": [
+      2546,
+      1690,
+      6564
+    ],
+    "step_mm": [
+      -84,
+      86,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-wood-7",
+    "tree": 2,
+    "role": "wood",
+    "guide_id": 20342,
+    "start_mm": [
+      2064,
+      1573,
+      6766
+    ],
+    "step_mm": [
+      -95,
+      74,
+      60
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-0",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21107,
+    "start_mm": [
+      3191,
+      -757,
+      -162
+    ],
+    "step_mm": [
+      -116,
+      -29,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-1",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21538,
+    "start_mm": [
+      3399,
+      -3760,
+      -496
+    ],
+    "step_mm": [
+      -40,
+      -113,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-2",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21225,
+    "start_mm": [
+      5288,
+      -2510,
+      -128
+    ],
+    "step_mm": [
+      37,
+      -114,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-3",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21247,
+    "start_mm": [
+      7862,
+      -404,
+      -377
+    ],
+    "step_mm": [
+      120,
+      0,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-4",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21519,
+    "start_mm": [
+      8081,
+      371,
+      -477
+    ],
+    "step_mm": [
+      117,
+      26,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-5",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21547,
+    "start_mm": [
+      4834,
+      2031,
+      -221
+    ],
+    "step_mm": [
+      12,
+      119,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-6",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21526,
+    "start_mm": [
+      2688,
+      1974,
+      -433
+    ],
+    "step_mm": [
+      -75,
+      93,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  },
+  {
+    "id": "2-root-7",
+    "tree": 2,
+    "role": "root",
+    "guide_id": 21530,
+    "start_mm": [
+      2478,
+      1582,
+      -488
+    ],
+    "step_mm": [
+      -88,
+      82,
+      -45
+    ],
+    "goal": 500,
+    "credit": 0,
+    "segments": []
+  }
+]

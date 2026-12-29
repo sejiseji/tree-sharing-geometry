@@ -1,0 +1,1174 @@
+{
+  "budget": {
+    "mae": 3,
+    "bad_frac": 0.06,
+    "silhouette_iou": 0.98,
+    "tilemax": 30,
+    "tile95": 12,
+    "temporal": 4.5
+  },
+  "samples": [
+    {
+      "distance": 14.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d14-0",
+      "type": "path",
+      "naive": {
+        "roi": 236474,
+        "mae": 0.061569841363814486,
+        "bad_frac": 0.0017084330624085524,
+        "silhouette_iou": 0.9997208995492105,
+        "tilemax": 2.982905982905983,
+        "tile95": 0.4456972470702448
+      },
+      "warp": {
+        "roi": 236474,
+        "mae": 0.061569841363814486,
+        "bad_frac": 0.0017084330624085524,
+        "silhouette_iou": 0.9997208995492105,
+        "tilemax": 2.982905982905983,
+        "tile95": 0.4456972470702448
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.0,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.014,
+      "dy": -0.007,
+      "label": "d14-1",
+      "type": "path",
+      "naive": {
+        "roi": 237269,
+        "mae": 1.1842999577132565,
+        "bad_frac": 0.024246741040759644,
+        "silhouette_iou": 0.9932903160547732,
+        "tilemax": 31.715789473684207,
+        "tile95": 6.317527652086476
+      },
+      "warp": {
+        "roi": 236820,
+        "mae": 1.0530811023843707,
+        "bad_frac": 0.021151085212397603,
+        "silhouette_iou": 0.9939152098640317,
+        "tilemax": 27.728937728937726,
+        "tile95": 5.725387767584098
+      },
+      "naive_pass": false,
+      "warp_pass": true,
+      "choice": "warp",
+      "plane_parallax_upper_px": 0.47042785461958725,
+      "temporal_naive": 1.1974659122229607,
+      "temporal_warp": 1.070331662506511,
+      "temporal_selected": 1.070331662506511
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.029,
+      "dy": -0.015,
+      "label": "d14-2",
+      "type": "path",
+      "naive": {
+        "roi": 237663,
+        "mae": 1.6967821382938586,
+        "bad_frac": 0.033425480617513034,
+        "silhouette_iou": 0.9901162570530541,
+        "tilemax": 25.32432432432432,
+        "tile95": 8.958678300865802
+      },
+      "warp": {
+        "roi": 236725,
+        "mae": 1.2226324497483014,
+        "bad_frac": 0.021831238779174148,
+        "silhouette_iou": 0.9925314183123878,
+        "tilemax": 18.10344827586207,
+        "tile95": 6.2936507936507935
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.9744576988548592,
+      "temporal_naive": 2.733020834595037,
+      "temporal_warp": 2.1317460381722757,
+      "temporal_selected": 2.601068426110622
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.044,
+      "dy": -0.023,
+      "label": "d14-3",
+      "type": "path",
+      "naive": {
+        "roi": 237335,
+        "mae": 1.3943427363571885,
+        "bad_frac": 0.026266669475635704,
+        "silhouette_iou": 0.9916362946889418,
+        "tilemax": 26.85496183206107,
+        "tile95": 7.540728291316527
+      },
+      "warp": {
+        "roi": 236690,
+        "mae": 1.0795104707986536,
+        "bad_frac": 0.01968819975495374,
+        "silhouette_iou": 0.9935104989648907,
+        "tilemax": 22.235294117647058,
+        "tile95": 5.868132183908052
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 1.4784875430901312,
+      "temporal_naive": 2.918336013446356,
+      "temporal_warp": 2.1546422778052183,
+      "temporal_selected": 2.918336013446356
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.06,
+      "dy": -0.031,
+      "label": "d14-4",
+      "type": "path",
+      "naive": {
+        "roi": 238115,
+        "mae": 2.430957030566463,
+        "bad_frac": 0.045377233689603766,
+        "silhouette_iou": 0.985427209541608,
+        "tilemax": 40.054054054054056,
+        "tile95": 11.820858006415
+      },
+      "warp": {
+        "roi": 236637,
+        "mae": 1.5150617471767587,
+        "bad_frac": 0.024036815882554293,
+        "silhouette_iou": 0.990326956477643,
+        "tilemax": 26.16161616161616,
+        "tile95": 8.022715851987185
+      },
+      "naive_pass": false,
+      "warp_pass": true,
+      "choice": "warp",
+      "plane_parallax_upper_px": 2.016119376941088,
+      "temporal_naive": 3.609750302053967,
+      "temporal_warp": 2.4282281844988898,
+      "temporal_selected": 2.7411789921505667
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.088,
+      "dy": -0.046,
+      "label": "d14-5",
+      "type": "path",
+      "naive": {
+        "roi": 238419,
+        "mae": 2.9827222942243137,
+        "bad_frac": 0.05509208578175397,
+        "silhouette_iou": 0.9819813018257773,
+        "tilemax": 54.44615384615384,
+        "tile95": 16.335647362132935
+      },
+      "warp": {
+        "roi": 236577,
+        "mae": 1.8137237911264972,
+        "bad_frac": 0.027927482384170903,
+        "silhouette_iou": 0.9883505158996859,
+        "tilemax": 33.439153439153436,
+        "tile95": 10.372211553638135
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 2.9569750861802624,
+      "temporal_naive": 4.971033165744666,
+      "temporal_warp": 3.0570336234041484,
+      "temporal_selected": 1.4202285973849684
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.12,
+      "dy": -0.06,
+      "label": "d14-6",
+      "type": "path",
+      "naive": {
+        "roi": 239158,
+        "mae": 4.015942041105323,
+        "bad_frac": 0.07369605030983702,
+        "silhouette_iou": 0.9756186286889839,
+        "tilemax": 68.03117505995205,
+        "tile95": 20.717610062893034
+      },
+      "warp": {
+        "roi": 236494,
+        "mae": 2.2410787024899856,
+        "bad_frac": 0.031273520681285784,
+        "silhouette_iou": 0.9850989877121619,
+        "tilemax": 55.31410256410257,
+        "tile95": 11.66170748653812
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 4.032238753882176,
+      "temporal_naive": 6.372107601604471,
+      "temporal_warp": 3.6894366327060233,
+      "temporal_selected": 0.0
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.2,
+      "dy": -0.1,
+      "label": "d14-7",
+      "type": "path",
+      "naive": {
+        "roi": 240011,
+        "mae": 5.283702274756852,
+        "bad_frac": 0.09309573311223236,
+        "silhouette_iou": 0.9675181554178767,
+        "tilemax": 103.15238095238095,
+        "tile95": 28.255144597750963
+      },
+      "warp": {
+        "roi": 236406,
+        "mae": 2.933164414890767,
+        "bad_frac": 0.03899224215967446,
+        "silhouette_iou": 0.9802839183438661,
+        "tilemax": 82.00694444444443,
+        "tile95": 17.113882265275702
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 6.72039792313696,
+      "temporal_naive": 8.040551707558935,
+      "temporal_warp": 4.505905712826913,
+      "temporal_selected": 0.0
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.28,
+      "dy": -0.14,
+      "label": "d14-8",
+      "type": "path",
+      "naive": {
+        "roi": 240469,
+        "mae": 5.848109319704411,
+        "bad_frac": 0.0994514885494596,
+        "silhouette_iou": 0.9635919806711052,
+        "tilemax": 111.96244131455398,
+        "tile95": 31.502627822306053
+      },
+      "warp": {
+        "roi": 236515,
+        "mae": 3.371428168756034,
+        "bad_frac": 0.044001437540959344,
+        "silhouette_iou": 0.9772318880409276,
+        "tilemax": 89.36507936507935,
+        "tile95": 20.943767806267775
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 9.408557092391746,
+      "temporal_naive": 9.61264871116986,
+      "temporal_warp": 5.454765113203929,
+      "temporal_selected": 0.0
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.14,
+      "dy": -0.07,
+      "label": "d14-9",
+      "type": "path",
+      "naive": {
+        "roi": 238814,
+        "mae": 3.569729301185581,
+        "bad_frac": 0.0629820697279054,
+        "silhouette_iou": 0.9780121768405537,
+        "tilemax": 74.8125,
+        "tile95": 18.505733821982393
+      },
+      "warp": {
+        "roi": 236511,
+        "mae": 2.0924086688004646,
+        "bad_frac": 0.03021423950683055,
+        "silhouette_iou": 0.9862754797874095,
+        "tilemax": 61.416666666666664,
+        "tile95": 10.537439158423586
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 4.704278546195873,
+      "temporal_naive": 7.916230908935776,
+      "temporal_warp": 4.615951873409985,
+      "temporal_selected": 0.0
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.07,
+      "dy": -0.035,
+      "label": "d14-10",
+      "type": "path",
+      "naive": {
+        "roi": 237751,
+        "mae": 2.013261773872665,
+        "bad_frac": 0.036710676295788454,
+        "silhouette_iou": 0.9877560977661503,
+        "tilemax": 38.46846846846847,
+        "tile95": 11.48906421057642
+      },
+      "warp": {
+        "roi": 236539,
+        "mae": 1.2892334879237672,
+        "bad_frac": 0.021231171181073732,
+        "silhouette_iou": 0.9918787176744638,
+        "tilemax": 21.757118927973195,
+        "tile95": 8.032584572290428
+      },
+      "naive_pass": false,
+      "warp_pass": true,
+      "choice": "warp",
+      "plane_parallax_upper_px": 2.3521392730979365,
+      "temporal_naive": 4.912097195808488,
+      "temporal_warp": 2.9919420916315964,
+      "temporal_selected": 1.160792046042815
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d14-11",
+      "type": "path",
+      "naive": {
+        "roi": 236474,
+        "mae": 0.061569841363814486,
+        "bad_frac": 0.0017084330624085524,
+        "silhouette_iou": 0.9997208995492105,
+        "tilemax": 2.982905982905983,
+        "tile95": 0.4456972470702448
+      },
+      "warp": {
+        "roi": 236474,
+        "mae": 0.061569841363814486,
+        "bad_frac": 0.0017084330624085524,
+        "silhouette_iou": 0.9997208995492105,
+        "tilemax": 2.982905982905983,
+        "tile95": 0.4456972470702448
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.0,
+      "temporal_naive": 1.8706228301493046,
+      "temporal_warp": 1.2141572666339708,
+      "temporal_selected": 1.2141572666339708
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.017,
+      "dy": 0.009,
+      "label": "d14-12",
+      "type": "held",
+      "naive": {
+        "roi": 237025,
+        "mae": 0.6085349646661744,
+        "bad_frac": 0.013728509650880709,
+        "silhouette_iou": 0.9967176458179517,
+        "tilemax": 14.426356589147286,
+        "tile95": 2.991962398971742
+      },
+      "warp": {
+        "roi": 237008,
+        "mae": 0.614264778685389,
+        "bad_frac": 0.013750590697360426,
+        "silhouette_iou": 0.9966794369810302,
+        "tilemax": 14.426356589147286,
+        "tile95": 2.992120267120264
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.5712338234666416,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.031,
+      "dy": 0.027,
+      "label": "d14-13",
+      "type": "held",
+      "naive": {
+        "roi": 237583,
+        "mae": 1.4246992980698676,
+        "bad_frac": 0.026883236595210937,
+        "silhouette_iou": 0.9914135270621215,
+        "tilemax": 32.31313131313131,
+        "tile95": 8.271448663853727
+      },
+      "warp": {
+        "roi": 236854,
+        "mae": 1.0507387110484376,
+        "bad_frac": 0.018809055367441548,
+        "silhouette_iou": 0.9936247646229323,
+        "tilemax": 31.727272727272727,
+        "tile95": 6.069860279441118
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 1.041661678086229,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.054,
+      "dy": 0.015,
+      "label": "d14-14",
+      "type": "held",
+      "naive": {
+        "roi": 237824,
+        "mae": 1.6980021640653031,
+        "bad_frac": 0.03172093649085038,
+        "silhouette_iou": 0.9897655409041981,
+        "tilemax": 36.620155038759684,
+        "tile95": 9.13121715465464
+      },
+      "warp": {
+        "roi": 236956,
+        "mae": 1.2561952429987002,
+        "bad_frac": 0.0220040851466095,
+        "silhouette_iou": 0.9923150289505225,
+        "tilemax": 27.010928961748633,
+        "tile95": 6.707230571612071
+      },
+      "naive_pass": false,
+      "warp_pass": true,
+      "choice": "warp",
+      "plane_parallax_upper_px": 1.8145074392469793,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.011,
+      "dy": 0.047,
+      "label": "d14-15",
+      "type": "held",
+      "naive": {
+        "roi": 237781,
+        "mae": 1.810461447017774,
+        "bad_frac": 0.03315656002792486,
+        "silhouette_iou": 0.9890655687376199,
+        "tilemax": 56.68376068376068,
+        "tile95": 10.923012857977788
+      },
+      "warp": {
+        "roi": 236876,
+        "mae": 1.287044698492038,
+        "bad_frac": 0.021276955031324405,
+        "silhouette_iou": 0.9919789256826357,
+        "tilemax": 37.36363636363637,
+        "tile95": 7.8620740740740676
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 1.5792935119371856,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": 0.082,
+      "dy": 0.058,
+      "label": "d14-16",
+      "type": "held",
+      "naive": {
+        "roi": 238523,
+        "mae": 2.828855078965131,
+        "bad_frac": 0.05099298600134997,
+        "silhouette_iou": 0.9827521874200811,
+        "tilemax": 59.21818181818182,
+        "tile95": 17.11753515301901
+      },
+      "warp": {
+        "roi": 236785,
+        "mae": 1.7312892849349972,
+        "bad_frac": 0.026614861583292862,
+        "silhouette_iou": 0.9888802077834322,
+        "tilemax": 31.91056910569106,
+        "tile95": 9.937280748426016
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 2.7553631484861536,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 14.0,
+      "dx": -0.095,
+      "dy": -0.038,
+      "label": "d14-17",
+      "type": "held",
+      "naive": {
+        "roi": 239042,
+        "mae": 3.259894356082474,
+        "bad_frac": 0.060068941859589525,
+        "silhouette_iou": 0.9801499318111462,
+        "tilemax": 69.19148936170212,
+        "tile95": 18.037148268398262
+      },
+      "warp": {
+        "roi": 237013,
+        "mae": 1.9543400572964351,
+        "bad_frac": 0.028812765544505996,
+        "silhouette_iou": 0.98713994591014,
+        "tilemax": 47.417840375586856,
+        "tile95": 11.286310793048036
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 3.192189013490056,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d50-0",
+      "type": "path",
+      "naive": {
+        "roi": 17037,
+        "mae": 0.06769579933869421,
+        "bad_frac": 0.0021130480718436345,
+        "silhouette_iou": 0.9997065211011328,
+        "tilemax": 2.0547263681592036,
+        "tile95": 0.2217864923747274
+      },
+      "warp": {
+        "roi": 17037,
+        "mae": 0.06769579933869421,
+        "bad_frac": 0.0021130480718436345,
+        "silhouette_iou": 0.9997065211011328,
+        "tilemax": 2.0547263681592036,
+        "tile95": 0.2217864923747274
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.0,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.014,
+      "dy": -0.007,
+      "label": "d50-1",
+      "type": "path",
+      "naive": {
+        "roi": 17274,
+        "mae": 4.553567982710046,
+        "bad_frac": 0.09615607271043186,
+        "silhouette_iou": 0.9735440546486048,
+        "tilemax": 27.614379084967318,
+        "tile95": 15.211677282377913
+      },
+      "warp": {
+        "roi": 17274,
+        "mae": 4.553567982710046,
+        "bad_frac": 0.09615607271043186,
+        "silhouette_iou": 0.9735440546486048,
+        "tilemax": 27.614379084967318,
+        "tile95": 15.211677282377913
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.04848541836690289,
+      "temporal_naive": 4.4963727259058786,
+      "temporal_warp": 4.4963727259058786,
+      "temporal_selected": 0.06532245884307507
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.029,
+      "dy": -0.015,
+      "label": "d50-2",
+      "type": "path",
+      "naive": {
+        "roi": 17063,
+        "mae": 0.4781886733477896,
+        "bad_frac": 0.011486842876399226,
+        "silhouette_iou": 0.9975971400105491,
+        "tilemax": 3.980392156862745,
+        "tile95": 2.946707516339868
+      },
+      "warp": {
+        "roi": 17063,
+        "mae": 0.4781886733477896,
+        "bad_frac": 0.011486842876399226,
+        "silhouette_iou": 0.9975971400105491,
+        "tilemax": 3.980392156862745,
+        "tile95": 2.946707516339868
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.10043408090287029,
+      "temporal_naive": 4.815202387614251,
+      "temporal_warp": 4.815202387614251,
+      "temporal_selected": 0.46051096813033826
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.044,
+      "dy": -0.023,
+      "label": "d50-3",
+      "type": "path",
+      "naive": {
+        "roi": 17237,
+        "mae": 4.1319448473245535,
+        "bad_frac": 0.08528166154203168,
+        "silhouette_iou": 0.9760399141381911,
+        "tilemax": 29.991869918699187,
+        "tile95": 14.110590915272667
+      },
+      "warp": {
+        "roi": 17234,
+        "mae": 4.13811844802909,
+        "bad_frac": 0.08547058140884299,
+        "silhouette_iou": 0.9759777184635023,
+        "tilemax": 29.991869918699187,
+        "tile95": 14.110590915272667
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.15238274343883768,
+      "temporal_naive": 4.404792540792541,
+      "temporal_warp": 4.410298012009996,
+      "temporal_selected": 0.45965485512553284
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.06,
+      "dy": -0.031,
+      "label": "d50-4",
+      "type": "path",
+      "naive": {
+        "roi": 17081,
+        "mae": 1.4977070038834572,
+        "bad_frac": 0.03541947192787308,
+        "silhouette_iou": 0.9917452139804461,
+        "tilemax": 11.133333333333335,
+        "tile95": 5.928223270440251
+      },
+      "warp": {
+        "roi": 17081,
+        "mae": 1.4977070038834572,
+        "bad_frac": 0.03541947192787308,
+        "silhouette_iou": 0.9917452139804461,
+        "tilemax": 11.133333333333335,
+        "tile95": 5.928223270440251
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.20779465014386955,
+      "temporal_naive": 5.335169570919993,
+      "temporal_warp": 5.340753649258906,
+      "temporal_selected": 1.443128184878058
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.088,
+      "dy": -0.046,
+      "label": "d50-5",
+      "type": "path",
+      "naive": {
+        "roi": 17140,
+        "mae": 1.8502139245429794,
+        "bad_frac": 0.04288214702450408,
+        "silhouette_iou": 0.9898483080513419,
+        "tilemax": 12.615384615384613,
+        "tile95": 6.911109372555155
+      },
+      "warp": {
+        "roi": 17140,
+        "mae": 1.8502139245429794,
+        "bad_frac": 0.04288214702450408,
+        "silhouette_iou": 0.9898483080513419,
+        "tilemax": 12.615384615384613,
+        "tile95": 6.911109372555155
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.30476548687767535,
+      "temporal_naive": 3.0653637948435635,
+      "temporal_warp": 3.0653637948435635,
+      "temporal_selected": 3.0653637948435635
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.12,
+      "dy": -0.06,
+      "label": "d50-6",
+      "type": "path",
+      "naive": {
+        "roi": 17123,
+        "mae": 2.0220561038758786,
+        "bad_frac": 0.04654558196577702,
+        "silhouette_iou": 0.9891958184897506,
+        "tilemax": 12.266666666666666,
+        "tile95": 7.253166368515207
+      },
+      "warp": {
+        "roi": 17123,
+        "mae": 2.0220561038758786,
+        "bad_frac": 0.04654558196577702,
+        "silhouette_iou": 0.9891958184897506,
+        "tilemax": 12.266666666666666,
+        "tile95": 7.253166368515207
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.4155893002877391,
+      "temporal_naive": 3.580627438052854,
+      "temporal_warp": 3.580627438052854,
+      "temporal_selected": 3.580627438052854
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.2,
+      "dy": -0.1,
+      "label": "d50-7",
+      "type": "path",
+      "naive": {
+        "roi": 17129,
+        "mae": 1.9578881818358729,
+        "bad_frac": 0.036079163990892636,
+        "silhouette_iou": 0.9876233288574932,
+        "tilemax": 11.841666666666667,
+        "tile95": 7.247803109713483
+      },
+      "warp": {
+        "roi": 17100,
+        "mae": 1.9067446393762184,
+        "bad_frac": 0.03497076023391813,
+        "silhouette_iou": 0.9880116959064328,
+        "tilemax": 12.81388888888889,
+        "tile95": 7.814681603773583
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.6926488338128985,
+      "temporal_naive": 3.546213915942792,
+      "temporal_warp": 3.5001316967813305,
+      "temporal_selected": 3.546213915942792
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.28,
+      "dy": -0.14,
+      "label": "d50-8",
+      "type": "path",
+      "naive": {
+        "roi": 17270,
+        "mae": 4.916290291449527,
+        "bad_frac": 0.09403590040532715,
+        "silhouette_iou": 0.9696583671105964,
+        "tilemax": 25.21474358974359,
+        "tile95": 14.847999183340137
+      },
+      "warp": {
+        "roi": 17099,
+        "mae": 4.3234692087256565,
+        "bad_frac": 0.08123282063278554,
+        "silhouette_iou": 0.9733902567401602,
+        "tilemax": 25.607843137254903,
+        "tile95": 13.20881753312946
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.9697083673380581,
+      "temporal_naive": 6.15564767201875,
+      "temporal_warp": 5.543925266466488,
+      "temporal_selected": 1.7705858543195536
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.14,
+      "dy": -0.07,
+      "label": "d50-9",
+      "type": "path",
+      "naive": {
+        "roi": 17172,
+        "mae": 2.9753474648652847,
+        "bad_frac": 0.05759375727929187,
+        "silhouette_iou": 0.9820638248311204,
+        "tilemax": 19.69298245614035,
+        "tile95": 11.216097766540233
+      },
+      "warp": {
+        "roi": 17136,
+        "mae": 2.8685029567382507,
+        "bad_frac": 0.05619747899159664,
+        "silhouette_iou": 0.9827847805788982,
+        "tilemax": 19.69298245614035,
+        "tile95": 11.12734845500083
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.48485418366902905,
+      "temporal_naive": 6.790088706925964,
+      "temporal_warp": 6.16663242595446,
+      "temporal_selected": 2.628358797606187
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.07,
+      "dy": -0.035,
+      "label": "d50-10",
+      "type": "path",
+      "naive": {
+        "roi": 17225,
+        "mae": 4.158993710691824,
+        "bad_frac": 0.08626995645863571,
+        "silhouette_iou": 0.9756748911465892,
+        "tilemax": 33.23809523809524,
+        "tile95": 14.148094753505198
+      },
+      "warp": {
+        "roi": 17225,
+        "mae": 4.158993710691824,
+        "bad_frac": 0.08626995645863571,
+        "silhouette_iou": 0.9756748911465892,
+        "tilemax": 33.23809523809524,
+        "tile95": 14.148094753505198
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.24242709183451452,
+      "temporal_naive": 6.287916380721111,
+      "temporal_warp": 6.205675632827775,
+      "temporal_selected": 2.708331124657655
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.0,
+      "dy": 0.0,
+      "label": "d50-11",
+      "type": "path",
+      "naive": {
+        "roi": 17037,
+        "mae": 0.06769579933869421,
+        "bad_frac": 0.0021130480718436345,
+        "silhouette_iou": 0.9997065211011328,
+        "tilemax": 2.0547263681592036,
+        "tile95": 0.2217864923747274
+      },
+      "warp": {
+        "roi": 17037,
+        "mae": 0.06769579933869421,
+        "bad_frac": 0.0021130480718436345,
+        "silhouette_iou": 0.9997065211011328,
+        "tilemax": 2.0547263681592036,
+        "tile95": 0.2217864923747274
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.0,
+      "temporal_naive": 3.856935905589711,
+      "temporal_warp": 3.856935905589711,
+      "temporal_selected": 0.06135404475653438
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.017,
+      "dy": 0.009,
+      "label": "d50-12",
+      "type": "held",
+      "naive": {
+        "roi": 17220,
+        "mae": 3.8275067750677505,
+        "bad_frac": 0.08019744483159118,
+        "silhouette_iou": 0.9776422764227642,
+        "tilemax": 21.881278538812783,
+        "tile95": 13.889446504237286
+      },
+      "warp": {
+        "roi": 17220,
+        "mae": 3.8275067750677505,
+        "bad_frac": 0.08019744483159118,
+        "silhouette_iou": 0.9776422764227642,
+        "tilemax": 21.881278538812783,
+        "tile95": 13.889446504237286
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.05887515087409637,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.031,
+      "dy": 0.027,
+      "label": "d50-13",
+      "type": "held",
+      "naive": {
+        "roi": 17094,
+        "mae": 1.6877266877266877,
+        "bad_frac": 0.037381537381537384,
+        "silhouette_iou": 0.9904059904059904,
+        "tilemax": 10.038251366120218,
+        "tile95": 6.124599408042451
+      },
+      "warp": {
+        "roi": 17094,
+        "mae": 1.6877266877266877,
+        "bad_frac": 0.037381537381537384,
+        "silhouette_iou": 0.9904059904059904,
+        "tilemax": 10.038251366120218,
+        "tile95": 6.124599408042451
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.10736056924099927,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.054,
+      "dy": 0.015,
+      "label": "d50-14",
+      "type": "held",
+      "naive": {
+        "roi": 17075,
+        "mae": 1.7544948755490484,
+        "bad_frac": 0.036896046852122985,
+        "silhouette_iou": 0.9893997071742313,
+        "tilemax": 11.200000000000003,
+        "tile95": 5.844007936507935
+      },
+      "warp": {
+        "roi": 17072,
+        "mae": 1.7304943767572634,
+        "bad_frac": 0.03660965323336458,
+        "silhouette_iou": 0.9895149953139644,
+        "tilemax": 11.200000000000003,
+        "tile95": 5.67421497584541
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.1870151851294826,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.011,
+      "dy": 0.047,
+      "label": "d50-15",
+      "type": "held",
+      "naive": {
+        "roi": 17172,
+        "mae": 2.6297460982995573,
+        "bad_frac": 0.05893314698346145,
+        "silhouette_iou": 0.985616119263918,
+        "tilemax": 20.684848484848484,
+        "tile95": 8.753021442495125
+      },
+      "warp": {
+        "roi": 17172,
+        "mae": 2.6297460982995573,
+        "bad_frac": 0.05893314698346145,
+        "silhouette_iou": 0.985616119263918,
+        "tilemax": 20.684848484848484,
+        "tile95": 8.753021442495125
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.16277247594603114,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": 0.082,
+      "dy": 0.058,
+      "label": "d50-16",
+      "type": "held",
+      "naive": {
+        "roi": 17129,
+        "mae": 2.352657286862436,
+        "bad_frac": 0.04682118045420048,
+        "silhouette_iou": 0.9861054352268084,
+        "tilemax": 18.858585858585858,
+        "tile95": 11.186460002322065
+      },
+      "warp": {
+        "roi": 17105,
+        "mae": 2.261638897008672,
+        "bad_frac": 0.04565916398713826,
+        "silhouette_iou": 0.9866705641625256,
+        "tilemax": 18.858585858585858,
+        "tile95": 8.846028483335777
+      },
+      "naive_pass": true,
+      "warp_pass": true,
+      "choice": "naive",
+      "plane_parallax_upper_px": 0.28398602186328836,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    },
+    {
+      "distance": 50.0,
+      "dx": -0.095,
+      "dy": -0.038,
+      "label": "d50-17",
+      "type": "held",
+      "naive": {
+        "roi": 17293,
+        "mae": 4.621118371595443,
+        "bad_frac": 0.09310125484300005,
+        "silhouette_iou": 0.9724165847452727,
+        "tilemax": 27.67676767676768,
+        "tile95": 18.75147840407217
+      },
+      "warp": {
+        "roi": 17223,
+        "mae": 4.4820491977781645,
+        "bad_frac": 0.08964756430354757,
+        "silhouette_iou": 0.9731173430877316,
+        "tilemax": 24.604166666666668,
+        "tile95": 16.595367197062423
+      },
+      "naive_pass": false,
+      "warp_pass": false,
+      "choice": "direct",
+      "plane_parallax_upper_px": 0.3290081960611268,
+      "temporal_naive": null,
+      "temporal_warp": null,
+      "temporal_selected": null
+    }
+  ],
+  "summary": {
+    "14_path": {
+      "count": 12,
+      "naive_pass": 4,
+      "warp_pass": 7,
+      "either_pass": 7,
+      "warp_mae_mean": 1.5612052239019356,
+      "naive_mae_mean": 2.5452490458756283,
+      "bound_0.25": {
+        "count": 2,
+        "pass_warp": 2
+      },
+      "bound_0.5": {
+        "count": 3,
+        "pass_warp": 3
+      },
+      "bound_1.0": {
+        "count": 4,
+        "pass_warp": 4
+      }
+    },
+    "14_held": {
+      "count": 6,
+      "naive_pass": 1,
+      "warp_pass": 2,
+      "either_pass": 2,
+      "warp_mae_mean": 1.315645462242666,
+      "naive_mae_mean": 1.9384078848111208,
+      "bound_0.25": {
+        "count": 0,
+        "pass_warp": 0
+      },
+      "bound_0.5": {
+        "count": 0,
+        "pass_warp": 0
+      },
+      "bound_1.0": {
+        "count": 1,
+        "pass_warp": 1
+      }
+    },
+    "50_path": {
+      "count": 12,
+      "naive_pass": 8,
+      "warp_pass": 8,
+      "either_pass": 8,
+      "warp_mae_mean": 2.3277461875498817,
+      "naive_mae_mean": 2.389799148600383,
+      "bound_0.25": {
+        "count": 7,
+        "pass_warp": 4
+      },
+      "bound_0.5": {
+        "count": 10,
+        "pass_warp": 7
+      },
+      "bound_1.0": {
+        "count": 12,
+        "pass_warp": 8
+      }
+    },
+    "50_held": {
+      "count": 6,
+      "naive_pass": 4,
+      "warp_pass": 4,
+      "either_pass": 4,
+      "warp_mae_mean": 2.769860338773016,
+      "naive_mae_mean": 2.812208349183487,
+      "bound_0.25": {
+        "count": 4,
+        "pass_warp": 3
+      },
+      "bound_0.5": {
+        "count": 6,
+        "pass_warp": 4
+      },
+      "bound_1.0": {
+        "count": 6,
+        "pass_warp": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+direct vs shared full-front.png {'pixels': 0, 'total': 1080000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+direct vs shared full-reverse.png {'pixels': 0, 'total': 1080000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+direct vs shared game-ground.png {'pixels': 0, 'total': 1080000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+direct vs shared root-close.png {'pixels': 0, 'total': 1014000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+direct vs shared root-reverse.png {'pixels': 0, 'total': 1014000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+direct vs shared seam-hidden.png {'pixels': 0, 'total': 1080000, 'mae': 0.0, 'max': 0, 'psnr': inf}
+old vs new game-ground.png {'pixels': 233, 'total': 1080000, 'mae': 0.006542, 'max': 78, 'psnr': 52.898}
+old vs new seam-hidden.png {'pixels': 0, 'total': 1080000, 'mae': 0.0, 'max': 0, 'psnr': inf}

@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "direct_sec": 2.034512083977461,
+      "frontier_sec": 0.22384120780043304
+    },
+    {
+      "direct_sec": 1.993661291198805,
+      "frontier_sec": 0.22382625006139278
+    },
+    {
+      "direct_sec": 1.980779540957883,
+      "frontier_sec": 0.22775120893493295
+    }
+  ],
+  "direct_median_sec": 1.993661291198805,
+  "frontier_median_sec": 0.22384120780043304,
+  "scope": "pure simulation and same full event history; excludes geometry reconstruction, GPU, disk IO"
+}

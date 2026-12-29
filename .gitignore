@@ -1,0 +1,12 @@
+target/
+.godot/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.blend1
+*.glb
+*.log
+.repro-*/
+tsg-final-candidate/integration/assets/
+tsg-final-candidate/integration/results/native-reproduced/

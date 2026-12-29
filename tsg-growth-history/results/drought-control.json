@@ -1,0 +1,250 @@
+[
+  {
+    "t": 18,
+    "dry": [
+      {
+        "root_stages": 394,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 102,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 504,
+        "leaf_stages": 0
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 394,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 335,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 504,
+        "leaf_stages": 0
+      }
+    ]
+  },
+  {
+    "t": 36,
+    "dry": [
+      {
+        "root_stages": 1860,
+        "leaf_stages": 2736
+      },
+      {
+        "root_stages": 102,
+        "leaf_stages": 1968
+      },
+      {
+        "root_stages": 2520,
+        "leaf_stages": 2658
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 1889,
+        "leaf_stages": 2736
+      },
+      {
+        "root_stages": 1961,
+        "leaf_stages": 1968
+      },
+      {
+        "root_stages": 2516,
+        "leaf_stages": 2658
+      }
+    ]
+  },
+  {
+    "t": 44,
+    "dry": [
+      {
+        "root_stages": 2659,
+        "leaf_stages": 9475
+      },
+      {
+        "root_stages": 102,
+        "leaf_stages": 7068
+      },
+      {
+        "root_stages": 3476,
+        "leaf_stages": 10046
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 2731,
+        "leaf_stages": 9475
+      },
+      {
+        "root_stages": 2830,
+        "leaf_stages": 7068
+      },
+      {
+        "root_stages": 3424,
+        "leaf_stages": 10046
+      }
+    ]
+  },
+  {
+    "t": 52,
+    "dry": [
+      {
+        "root_stages": 3284,
+        "leaf_stages": 18225
+      },
+      {
+        "root_stages": 459,
+        "leaf_stages": 11793
+      },
+      {
+        "root_stages": 3943,
+        "leaf_stages": 18612
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3351,
+        "leaf_stages": 18225
+      },
+      {
+        "root_stages": 3546,
+        "leaf_stages": 11793
+      },
+      {
+        "root_stages": 3927,
+        "leaf_stages": 18612
+      }
+    ]
+  },
+  {
+    "t": 72,
+    "dry": [
+      {
+        "root_stages": 4035,
+        "leaf_stages": 32216
+      },
+      {
+        "root_stages": 2433,
+        "leaf_stages": 20592
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 31976
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 4035,
+        "leaf_stages": 32216
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 20592
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 31976
+      }
+    ]
+  },
+  {
+    "t": 96,
+    "dry": [
+      {
+        "root_stages": 4280,
+        "leaf_stages": 34283
+      },
+      {
+        "root_stages": 4017,
+        "leaf_stages": 25216
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 33990
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 4280,
+        "leaf_stages": 34283
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 25216
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 33990
+      }
+    ]
+  },
+  {
+    "t": 150,
+    "dry": [
+      {
+        "root_stages": 4281,
+        "leaf_stages": 34716
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 27361
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 34396
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 4281,
+        "leaf_stages": 34716
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 27361
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 34396
+      }
+    ]
+  },
+  {
+    "t": 200,
+    "dry": [
+      {
+        "root_stages": 4281,
+        "leaf_stages": 34716
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 27772
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 34396
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 4281,
+        "leaf_stages": 34716
+      },
+      {
+        "root_stages": 4100,
+        "leaf_stages": 27772
+      },
+      {
+        "root_stages": 3991,
+        "leaf_stages": 34396
+      }
+    ]
+  }
+]

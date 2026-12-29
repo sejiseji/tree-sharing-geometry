@@ -1,0 +1,60 @@
+[
+  {
+    "vertices": 69390,
+    "faces": 64350,
+    "occurrences": 1495,
+    "templates": 6,
+    "raw_topology_bytes": 1110350,
+    "shared_topology_bytes": 18388,
+    "raw_arrays_bytes": 6255730,
+    "shared_arrays_bytes": 5163768,
+    "raw_zlib_bytes": 1122965,
+    "shared_zlib_bytes": 790519,
+    "encode_ms": 303.4162078984082,
+    "decode_ms": 39.157334016636014,
+    "role": "wood",
+    "sha256": "56c88266e7e915249e9536bcd8e85a5604c6f2c3dccd625258f56924714b8f08",
+    "edge_count_before": 130750,
+    "edge_count_after": 130750,
+    "attributes": [
+      ".corner_edge",
+      ".corner_vert",
+      ".edge_verts",
+      ".select_edge",
+      ".select_poly",
+      ".select_vert",
+      "CanopyColor",
+      "position",
+      "sharp_face"
+    ]
+  },
+  {
+    "vertices": 142815,
+    "faces": 85689,
+    "occurrences": 9521,
+    "templates": 1,
+    "raw_topology_bytes": 1418629,
+    "shared_topology_bytes": 19222,
+    "raw_arrays_bytes": 8635547,
+    "shared_arrays_bytes": 7236140,
+    "raw_zlib_bytes": 2083674,
+    "shared_zlib_bytes": 1589867,
+    "encode_ms": 432.5612080283463,
+    "decode_ms": 61.024416936561465,
+    "role": "leaves",
+    "sha256": "b93e529199dc9053fe15f7bb4ee00062211b2e174fea6973e9818b5b19297983",
+    "edge_count_before": 218983,
+    "edge_count_after": 218983,
+    "attributes": [
+      ".corner_edge",
+      ".corner_vert",
+      ".edge_verts",
+      ".select_edge",
+      ".select_poly",
+      ".select_vert",
+      "CanopyColor",
+      "position",
+      "sharp_face"
+    ]
+  }
+]

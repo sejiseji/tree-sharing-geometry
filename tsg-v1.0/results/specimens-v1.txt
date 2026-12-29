@@ -1,0 +1,9 @@
+cherry: 151 occurrence sections incl collar; 32 reachable records
+cherry-grown: 363 occurrence sections incl collar; 62 reachable records
+cherry-pruned: 126 occurrence sections incl collar; 31 reachable records
+pine: 260 occurrence sections incl collar; 44 reachable records
+pine-grown: 480 occurrence sections incl collar; 73 reachable records
+pine-pruned: 244 occurrence sections incl collar; 43 reachable records
+willow: 235 occurrence sections incl collar; 48 reachable records
+willow-grown: 526 occurrence sections incl collar; 107 reachable records
+willow-pruned: 188 occurrence sections incl collar; 47 reachable records

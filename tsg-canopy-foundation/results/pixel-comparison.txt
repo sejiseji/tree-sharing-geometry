@@ -1,0 +1,4 @@
+broad front {'pixels': 0, 'total': 670800, 'mae': 0.0, 'max': 0, 'psnr': inf}
+broad reverse {'pixels': 0, 'total': 670800, 'mae': 0.0, 'max': 0, 'psnr': inf}
+open front {'pixels': 0, 'total': 670800, 'mae': 0.0, 'max': 0, 'psnr': inf}
+open reverse {'pixels': 0, 'total': 670800, 'mae': 0.0, 'max': 0, 'psnr': inf}
