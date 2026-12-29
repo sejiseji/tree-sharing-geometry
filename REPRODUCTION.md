@@ -30,4 +30,4 @@ The repository copies exclude third-party papers, private game assets unrelated 
 
 `reproduce-core.py` は有限モデルの数値再現、`reproduce-demo.py --test` はBlenderの保存原本から統合Godot検証台を生成して実描画します。旧試作のすべてのレンダーを再生成する手順ではありません。計算の一致と画面のピクセル一致、観測時間と全フレーム時間を分けて読みます。別OS・異なるGPUの再現性は未確認です。
 
-配布用コピーのライセンスは未確定です。公開判断前に権利者・ライセンスを確定し、外部公開後に匿名取得でマニフェストを再確認する必要があります。
+配布用コピーはMITライセンスです。公開後の匿名取得とマニフェスト照合は別途実施します。

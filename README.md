@@ -83,4 +83,4 @@ Bidirectional plant-environment models, self-organization, space competition, pl
 
 This is finite game-oriented geometric research. Real plant growth, physiology, mechanics, material transport, calibrated time scales, species identification, collision-free geometry, arbitrary-view image equivalence, and general acceleration are not established. See [limitations](LIMITATIONS.md).
 
-This README accompanies a release candidate. The distribution license and rights to included materials and dependencies must be verified and made explicit for the eventual distribution.
+Version 1.0 is distributed under the [MIT License](LICENSE). The bundled procedural source, generated fixtures, and rendered examples are included; cited publications and external software remain subject to their respective rights and are not redistributed here.
