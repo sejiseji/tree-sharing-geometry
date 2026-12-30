@@ -1,0 +1,8 @@
+{
+  "fresh_workdir": true,
+  "frozen_group_csv_equal": true,
+  "independent_numeric_report_equal": true,
+  "PNG_hash_matches": 172,
+  "PNG_count": 172,
+  "gpu_speedup_guaranteed": false
+}

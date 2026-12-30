@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,13 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="complex-phase"><h2>{t('v1.3 複素位相因子共有','v1.3 Complex phase factor sharing')}</h2>
+<div class="watch-grid"><figure class="card"><a href="media/v1.3-complex-phase/phase-{L}.gif"><img src="media/v1.3-complex-phase/phase-{L}.gif" alt="{t('直接・複素位相の楠と杉の実描画','Actual direct and complex-phase camphor and cedar renders')}" width="720" height="800"></a><figcaption>{t('同位相の実Godot描画を並べた短いGIF。左が直接、右が複素因子の試作。','Short GIF of matched actual Godot render frames. Direct left, complex factor prototype right.')}</figcaption></figure>
+<div class="watch-details"><p><strong>{t('風の時間因子を共通化：CPUの群振動計算166.2→31.2ms（256組・240時刻）。','Shared temporal wind factor: CPU scalar evaluation 166.2→31.2ms (256 copies, 240 ticks).')}</strong></p>
+<p>{t('群固有の位相と個体位置は保持。同一周波数・時刻基準でのみ共有します。固定軸の回転に限る代数モデルで、一般3D回転とは区別。','Group phase and world placement remain individual; share only matching frequencies and clock bases. Fixed-axis algebra is not general 3D rotation.')}</p>
+<p class="note">{t('GPUでは杉が遅くなり、平均画像差が小さくても局所差が残りました。GPU既定採用を拒否。80画像組・異軸と時間範囲の反例を収録。','Cedar GPU performance regressed, and small mean image differences still included local differences. The GPU prototype is not adopted by default. Includes 80 image pairs and axis/time counterexamples.')}</p>
+<p>{github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 定義・実測・再現','v1.3 definition, measurements and reproduction'))} · {link('media/v1.3-complex-phase/phase-'+L+'.png',t('静止画','Still image'))}</p>
+</div></div></section>
 <section id="four-stage"><h2>{t('v1.2 四段階観測の自動選択','v1.2 Four-stage automatic selection')}</h2>
 <figure class="card"><video controls playsinline preload="metadata" poster="media/v1.2-observation/{t('far-comparison.png','far-comparison-en.png')}" width="1440" height="820" aria-label="{t('杉の自動切替比較','Automatic cedar comparison')}"><source src="media/v1.2-observation/{t('TSG-V01B-cedar.mp4','TSG-V01B-cedar-en.mp4')}" type="video/mp4"></video>
 <figcaption>{t('Godot実描画、3.27秒・無音。左は直接、右は4段階選択。中央拡大と実画角を同時表示。','Actual Godot frames, 3.27 s, silent. Direct vs adaptive; enlarged crop and actual-view inset.')}</figcaption></figure>
@@ -83,6 +90,8 @@ for ja in [True,False]:
  link(G+'/tree/v1.0',t('v1.0固定版','Fixed v1.0 release')),
  link(G+'/tree/v1.1-research',t('v1.1研究固定版','Fixed v1.1 research release')),
  link(G+'/tree/v1.2-research',t('v1.2研究固定版','Fixed v1.2 research release')),
+ link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
+ github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),
  github('RELEASE-VALIDATION.ja.md',t('v1.0公開検証','v1.0 release verification')),

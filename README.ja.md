@@ -10,6 +10,8 @@
 
 **v1.2研究版：四段階観測の自動選択** — 楠・杉が全4方式を実際に選択。未校正条件は直接描画へ。212観測の実描画照合、杉の新規作業フォルダ再現302画面一致。 [3.27秒の実比較動画](https://sejiseji.github.io/tree-sharing-geometry/#four-stage) · [定義・検証](research-v1.2-observation/README.ja.md)
 
+**v1.3研究版：複素位相因子共有（CPFS）** — 268群の風の共通時間因子。CPU計算は改善、GPUテクスチャ方式は杉で性能逆転のため既定不採用。 [実描画・定義・反例](research-v1.3-complex-phase/README.ja.md) · [公開図解](https://sejiseji.github.io/tree-sharing-geometry/#complex-phase)
+
 杉16本の別条件計測（65 m・M4 Pro・影なし）では、葉LODから混合パッチに変更してGPU時間の中央値が2.22–2.36 msから1.29 msに、葉マスクIoUは .902 から .885 へ変化しました。効果は樹種や視点によって異なります。
 
 [![4樹種×4方式のGodot実描画比較](docs/media/canopy/01-species-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#canopy)

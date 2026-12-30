@@ -57,3 +57,7 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.2 research / 四段階観測の有限実証
 [TSG-V01-B / Four-stage observation contract](research-v1.2-observation/README.ja.md) selects L0–L3 from exact, individually measured finite-view certificates with direct fallback, stable wind clock and safe dwell. It is an implementation of the v1.1 design candidate for the tested finite route only, not an arbitrary-view guarantee or a change to V01's original contract. L3 uses approximate area-compensated sparse foliage.
+
+
+## v1.3 research / 複素位相因子共有
+[TSG-V04 / CPFS — Complex Phase Factor Sharing](research-v1.3-complex-phase/README.ja.md): share a common temporal factor for the same frequency and clock, retaining per-group spatial phase and state. Fixed-axis complex composition only; distinct 3D axes need separate treatment. CPU scalar trial improved, GPU texture trial is not a default replacement. Changes to shader/phase inputs invalidate existing observation certificates.

@@ -1,0 +1,9 @@
+{
+  "rational_rotations": 10000,
+  "independent_phase_comparisons": 891904,
+  "max_in_window_error": 1.4548189909702192e-11,
+  "time_window_seconds": 86400.0,
+  "phase_window_radians": 4096.0,
+  "fallback_checks": 6,
+  "different_axis_counterexample": true
+}

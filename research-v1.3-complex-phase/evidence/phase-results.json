@@ -1,0 +1,208 @@
+{
+  "benchmark" : [
+    {
+      "checksumDelta" : 9.0949470177292824e-12,
+      "copies" : 1,
+      "direct_ms" : [
+        1.20275,
+        1.257166,
+        1.252875
+      ],
+      "frames" : 240,
+      "scalarCount" : 536,
+      "setup_ms" : 0.016625000000000001,
+      "shared_ms" : [
+        0.31787500000000002,
+        0.31854199999999999,
+        0.27870800000000001
+      ]
+    },
+    {
+      "checksumDelta" : 1.8189894035458565e-12,
+      "copies" : 16,
+      "direct_ms" : [
+        14.473833000000001,
+        12.546333000000001,
+        11.579958
+      ],
+      "frames" : 240,
+      "scalarCount" : 8576,
+      "setup_ms" : 0.13800000000000001,
+      "shared_ms" : [
+        2.6374170000000001,
+        2.637375,
+        2.2934999999999999
+      ]
+    },
+    {
+      "checksumDelta" : 1.0277290130034089e-10,
+      "copies" : 64,
+      "direct_ms" : [
+        41.922750000000001,
+        42.072208000000003,
+        41.915291000000003
+      ],
+      "frames" : 240,
+      "scalarCount" : 34304,
+      "setup_ms" : 0.27608300000000002,
+      "shared_ms" : [
+        7.836792,
+        7.7061250000000001,
+        7.8518749999999997
+      ]
+    },
+    {
+      "checksumDelta" : 6.6393113229423761e-11,
+      "copies" : 256,
+      "direct_ms" : [
+        166.199792,
+        165.33004199999999,
+        166.41841600000001
+      ],
+      "frames" : 240,
+      "scalarCount" : 137216,
+      "setup_ms" : 1.0106250000000001,
+      "shared_ms" : [
+        31.202999999999999,
+        31.209499999999998,
+        30.999290999999999
+      ]
+    }
+  ],
+  "checks" : [
+    {
+      "checked" : 128640,
+      "copies" : 1,
+      "longTimeDifference" : [
+        {
+          "maxDifference" : 1.2989609388114332e-14,
+          "time" : 60
+        },
+        {
+          "maxDifference" : 1.1210476991152518e-13,
+          "time" : 600
+        },
+        {
+          "maxDifference" : 1.4390016955800888e-11,
+          "time" : 86400
+        },
+        {
+          "maxDifference" : 1.1497584206932032e-07,
+          "time" : 1000000000
+        },
+        {
+          "maxDifference" : 0.00011826621713774063,
+          "time" : 1000000000000
+        },
+        {
+          "maxDifference" : 1.6153511913751186,
+          "time" : 10000000000000000
+        }
+      ],
+      "maxShortTimeDifference" : 1.0408340855860843e-15,
+      "scalarCount" : 536
+    },
+    {
+      "checked" : 2058240,
+      "copies" : 16,
+      "longTimeDifference" : [
+        {
+          "maxDifference" : 1.4287182548144983e-14,
+          "time" : 60
+        },
+        {
+          "maxDifference" : 1.1367816410423615e-13,
+          "time" : 600
+        },
+        {
+          "maxDifference" : 1.4492469724292079e-11,
+          "time" : 86400
+        },
+        {
+          "maxDifference" : 1.1895854448717991e-07,
+          "time" : 1000000000
+        },
+        {
+          "maxDifference" : 0.00012160715157501223,
+          "time" : 1000000000000
+        },
+        {
+          "maxDifference" : 1.6773957474073224,
+          "time" : 10000000000000000
+        }
+      ],
+      "maxShortTimeDifference" : 3.6979967699135585e-15,
+      "scalarCount" : 8576
+    },
+    {
+      "checked" : 8232960,
+      "copies" : 64,
+      "longTimeDifference" : [
+        {
+          "maxDifference" : 1.4287182548144983e-14,
+          "time" : 60
+        },
+        {
+          "maxDifference" : 1.1375796138413108e-13,
+          "time" : 600
+        },
+        {
+          "maxDifference" : 1.4522529012683805e-11,
+          "time" : 86400
+        },
+        {
+          "maxDifference" : 1.1904701530812689e-07,
+          "time" : 1000000000
+        },
+        {
+          "maxDifference" : 0.0001219392887503723,
+          "time" : 1000000000000
+        },
+        {
+          "maxDifference" : 1.6807614004597695,
+          "time" : 10000000000000000
+        }
+      ],
+      "maxShortTimeDifference" : 7.1817551905439814e-15,
+      "scalarCount" : 34304
+    },
+    {
+      "checked" : 32931840,
+      "copies" : 256,
+      "longTimeDifference" : [
+        {
+          "maxDifference" : 1.4328815911568427e-14,
+          "time" : 60
+        },
+        {
+          "maxDifference" : 1.1375796138413108e-13,
+          "time" : 600
+        },
+        {
+          "maxDifference" : 1.4540883254421377e-11,
+          "time" : 86400
+        },
+        {
+          "maxDifference" : 1.191361751664427e-07,
+          "time" : 1000000000
+        },
+        {
+          "maxDifference" : 0.00012198942595995771,
+          "time" : 1000000000000
+        },
+        {
+          "maxDifference" : 1.6807614004597695,
+          "time" : 10000000000000000
+        }
+      ],
+      "maxShortTimeDifference" : 7.2788997051986826e-15,
+      "scalarCount" : 137216
+    }
+  ],
+  "frequencyChannels" : [
+    2.1200000000000001,
+    1.7172000000000003
+  ],
+  "groups" : 268,
+  "scope" : "CPU scalar group wind only; not shader or FPS; whole output traversal included; fixed group\/world positions"
+}
