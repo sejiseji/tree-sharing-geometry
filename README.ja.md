@@ -1,16 +1,28 @@
 # 樹形共有幾何（Tree Sharing Geometry; TSG）
 
-**[図解・比較動画を見る（GitHub Pages）](https://sejiseji.github.io/tree-sharing-geometry/)**：冒頭で実Godot描画の13.5秒動画（日英・字幕なし）を再生し、定義体系・4樹種比較・検証へ直接進めます。
+**幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
+
+[![4樹種の風による揺れの実Godot比較：上段は全形状、下段は混合パッチ](docs/media/watch/readme-motion.gif)](https://sejiseji.github.io/tree-sharing-geometry/#watch)
+
+*楠・松・銀杏・杉の実動画を並べた2.4秒ループ。上段：全形状、下段：不透明＋切り抜きパッチ。同じ局所風位相・固定視点の比較です。LODの自動切替実演ではありません。*
+
+**[13.5秒の比較動画を見る →](https://sejiseji.github.io/tree-sharing-geometry/#watch)** · [軽量MP4](docs/media/watch/comparison-ja.mp4) · [English](README.md)
+
+杉16本の別条件計測（65 m・M4 Pro・影なし）では、葉LODから混合パッチに変更してGPU時間の中央値が2.22–2.36 msから1.29 msに、葉マスクIoUは .902 から .885 へ変化しました。効果は樹種や視点によって異なります。
+
+[![4樹種×4方式のGodot実描画比較](docs/media/canopy/01-species-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#canopy)
+
+[定義・用語索引](GLOSSARY.md) | [適用限界](LIMITATIONS.md) | [公開前確認](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 原版動画： [日本語](research-v1.1-canopy/media/video/TSG-canopy-comparison-ja.mp4) ／ [English](research-v1.1-canopy/media/video/TSG-canopy-comparison-en.mp4) ／ [字幕なし](research-v1.1-canopy/media/video/TSG-canopy-comparison-clean.mp4)（無音）。
-
-[English README](README.md) | [定義・用語索引](GLOSSARY.md) | [適用限界](LIMITATIONS.md) | [公開前確認](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象とした、AI支援の研究プロトタイプです。幹、枝、葉、地下根を一つの構成として扱い、**共有できる構造・計算、個体ごとに保持する状態、観測に応じた表現を明示的な契約で分離する**ことを目指します。
 
 この研究は、既存の植物モデリング・DAG圧縮・インスタンシング・LOD・画像ベース描画を置き換える新理論として主張するものではありません。初期の単純な樹形が自然な造形に結び付かなかった反例を踏まえ、以前のCanopy実モデルの形状規則、器官間の接続、独立計測、描画比較から積み直しています。
 
 ## 定義系統と解説図
+
+![幹・枝・葉・根の実描画と接続規則](docs/media/v1-overview/01-structure-ja.png)
 
 ![公開済みv1.0の定義系統](docs/media/v1-overview/04-definition-map-ja.png)
 

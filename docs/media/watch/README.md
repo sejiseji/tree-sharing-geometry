@@ -30,3 +30,12 @@ python3 docs/build-site.py
 The metadata/PTS audit decodes all 270 frames for each original and preview, plus five matched image samples per language for quality checks. The [audit.json](audit.json) records original/preview file SHA-256, file sizes, layout, exact timestamps and decoded sample quality. The Pages copies of the six extension figures are byte-identical to their original files under `research-v1.1-canopy/media/extension/`.
 
 The browser smoke test uses a separate headless Chrome profile, 390×844 and 1280×800 viewport sizes, local static HTTP, and the CDP script `docs/verify-browser.mjs`. Real iPhone/Safari and the public Pages deployment itself have not been verified in this preparation checkout. [Browser results](browser-audit.json) record local observations. No analytics, autoplay, external player scripts or generated audio are used.
+
+
+## README animated excerpt
+
+`readme-motion.gif` (732×364, 16 frames, 2.4 seconds, continuous loop) rearranges frames from the existing caption-free `comparison-clean.mp4` to display all four species at the same local time. Top row: full geometry. Bottom row: opaque + cutout patch. Each column is cropped from its respective video chapter; no intermediate frames are fabricated. The original video is unchanged. To regenerate on macOS:
+
+```sh
+swift make-readme-motion.swift comparison-clean.mp4 readme-motion.gif
+```

@@ -1,16 +1,28 @@
 # Tree Sharing Geometry (TSG)
 
-**[Visual guide and comparison video (GitHub Pages)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html)**: watch the 13.5 s actual Godot comparison first (Japanese, English or caption-free), then read the definition map, four-species evidence and reproduction links.
+**Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
+
+[![Animated Godot comparison of four tree species: full geometry (top), hybrid patch rendering (bottom)](docs/media/watch/readme-motion.gif)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#watch)
+
+*Actual Godot footage, rearranged into a 2.4-second loop: camphor, pine, ginkgo and Japanese cedar. Top: full geometry; bottom: opaque + cutout patches. Same local wind phase, fixed view. This is a comparison of representations, not an automatic LOD transition.*
+
+**[Watch the complete 13.5-second comparison →](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#watch)** · [Lightweight MP4](docs/media/watch/comparison-en.mp4) · [日本語](README.ja.md)
+
+In the separate 16-tree cedar benchmark (65 m, M4 Pro, shadows off), median GPU time fell from 2.22–2.36 ms (leaf LOD) to 1.29 ms (hybrid patches); the leaf-mask IoU changed from .902 to .885. Results differ by species and view.
+
+[![Four species, four representations: actual Godot renders](docs/media/canopy/01-species-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#canopy)
+
+[Definitions and glossary](GLOSSARY.md) | [Limitations](LIMITATIONS.md) | [Release checklist](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 Original videos: [English](research-v1.1-canopy/media/video/TSG-canopy-comparison-en.mp4) / [日本語](research-v1.1-canopy/media/video/TSG-canopy-comparison-ja.mp4) / [Caption-free](research-v1.1-canopy/media/video/TSG-canopy-comparison-clean.mp4) (silent).
-
-[日本語 README](README.ja.md) | [Definitions and glossary](GLOSSARY.md) | [Limitations](LIMITATIONS.md) | [Release checklist](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 TSG is an AI-assisted research prototype for finite three-dimensional tree modeling in games and visual media. It treats trunks, branches, leaves and underground roots as a connected composition, while separating **shareable structures or computations, individual state, and view-dependent representations** through explicit contracts.
 
 The project does not claim to replace established plant modeling, DAG compression, instancing, level-of-detail systems, or image-based rendering. Early skeletal trials yielded visually unconvincing results. Later trials build on the earlier Canopy meshes, their organ-level geometry rules, explicit attachment conditions, independent measurements, and rendered comparisons.
 
 ## Definition map and visual guides
+
+![Trunk, branches, leaves and roots — actual renders](docs/media/v1-overview/01-structure-en.png)
 
 ![Published v1.0 definition map](docs/media/v1-overview/04-definition-map-en.png)
 
