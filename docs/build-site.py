@@ -1,0 +1,92 @@
+"""Generate the static bilingual GitHub Pages reader for TSG. Run from any directory."""
+from pathlib import Path
+from html import escape
+P=Path(__file__).resolve().parent
+G="https://github.com/sejiseji/tree-sharing-geometry"
+RAW="https://raw.githubusercontent.com/sejiseji/tree-sharing-geometry/main"
+def link(path,label):
+ return f'<a href="{escape(path,quote=True)}">{escape(label)}</a>'
+def github(path,label):return link(G+"/blob/main/"+path,label)
+def paths(path):return "media/v1-overview/"+path
+def figure(path,title,caption):
+ return f'<figure class="card"><h3>{escape(title)}</h3><a href="{path}" aria-label="{escape(title)}"><img src="{path}" loading="lazy" alt="{escape(title)}"></a><figcaption>{escape(caption)}</figcaption></figure>'
+for ja in [True,False]:
+ t=lambda j,e:j if ja else e
+ L=t('ja','en');ext=t('ja','en');suffix=t('.ja','')
+ title=t('樹形共有幾何','Tree Sharing Geometry')
+ alternate=t('index.en.html','index.html');langtext=t('English','日本語')
+ proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
+ nav=[('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ navhtml=''.join(link('#'+id,label) for id,label in nav)
+ buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
+ originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
+ lightweight=' / '.join(link('media/watch/comparison-'+a+'.mp4',b) for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
+ page=f'''<!doctype html>
+<html lang="{L}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} | TSG</title>
+<meta name="description" content="{escape(proj)}"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="watch.css">
+<link rel="icon" href="favicon.svg"><link rel="alternate" hreflang="{t('en','ja')}" href="{alternate}"></head>
+<body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
+<h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
+<main>
+<section id="watch"><h2>{t('4樹種を、同じ風位相で比較','Compare four species at matched wind phase')}</h2>
+<div class="watch-grid"><figure class="card watch-player">
+<video id="comparison-video" data-lang="{L}" controls playsinline preload="metadata" poster="media/watch/poster-{L}.jpg" width="1080" height="1440" aria-label="{t('4樹種の描画方式比較','Four-species rendering comparison')}">
+<source src="media/watch/comparison-{L}.mp4" type="video/mp4">{t('動画を再生できない場合は下のMP4リンクを開いてください。','If video is unsupported, open the MP4 link below.')}</video>
+<figcaption>{t('Godot実描画・13.5秒・無音。上下左右4方式を同時比較。','Actual Godot captures · 13.5 s · silent. Four modes shown side by side.')}</figcaption>
+</figure><div class="watch-details">
+<div class="watch-choices" role="group" aria-label="{t('比較動画の言語','Video language')}">{buttons}</div>
+<p>{t('楠、クロマツ、銀杏、杉の順。全形状、葉LOD、混合切り抜き、不透明＋切り抜きパッチを、同一27 m視点・同一風時刻で見比べます。','Camphor, Japanese black pine, ginkgo and Japanese cedar. Compare full geometry, leaf LOD, mixed cutout and opaque/cutout patches at the same 27 m view and shader time.')}</p>
+<p><strong>{t('杉：GPU時間中央値 2.22–2.36 → 1.29 ms、葉マスクIoU .902 → .885。','Cedar: GPU median 2.22–2.36 → 1.29 ms; leaf-mask IoU .902 → .885.')}</strong></p>
+<p class="note">{t('動画は固定の4描画方式の比較です。四段階の実時間自動切替は未実装。杉のGPU時間は別条件（16本・65 m・影なし・M4 Pro）の既往計測です。','The video compares four fixed rendering modes; online four-stage switching is not implemented. Cedar GPU times are from a separate prior test (16 trees, 65 m, shadows off, M4 Pro).')}</p>
+<p class="small">{t('軽量MP4を直接開く：','Open lightweight MP4:')} {lightweight}</p>
+<p class="small">{t('オリジナル動画を開く／保存：','Open or save the original videos:')} {originals}</p>
+<p class="video-error small" hidden>{t('プレーヤーが読み込めない場合、上の軽量MP4か原版を直接開けます。','If playback fails, open a lightweight MP4 or original above.')}</p>
+<p class="small">{link('media/watch/README.md',t('動画の出典・再現・検査','Video sources, regeneration and checks'))} · {github('research-v1.1-canopy/media/video/README.ja.md',t('原版の再現','Original video provenance'))}</p>
+</div></div></section>
+<section id="overview"><h2>{t('幹・枝・葉・根をひとつの樹形として扱う','Trunk, branches, leaves and roots form one tree')}</h2>
+<p>{t('個体の構造、更新、近隣環境、カメラからの観測を分け、それぞれの成立条件の下でのみ共有します。単純な骨格の合成だけで自然な見た目が得られるわけではありません。','Structure, updates, neighborhood environment and camera observations are separate contracts. Sharing is allowed only when the appropriate conditions hold; combining simple skeletons alone does not ensure natural appearance.')}</p>
+{figure(paths('04-definition-map-'+L+'.png'),t('公開済みv1.0の定義体系','Published v1.0 definition map'),t('構造・更新・環境・観測の4系統。','Four families: structure, update, environment, observation.'))}
+</section>
+<section id="guides"><h2>{t('定義と実装を図で読む','Read the definitions through figures')}</h2><div class="grid">
+{figure(paths('01-structure-'+L+'.png'),t('幹・枝・葉・根','Trunk, branches, leaves, roots'),t('実描画と接続規則。','Actual renders and attachment rules.'))}
+{figure(paths('02-environment-growth-'+L+'.png'),t('近隣環境・成長・剪定','Neighborhood, growth, pruning'),t('個体の成長履歴と近隣の影響。','Individual growth history and neighbor response.'))}
+{figure(paths('03-observation-'+L+'.png'),t('視点LOD・奥行き代理','View-conditioned LOD and depth proxy'),t('観測契約と描画上の近似。','Observation contracts and rendering approximations.'))}
+{figure(paths('05-definition-map-candidates-'+L+'.png'),t('追加研究v1.1と設計候補','v1.1 research and design candidates'),t('公開済みv1.0に追加候補を明示。','Separates new candidates from published v1.0 contracts.'))}
+</div><p class="small">{github('docs/media/v1-overview/SOURCES.md',t('図版の出典・再生成','Figure sources and regeneration'))}</p></section>
+<section id="canopy"><h2>{t('4樹種の実描画と候補の境界','Four-species renders and candidate boundaries')}</h2>
+<p>{t('28 mでの通常形状／粗密形状／葉LOD／混合代理を比較。松・銀杏・杉は形態を参考にした独自ゲーム造形で、実在個体を計測したものではありません。','At 28 m, compare ordinary geometry, authored density, leaf LOD and mixed proxies. Pine, ginkgo and cedar are original illustrative game models, not measured specimens.')}</p>
+{figure('media/canopy/01-species-'+L+'.png',t('4樹種・4方式','Four species, four modes'),t('Godot実描画を比較用に拡大。','Actual Godot renders, enlarged for inspection.'))}
+<div class="grid">
+{figure('media/canopy/02-stages-'+L+'.png',t('四段階観測の設計候補','Four-stage observation design candidate'),t('四段階のオンライン自動切替実装ではない。','Does not demonstrate implemented four-stage online switching.'))}
+{figure('media/canopy/03-evidence-'+L+'.png',t('杉の結果と反例','Cedar results and counterexamples'),t('選んだ条件では効果あり。全樹種に外挿しない。','Promising under stated conditions; do not generalize to all species.'))}
+</div>
+<h3>{t('葉LOD → 混合パッチ：実測例','Leaf LOD → mixed patches: measured example')}</h3>
+<p class="small">{t('Godot 4.8 Mobile Metal、M4 Pro・720×720・16本・65 m・影なし。GPU時間は2回の中央値範囲、IoUは3方向×2位相。葉三角形は木部を除外。','Godot 4.8 Mobile Metal; M4 Pro, 720×720, 16 trees, 65 m, shadows off. GPU ranges: medians of two runs; IoU: 3 views × 2 phases. Woody triangles excluded.')}</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="{t('計測比較表','Measurement comparison')}"><table><thead><tr><th>{t('樹種','Species')}</th><th>{t('葉三角形','Leaf triangles')}</th><th>GPU ms</th><th>{t('葉マスクIoU','Leaf mask IoU')}</th></tr></thead><tbody>
+{''.join(f'<tr><th scope="row">{t(j,e)}</th><td>{tri}</td><td>{gpu}</td><td>{iou}</td></tr>' for j,e,tri,gpu,iou in [('楠','Camphor','19,042 → 13,150','1.37–1.46 → 1.34–1.35','.921 → .789'),('松','Pine','78,400 → 26,032','1.45–2.27 → .83–.86','.697 → .479'),('銀杏','Ginkgo','61,300 → 27,761','.89–1.03 → .79','.966 → .751'),('杉','Cedar','144,872 → 63,455','2.22–2.36 → 1.29','.902 → .885')])}
+</tbody></table></div>
+<p class="note">{t('杉が有望。一方で楠の塊感、松の針葉喪失、銀杏の扇形・空隙変化があり、近景や許容誤差を超える場合は既存葉LODを優先します。一般的な高速化やFPS、任意視点・機種の保証は未検証。','Cedar is the promising case. Camphor gains chunky masses, pine loses needles, and ginkgo loses fan shape and gaps. Prefer ordinary leaf LOD at close range or when visual budgets fail. General speedups, FPS, arbitrary views and other devices are unverified.')}</p>
+<p class="small">{github('research-v1.1-canopy/README'+suffix+'.md',t('v1.1研究版の全文','Full v1.1 research preview'))} · {github('research-v1.1-canopy/media/extension/README.md',t('図版の出典・再生成','Figure sources and regeneration'))}</p>
+</section>
+<section id="research"><h2>{t('定義・旧版・検証・再現','Definitions, previous versions and verification')}</h2><ul class="direct">
+{''.join('<li>'+a+'</li>' for a in [
+ github('README'+suffix+'.md',t('研究全体のREADME','Full research README')),
+ github('GLOSSARY.md',t('正式な定義・用語索引','Definition and glossary')),
+ github('LIMITATIONS.md',t('適用限界・未検証事項','Limitations and unverified items')),
+ link(G+'/tree/v1.0',t('v1.0固定版','Fixed v1.0 release')),
+ link(G+'/tree/v1.1-research',t('v1.1研究固定版','Fixed v1.1 research release')),
+ github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),
+ github('RELEASE-VALIDATION.ja.md',t('v1.0公開検証','v1.0 release verification')),
+ github('research-v1.1-canopy/README'+suffix+'.md',t('v1.1追加研究・再現','v1.1 research and reproduction')),
+ github('research-v1.1-canopy/evidence/RELEASE-VALIDATION.ja.md',t('v1.1公開検証','v1.1 release verification')),
+ github('research-v1.1-canopy/evidence/summary.json',t('v1.1計測データ','v1.1 recorded measurements')),
+ github('research-v1.1-canopy/TSG-Definitions-2026-12-30.ja.md',t('追加候補定義資料','Candidate definition details')),
+ github('RELEASE-CHECKLIST.md',t('公開確認項目','Release checklist')),
+ github('LICENSE','MIT License')
+])}</ul>
+<p class="small">{t('TSGは有限造形のAI支援研究プロトタイプ。植物生理の再現、既存の植物モデル・LOD技術を置き換える学術的新規性は主張しません。','TSG is an AI-assisted finite-geometry research prototype. It does not claim to reproduce plant physiology or replace established plant modeling and LOD research.')}</p>
+</section></main>
+<footer>{link(G,'GitHub')} · {github('LICENSE','MIT')} · {link(alternate,langtext)} · {t('実描画と概念図を区別しています。','Actual renders are distinguished from conceptual diagrams.')}</footer>
+<script src="site.js" defer></script><script src="watch.js" defer></script></body></html>'''
+ (P/t('index.html','index.en.html')).write_text(page)

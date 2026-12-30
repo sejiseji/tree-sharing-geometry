@@ -1,0 +1,14 @@
+/* Page-specific presentation. Shared site.css remains unmodified. */
+.watch-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start;gap:22px}
+.watch-player{max-width:420px;margin:auto;width:100%}
+.watch-player video{aspect-ratio:3/4;width:100%;max-height:none;display:block;object-fit:contain}
+.watch-choices{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.watch-choices button{border:1px solid var(--line);background:#eef3ed;color:var(--ink);font:inherit;font-weight:600;cursor:pointer;padding:7px 12px;border-radius:6px}
+.watch-choices button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.watch-details{padding:6px 0}
+.table-scroll{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff}
+th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#eaf0eb;vertical-align:bottom}
+figure.card a{display:block}
+@media(max-width:700px){.watch-grid{grid-template-columns:1fr;gap:10px}.watch-player{max-width:370px}.watch-details{padding:0}.watch-choices button{font-size:.92rem}}

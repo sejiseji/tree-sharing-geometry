@@ -1,0 +1,207 @@
+{
+  "media": [
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "ja",
+      "pts_exact": true,
+      "role": "original",
+      "width": 1080,
+      "path": "research-v1.1-canopy/media/video/TSG-canopy-comparison-ja.mp4",
+      "bytes": 12197035,
+      "sha256": "8f9c9c9727ffe8528102b796f0493722d1bc00cf8eddca756984dd2051ae15d0",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ]
+    },
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "ja",
+      "pts_exact": true,
+      "role": "preview",
+      "width": 1080,
+      "path": "docs/media/watch/comparison-ja.mp4",
+      "bytes": 2601187,
+      "sha256": "eba9f86f17f9fc7f5189e2ba7fcaf7279a1c78cd0125d4ec56ed2003a7733396",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ],
+      "samples": [
+        {
+          "frame": 10,
+          "mae": 1.7568747997283936,
+          "psnr": 35.18545752778262
+        },
+        {
+          "frame": 70,
+          "mae": 1.4693764448165894,
+          "psnr": 33.14285505034064
+        },
+        {
+          "frame": 130,
+          "mae": 2.1881606578826904,
+          "psnr": 31.766970138444503
+        },
+        {
+          "frame": 190,
+          "mae": 1.6275925636291504,
+          "psnr": 35.012111521039635
+        },
+        {
+          "frame": 260,
+          "mae": 1.0784428119659424,
+          "psnr": 37.312980282069894
+        }
+      ]
+    },
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "en",
+      "pts_exact": true,
+      "role": "original",
+      "width": 1080,
+      "path": "research-v1.1-canopy/media/video/TSG-canopy-comparison-en.mp4",
+      "bytes": 12269997,
+      "sha256": "0e5b370a66cba54b2c5d70d4e6e075f283e5807be18fd9410e09815c6f9f01a8",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ]
+    },
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "en",
+      "pts_exact": true,
+      "role": "preview",
+      "width": 1080,
+      "path": "docs/media/watch/comparison-en.mp4",
+      "bytes": 2607307,
+      "sha256": "7f21a69041e7b085677e05ab3a71f647269c29f841670a3dfaf2c94920346808",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ],
+      "samples": [
+        {
+          "frame": 10,
+          "mae": 1.7766512632369995,
+          "psnr": 35.29852421524304
+        },
+        {
+          "frame": 70,
+          "mae": 1.418167233467102,
+          "psnr": 33.254394806592956
+        },
+        {
+          "frame": 130,
+          "mae": 2.1249310970306396,
+          "psnr": 31.87178759346579
+        },
+        {
+          "frame": 190,
+          "mae": 1.6660538911819458,
+          "psnr": 34.90444881183876
+        },
+        {
+          "frame": 260,
+          "mae": 1.102088451385498,
+          "psnr": 37.266096064356596
+        }
+      ]
+    },
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "clean",
+      "pts_exact": true,
+      "role": "original",
+      "width": 1080,
+      "path": "research-v1.1-canopy/media/video/TSG-canopy-comparison-clean.mp4",
+      "bytes": 11483003,
+      "sha256": "54c629b1e1ea3d9f87b81f707c944e886d3224885b009c2dc96be6c83b442f0f",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ]
+    },
+    {
+      "audio_tracks": 0,
+      "codec": "avc1",
+      "duration": 13.5,
+      "fps": 20,
+      "frames": 270,
+      "height": 1440,
+      "language": "clean",
+      "pts_exact": true,
+      "role": "preview",
+      "width": 1080,
+      "path": "docs/media/watch/comparison-clean.mp4",
+      "bytes": 2587324,
+      "sha256": "0158f670ae665d75e915ce930308db144b66fb5485ccb7702cea0cea4e08fe33",
+      "atoms": [
+        "ftyp",
+        "moov",
+        "mdat"
+      ],
+      "samples": [
+        {
+          "frame": 10,
+          "mae": 1.7642481327056885,
+          "psnr": 35.50489940410934
+        },
+        {
+          "frame": 70,
+          "mae": 1.1071090698242188,
+          "psnr": 34.05806070153195
+        },
+        {
+          "frame": 130,
+          "mae": 1.792634129524231,
+          "psnr": 33.20034638750346
+        },
+        {
+          "frame": 190,
+          "mae": 0.8078815340995789,
+          "psnr": 38.15756042227934
+        },
+        {
+          "frame": 260,
+          "mae": 0.7223808169364929,
+          "psnr": 39.60289998947142
+        }
+      ]
+    }
+  ],
+  "html_references": 116,
+  "figure_exact_copies": 6
+}

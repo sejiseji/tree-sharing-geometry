@@ -1,6 +1,8 @@
 # Tree Sharing Geometry: canopy density layout and view-conditioned LOD
 TSG v1.1 research preview
 
+**[Visual guide and comparison video (GitHub Pages)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html)**: watch the 13.5 s actual Godot comparison first (Japanese, English or caption-free), then read the definition map, four-species evidence and reproduction links.
+
 [日本語](README.ja.md) | [Consolidated definitions (Japanese)](TSG-Definitions-2026-12-30.ja.md) | [Detailed experiment notes (Japanese)](NOTES.ja.md) | [v1.0](../README.md)
 
 This extension explores authoring foliage density before simplification, rather than merely simplifying a fixed tree. It retains individual organ identity, woody structures, leaf shapes and selected branch-tip geometry; representation selection is conditioned on observation and species. This is a finite game-geometry study, not a calibrated biological model, a claim of general speedup, or a claim of academic novelty.

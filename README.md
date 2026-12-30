@@ -1,5 +1,9 @@
 # Tree Sharing Geometry (TSG)
 
+**[Visual guide and comparison video (GitHub Pages)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html)**: watch the 13.5 s actual Godot comparison first (Japanese, English or caption-free), then read the definition map, four-species evidence and reproduction links.
+
+Original videos: [English](research-v1.1-canopy/media/video/TSG-canopy-comparison-en.mp4) / [日本語](research-v1.1-canopy/media/video/TSG-canopy-comparison-ja.mp4) / [Caption-free](research-v1.1-canopy/media/video/TSG-canopy-comparison-clean.mp4) (silent).
+
 [日本語 README](README.ja.md) | [Definitions and glossary](GLOSSARY.md) | [Limitations](LIMITATIONS.md) | [Release checklist](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 TSG is an AI-assisted research prototype for finite three-dimensional tree modeling in games and visual media. It treats trunks, branches, leaves and underground roots as a connected composition, while separating **shareable structures or computations, individual state, and view-dependent representations** through explicit contracts.

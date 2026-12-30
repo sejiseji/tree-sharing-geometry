@@ -1,5 +1,9 @@
 # 樹形共有幾何（Tree Sharing Geometry; TSG）
 
+**[図解・比較動画を見る（GitHub Pages）](https://sejiseji.github.io/tree-sharing-geometry/)**：冒頭で実Godot描画の13.5秒動画（日英・字幕なし）を再生し、定義体系・4樹種比較・検証へ直接進めます。
+
+原版動画： [日本語](research-v1.1-canopy/media/video/TSG-canopy-comparison-ja.mp4) ／ [English](research-v1.1-canopy/media/video/TSG-canopy-comparison-en.mp4) ／ [字幕なし](research-v1.1-canopy/media/video/TSG-canopy-comparison-clean.mp4)（無音）。
+
 [English README](README.md) | [定義・用語索引](GLOSSARY.md) | [適用限界](LIMITATIONS.md) | [公開前確認](RELEASE-CHECKLIST.md) | [Reproduction / 再現](REPRODUCTION.md)
 
 TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象とした、AI支援の研究プロトタイプです。幹、枝、葉、地下根を一つの構成として扱い、**共有できる構造・計算、個体ごとに保持する状態、観測に応じた表現を明示的な契約で分離する**ことを目指します。
