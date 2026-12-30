@@ -14,6 +14,8 @@
 
 **v1.2 research — four-stage automatic observation selection:** all four modes exercised by camphor and cedar; uncertified conditions revert to full geometry. 212 runtime render comparisons; 302 matching images in fresh cedar reproduction. [Watch the 3.27 s comparison](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#four-stage) · [Definition and evidence](research-v1.2-observation/README.md)
 
+**v1.5 research — Continuous-view support budget:** 256 single-tree and 24 forest comparisons; no changed RGB pixels outside the certified support under declared rendering conditions. Not an arbitrary-view perceptual-quality guarantee. [Definition, comparisons and reproduction](research-v1.5-continuous-view/README.md)
+
 **v1.4 research — Environment-adaptive foliage density:** 24 scenarios, four species, 370 accepted transitions checked against independent full-field evaluation. Discrete choices retain leaf counts, wood and fixed tips. [Figures and definition](research-v1.4-environment/README.md)
 
 **v1.3 research — Complex Phase Factor Sharing (CPFS):** CPU evaluation of the common temporal wind factor improved; cedar GPU texture approach slowed down and is not adopted by default. [Actual renders, definition and counterexamples](research-v1.3-complex-phase/README.md) · [Visual guide](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#complex-phase)

@@ -1,0 +1,22 @@
+{
+  "index": 5,
+  "crop_box": [
+    323,
+    323,
+    469,
+    393
+  ],
+  "levels": [
+    0,
+    2,
+    2,
+    2
+  ],
+  "bound": 4912,
+  "actual_changed": 377,
+  "sum_bound": 7872,
+  "budget": 5184,
+  "distance": 250.0,
+  "selected_triangles": 769853,
+  "direct_triangles": 2317952
+}

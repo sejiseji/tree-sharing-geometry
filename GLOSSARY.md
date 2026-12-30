@@ -64,3 +64,6 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.4 research / 葉群粗密配置の環境適応
 [TSG-U06-E](research-v1.4-environment/README.ja.md): finite Base/Auth group choices using declared proxy cost, strict descent and complete changed/removed supports; geometry is retained except admitted local positions. 有限代理費用・厳密減少・旧新支持を用いる離散選択。生物的生育や全体最適ではない。
+
+## v1.5 research / 連続視点支持予算契約
+[TSG-V01-C (CVSB, candidate)](research-v1.5-continuous-view/README.ja.md): conservative projected supports for bounded camera cells and union budgets; primary local opaque/cutout profile only, invalidation on changed geometry and view, direct fallback. 有界カメラセルの保守支持、複数木の画素集合合併、契約外は直接法。

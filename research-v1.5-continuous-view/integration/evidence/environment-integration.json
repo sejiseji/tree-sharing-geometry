@@ -1,0 +1,209 @@
+{
+  "input_fixture_sha256": "c5cb9195f36bc83b4bb9821e29cf38fd35dbf1a05c07036e9ce80c58eaf716dd",
+  "input_results_sha256": "de5dd331010b41d97546914a8947ffee17eef79514a56325e43fcbe32a71a79a",
+  "gate": "exact source record match; existing bounds/material/render settings still must be checked, no proxy switched",
+  "species": {
+    "camphor": {
+      "crowd_groups": 168,
+      "crowd_variants": {
+        "Auth": 33,
+        "Base": 135
+      },
+      "transitions": {
+        "shade": {
+          "previous_groups": 168,
+          "next_groups": 168,
+          "unchanged_bound_keys": 167,
+          "invalidated_or_removed_bounds": 1,
+          "new_or_changed_bounds": 1,
+          "unchanged_phase_input_keys": 168,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Auth": 32,
+            "Base": 136
+          },
+          "GPU_CPFS_rotated_instance_reject": 112
+        },
+        "remove_neighbours": {
+          "previous_groups": 168,
+          "next_groups": 56,
+          "unchanged_bound_keys": 37,
+          "invalidated_or_removed_bounds": 131,
+          "new_or_changed_bounds": 19,
+          "unchanged_phase_input_keys": 56,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 56
+          },
+          "GPU_CPFS_rotated_instance_reject": 0
+        },
+        "prune": {
+          "previous_groups": 168,
+          "next_groups": 140,
+          "unchanged_bound_keys": 122,
+          "invalidated_or_removed_bounds": 46,
+          "new_or_changed_bounds": 18,
+          "unchanged_phase_input_keys": 140,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Auth": 3,
+            "Base": 137
+          },
+          "GPU_CPFS_rotated_instance_reject": 84
+        }
+      }
+    },
+    "pine": {
+      "crowd_groups": 240,
+      "crowd_variants": {
+        "Base": 212,
+        "Auth": 28
+      },
+      "transitions": {
+        "shade": {
+          "previous_groups": 240,
+          "next_groups": 240,
+          "unchanged_bound_keys": 238,
+          "invalidated_or_removed_bounds": 2,
+          "new_or_changed_bounds": 2,
+          "unchanged_phase_input_keys": 240,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 212,
+            "Auth": 28
+          },
+          "GPU_CPFS_rotated_instance_reject": 160
+        },
+        "remove_neighbours": {
+          "previous_groups": 240,
+          "next_groups": 80,
+          "unchanged_bound_keys": 69,
+          "invalidated_or_removed_bounds": 171,
+          "new_or_changed_bounds": 11,
+          "unchanged_phase_input_keys": 80,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 80
+          },
+          "GPU_CPFS_rotated_instance_reject": 0
+        },
+        "prune": {
+          "previous_groups": 240,
+          "next_groups": 200,
+          "unchanged_bound_keys": 188,
+          "invalidated_or_removed_bounds": 52,
+          "new_or_changed_bounds": 12,
+          "unchanged_phase_input_keys": 200,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 192,
+            "Auth": 8
+          },
+          "GPU_CPFS_rotated_instance_reject": 120
+        }
+      }
+    },
+    "ginkgo": {
+      "crowd_groups": 195,
+      "crowd_variants": {
+        "Base": 172,
+        "MixedRequiresRebuild": 23
+      },
+      "transitions": {
+        "shade": {
+          "previous_groups": 195,
+          "next_groups": 195,
+          "unchanged_bound_keys": 194,
+          "invalidated_or_removed_bounds": 1,
+          "new_or_changed_bounds": 1,
+          "unchanged_phase_input_keys": 195,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 171,
+            "MixedRequiresRebuild": 24
+          },
+          "GPU_CPFS_rotated_instance_reject": 130
+        },
+        "remove_neighbours": {
+          "previous_groups": 195,
+          "next_groups": 65,
+          "unchanged_bound_keys": 54,
+          "invalidated_or_removed_bounds": 141,
+          "new_or_changed_bounds": 11,
+          "unchanged_phase_input_keys": 65,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 65
+          },
+          "GPU_CPFS_rotated_instance_reject": 0
+        },
+        "prune": {
+          "previous_groups": 195,
+          "next_groups": 163,
+          "unchanged_bound_keys": 152,
+          "invalidated_or_removed_bounds": 43,
+          "new_or_changed_bounds": 11,
+          "unchanged_phase_input_keys": 163,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 162,
+            "MixedRequiresRebuild": 1
+          },
+          "GPU_CPFS_rotated_instance_reject": 98
+        }
+      }
+    },
+    "cedar": {
+      "crowd_groups": 201,
+      "crowd_variants": {
+        "Base": 172,
+        "MixedRequiresRebuild": 15,
+        "Auth": 14
+      },
+      "transitions": {
+        "shade": {
+          "previous_groups": 201,
+          "next_groups": 201,
+          "unchanged_bound_keys": 198,
+          "invalidated_or_removed_bounds": 3,
+          "new_or_changed_bounds": 3,
+          "unchanged_phase_input_keys": 201,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 169,
+            "MixedRequiresRebuild": 15,
+            "Auth": 17
+          },
+          "GPU_CPFS_rotated_instance_reject": 134
+        },
+        "remove_neighbours": {
+          "previous_groups": 201,
+          "next_groups": 67,
+          "unchanged_bound_keys": 50,
+          "invalidated_or_removed_bounds": 151,
+          "new_or_changed_bounds": 17,
+          "unchanged_phase_input_keys": 67,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 67
+          },
+          "GPU_CPFS_rotated_instance_reject": 0
+        },
+        "prune": {
+          "previous_groups": 201,
+          "next_groups": 169,
+          "unchanged_bound_keys": 153,
+          "invalidated_or_removed_bounds": 48,
+          "new_or_changed_bounds": 16,
+          "unchanged_phase_input_keys": 169,
+          "old_measured_whole_image_must_revalidate": true,
+          "next_variant": {
+            "Base": 164,
+            "MixedRequiresRebuild": 5
+          },
+          "GPU_CPFS_rotated_instance_reject": 102
+        }
+      }
+    }
+  }
+}

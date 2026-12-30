@@ -1,0 +1,378 @@
+{
+  "observations": 24,
+  "images_compared_pixels": 12441600,
+  "level_counts": {
+    "0": 37,
+    "1": 1,
+    "2": 58
+  },
+  "changed_outside_total": 0,
+  "union_admits_over_sum": 18,
+  "total_direct_leaf_triangles": 55630848,
+  "total_selected_leaf_triangles": 25266318,
+  "cell_reuses": 6,
+  "max_actual_fraction": 0.0007272376543209876,
+  "max_ratio_support": 0.07675081433224756,
+  "observations_detail": [
+    {
+      "index": 0,
+      "levels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "support": 0,
+      "actual_changed": 0,
+      "outside": 0,
+      "sum_support": 0,
+      "reused": false,
+      "triangles": 2317952
+    },
+    {
+      "index": 1,
+      "levels": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "support": 4480,
+      "actual_changed": 137,
+      "outside": 0,
+      "sum_support": 4480,
+      "reused": false,
+      "triangles": 1883336
+    },
+    {
+      "index": 2,
+      "levels": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "support": 3680,
+      "actual_changed": 216,
+      "outside": 0,
+      "sum_support": 3680,
+      "reused": false,
+      "triangles": 1801919
+    },
+    {
+      "index": 3,
+      "levels": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "support": 3056,
+      "actual_changed": 139,
+      "outside": 0,
+      "sum_support": 3056,
+      "reused": false,
+      "triangles": 1801919
+    },
+    {
+      "index": 4,
+      "levels": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "support": 4656,
+      "actual_changed": 236,
+      "outside": 0,
+      "sum_support": 5584,
+      "reused": false,
+      "triangles": 1285886
+    },
+    {
+      "index": 5,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 4912,
+      "actual_changed": 377,
+      "outside": 0,
+      "sum_support": 7872,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 6,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 4192,
+      "actual_changed": 302,
+      "outside": 0,
+      "sum_support": 6784,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 7,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3792,
+      "actual_changed": 248,
+      "outside": 0,
+      "sum_support": 6352,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 8,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3552,
+      "actual_changed": 195,
+      "outside": 0,
+      "sum_support": 6352,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 9,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3216,
+      "actual_changed": 139,
+      "outside": 0,
+      "sum_support": 6560,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 10,
+      "levels": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "support": 4672,
+      "actual_changed": 264,
+      "outside": 0,
+      "sum_support": 9376,
+      "reused": false,
+      "triangles": 253820
+    },
+    {
+      "index": 11,
+      "levels": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "support": 3888,
+      "actual_changed": 246,
+      "outside": 0,
+      "sum_support": 9088,
+      "reused": false,
+      "triangles": 253820
+    },
+    {
+      "index": 12,
+      "levels": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "support": 3104,
+      "actual_changed": 143,
+      "outside": 0,
+      "sum_support": 9216,
+      "reused": false,
+      "triangles": 253820
+    },
+    {
+      "index": 13,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3280,
+      "actual_changed": 186,
+      "outside": 0,
+      "sum_support": 5984,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 14,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3280,
+      "actual_changed": 182,
+      "outside": 0,
+      "sum_support": 5984,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 15,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3280,
+      "actual_changed": 182,
+      "outside": 0,
+      "sum_support": 5984,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 16,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3280,
+      "actual_changed": 177,
+      "outside": 0,
+      "sum_support": 5984,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 17,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3280,
+      "actual_changed": 189,
+      "outside": 0,
+      "sum_support": 5984,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 18,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3264,
+      "actual_changed": 192,
+      "outside": 0,
+      "sum_support": 5824,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 19,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3264,
+      "actual_changed": 182,
+      "outside": 0,
+      "sum_support": 5824,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 20,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3264,
+      "actual_changed": 182,
+      "outside": 0,
+      "sum_support": 5824,
+      "reused": true,
+      "triangles": 769853
+    },
+    {
+      "index": 21,
+      "levels": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "support": 3296,
+      "actual_changed": 201,
+      "outside": 0,
+      "sum_support": 5952,
+      "reused": false,
+      "triangles": 769853
+    },
+    {
+      "index": 22,
+      "levels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "support": 0,
+      "actual_changed": 0,
+      "outside": 0,
+      "sum_support": 0,
+      "reused": false,
+      "triangles": 2317952
+    },
+    {
+      "index": 23,
+      "levels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "support": 0,
+      "actual_changed": 0,
+      "outside": 0,
+      "sum_support": 0,
+      "reused": false,
+      "triangles": 2317952
+    }
+  ]
+}

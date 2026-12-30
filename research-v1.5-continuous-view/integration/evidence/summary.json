@@ -1,0 +1,50 @@
+{
+  "species": {
+    "camphor": {
+      "groups": 56,
+      "record_count": 9521,
+      "authored_groups_changed": 56,
+      "partial_edit_changed": 14,
+      "reusable_geometric_bounds": 42,
+      "reusable_static_phases": 56,
+      "new_atlas_binding_required": 14,
+      "whole_image_certificate_invalidated": true
+    },
+    "pine": {
+      "groups": 80,
+      "record_count": 5600,
+      "authored_groups_changed": 80,
+      "partial_edit_changed": 20,
+      "reusable_geometric_bounds": 60,
+      "reusable_static_phases": 80,
+      "new_atlas_binding_required": 20,
+      "whole_image_certificate_invalidated": true
+    },
+    "ginkgo": {
+      "groups": 65,
+      "record_count": 6130,
+      "authored_groups_changed": 65,
+      "partial_edit_changed": 17,
+      "reusable_geometric_bounds": 48,
+      "reusable_static_phases": 65,
+      "new_atlas_binding_required": 17,
+      "whole_image_certificate_invalidated": true
+    },
+    "cedar": {
+      "groups": 67,
+      "record_count": 2587,
+      "authored_groups_changed": 67,
+      "partial_edit_changed": 17,
+      "reusable_geometric_bounds": 50,
+      "reusable_static_phases": 67,
+      "new_atlas_binding_required": 17,
+      "whole_image_certificate_invalidated": true
+    }
+  },
+  "finite_support_cases": 10000,
+  "overlap_saves_budget": 6148,
+  "union_accepts_sum_over_budget": 2097,
+  "nonlocal_filter_counterexample": true,
+  "relative_IoU_counterexample": true,
+  "model": "synthetic partial authored fixture; no new geometry or botanical claim"
+}

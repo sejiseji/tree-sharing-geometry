@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,11 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="continuous-view"><h2>{t('v1.5 連続視点と森林の支持予算','v1.5 Continuous-view and forest support budgets')}</h2>
+{figure('media/v1.5-continuous-view/forest-budget-'+L+'.png',t('杉4本の合併支持と実差画素','Union support and actual changed pixels for four cedars'),t('保守支持の画素集合を合併し画面予算を検査する。','Conservatively union projected pixel support and check the screen budget.'))}
+<p><strong>{t('単木256比較＋森林24比較。支持外のRGB差0画素。','256 single-tree + 24 forest comparisons; zero changed RGB pixels outside certified support.')}</strong></p>
+<p class="note">{t('固定の不透明・切り抜き主描画条件。影、反射、未知の変形、一般的GPU高速化は未保証。','Fixed opaque/cutout primary-render profile; no general guarantees for shadows, reflections, unknown deformation or GPU speed.')}</p>
+<p>{github('research-v1.5-continuous-view/README'+suffix+'.md',t('v1.5 定義・検証・再現','v1.5 definition, evidence and reproduction'))}</p></section>
 <section id="environment-adaptation"><h2>{t('v1.4 葉群粗密配置の環境適応','v1.4 Environment-adaptive foliage layout')}</h2>
 {figure('media/v1.4-environment/comparison-'+L+'.jpg',t('近隣個体に対する葉群の応答','Foliage response to adjacent individuals'),t('楠・銀杏の実描画。葉数・木部・固定先端を保持した離散選択。','Actual camphor and ginkgo renders. Discrete choices retain leaf counts, wood and fixed tips.'))}
 <p><strong>{t('四樹種24条件、8,580提案、370採用遷移を独立全場評価と照合。','Four species, 24 scenarios, 8,580 proposals and 370 accepted transitions checked independently.')}</strong></p>
@@ -104,6 +109,7 @@ for ja in [True,False]:
  link(G+'/tree/v1.2-research',t('v1.2研究固定版','Fixed v1.2 research release')),
  link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
  link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
+ link(G+'/tree/v1.5-research',t('v1.5研究固定版','Fixed v1.5 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),

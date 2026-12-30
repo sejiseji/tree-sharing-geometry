@@ -14,6 +14,8 @@
 
 **v1.2研究版：四段階観測の自動選択** — 楠・杉が全4方式を実際に選択。未校正条件は直接描画へ。212観測の実描画照合、杉の新規作業フォルダ再現302画面一致。 [3.27秒の実比較動画](https://sejiseji.github.io/tree-sharing-geometry/#four-stage) · [定義・検証](research-v1.2-observation/README.ja.md)
 
+**v1.5研究版：連続視点支持予算契約** — 単木256比較と4本森林24比較、支持外のRGB差0画素。固定レンダリング条件での支持上限であり、任意視点の作画品質保証ではありません。 [定義・実比較・再現](research-v1.5-continuous-view/README.ja.md)
+
 **v1.4研究版：葉群粗密配置の環境適応** — 4樹種24条件・370件の採用遷移を独立全場評価と照合。葉数・木部・固定先端を保持した離散的造形選択です。 [実描画と定義](research-v1.4-environment/README.ja.md)
 
 **v1.3研究版：複素位相因子共有（CPFS）** — 268群の風の共通時間因子。CPU計算は改善、GPUテクスチャ方式は杉で性能逆転のため既定不採用。 [実描画・定義・反例](research-v1.3-complex-phase/README.ja.md) · [公開図解](https://sejiseji.github.io/tree-sharing-geometry/#complex-phase)

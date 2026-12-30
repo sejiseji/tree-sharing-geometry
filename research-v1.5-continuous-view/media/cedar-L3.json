@@ -1,0 +1,16 @@
+{
+  "title": "CEDAR   |   L3   |   Free-view support envelope",
+  "subtitle": "Real Godot view 0 / 480 m / FOV 52.0 deg / 720 x 720 pixels",
+  "footer": "Projected support <= 880 px (0.170%)  |  Actual changed 77 px  |  Outside support: 0 px",
+  "legend": "All panels show the same 40 x 44 px crop, nearest-neighbour enlarged. Cyan: conservative support. Orange: actual RGB difference > 0.",
+  "label": "cedar-L3",
+  "source": "results-held-Tight",
+  "crop": [
+    346,
+    338,
+    386,
+    382
+  ],
+  "index": 0,
+  "species": "cedar"
+}

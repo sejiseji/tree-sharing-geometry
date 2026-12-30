@@ -1,0 +1,36 @@
+{
+  "scalar_exact_cases": 40000,
+  "species": {
+    "camphor": {
+      "admitted_cells": 8,
+      "random_pose_point_pairs": 28000,
+      "on_cell_boundary": 14000,
+      "onscreen_pairs": 24500,
+      "max_motion_to_analytic_upper_bound": 0.9994887423158199
+    },
+    "cedar": {
+      "admitted_cells": 8,
+      "random_pose_point_pairs": 28000,
+      "on_cell_boundary": 14000,
+      "onscreen_pairs": 24500,
+      "max_motion_to_analytic_upper_bound": 0.9993430778062503
+    },
+    "pine": {
+      "admitted_cells": 9,
+      "random_pose_point_pairs": 31500,
+      "on_cell_boundary": 15750,
+      "onscreen_pairs": 28000,
+      "max_motion_to_analytic_upper_bound": 0.9995069453368778
+    },
+    "ginkgo": {
+      "admitted_cells": 8,
+      "random_pose_point_pairs": 28000,
+      "on_cell_boundary": 14000,
+      "onscreen_pairs": 24500,
+      "max_motion_to_analytic_upper_bound": 0.9994577057557389
+    }
+  },
+  "pose_point_pairs": 115500,
+  "onscreen_pairs": 101500,
+  "negative": "single changed pixel of 720x720 falls inside global .3% budget but can delete the entire one-pixel leaf (IoU 0)"
+}

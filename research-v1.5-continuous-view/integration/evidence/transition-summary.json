@@ -1,0 +1,45 @@
+{
+  "camphor": {
+    "records": 9521,
+    "groups": 56,
+    "type": {
+      "translation": 6991,
+      "unchanged": 2530
+    },
+    "translation_or_unchanged_groups": 56,
+    "max_residual": 8.881784197001252e-16
+  },
+  "pine": {
+    "records": 5600,
+    "groups": 80,
+    "type": {
+      "unchanged": 1120,
+      "translation": 4480
+    },
+    "translation_or_unchanged_groups": 80,
+    "max_residual": 2.6645352591003757e-15
+  },
+  "ginkgo": {
+    "records": 6130,
+    "groups": 65,
+    "type": {
+      "translation": 5151,
+      "unchanged": 890,
+      "other": 89
+    },
+    "translation_or_unchanged_groups": 60,
+    "max_residual": 1.9073486328125e-06
+  },
+  "cedar": {
+    "records": 2587,
+    "groups": 67,
+    "type": {
+      "translation": 1956,
+      "unchanged": 631
+    },
+    "translation_or_unchanged_groups": 67,
+    "max_residual": 1.7763568394002505e-15
+  },
+  "rational_translation_checks": 5000,
+  "nonconvex_guide_counterexample": true
+}
