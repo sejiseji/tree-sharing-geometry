@@ -61,3 +61,6 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.3 research / 複素位相因子共有
 [TSG-V04 / CPFS — Complex Phase Factor Sharing](research-v1.3-complex-phase/README.ja.md): share a common temporal factor for the same frequency and clock, retaining per-group spatial phase and state. Fixed-axis complex composition only; distinct 3D axes need separate treatment. CPU scalar trial improved, GPU texture trial is not a default replacement. Changes to shader/phase inputs invalidate existing observation certificates.
+
+## v1.4 research / 葉群粗密配置の環境適応
+[TSG-U06-E](research-v1.4-environment/README.ja.md): finite Base/Auth group choices using declared proxy cost, strict descent and complete changed/removed supports; geometry is retained except admitted local positions. 有限代理費用・厳密減少・旧新支持を用いる離散選択。生物的生育や全体最適ではない。

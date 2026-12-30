@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,11 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="environment-adaptation"><h2>{t('v1.4 葉群粗密配置の環境適応','v1.4 Environment-adaptive foliage layout')}</h2>
+{figure('media/v1.4-environment/comparison-'+L+'.jpg',t('近隣個体に対する葉群の応答','Foliage response to adjacent individuals'),t('楠・銀杏の実描画。葉数・木部・固定先端を保持した離散選択。','Actual camphor and ginkgo renders. Discrete choices retain leaf counts, wood and fixed tips.'))}
+<p><strong>{t('四樹種24条件、8,580提案、370採用遷移を独立全場評価と照合。','Four species, 24 scenarios, 8,580 proposals and 370 accepted transitions checked independently.')}</strong></p>
+<p class="note">{t('競合セル対数は代理指標。実受光量・衝突や生物学的生長を証明するものではない。','Cell-pair competition is a proxy, not physical illumination, collision or biological growth.')}</p>
+<p>{github('research-v1.4-environment/README'+suffix+'.md',t('v1.4 定義・検証・再現','v1.4 definition, evidence and reproduction'))}</p></section>
 <section id="individuals"><h2>{t('同じ生成規則、異なる樹形','One generator, distinct trees')}</h2>
 {figure('media/individual-environment/individual-comparison-'+L+'.jpg',t('個体ごとの樹形','Individual tree forms'),t('同じ広葉樹の生成規則から異なる枝・葉・幹・根を生成。','Distinct branches, foliage, trunks and roots from one broadleaf generator.'))}
 <p><strong>{t('25,628器官の接続型を14種類に共有し、9メッシュを完全復元。','25,628 organs, 14 shared connectivity types, nine exactly reconstructed meshes.')}</strong></p>
@@ -98,6 +103,7 @@ for ja in [True,False]:
  link(G+'/tree/v1.1-research',t('v1.1研究固定版','Fixed v1.1 research release')),
  link(G+'/tree/v1.2-research',t('v1.2研究固定版','Fixed v1.2 research release')),
  link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
+ link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),

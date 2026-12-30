@@ -1,0 +1,38 @@
+[
+  {
+    "species": "camphor",
+    "mode": "base",
+    "moved_records": 0,
+    "leaf_vertices": 428445,
+    "leaf_faces": 257067,
+    "wood_vertices_per_tree": 69390,
+    "wood_faces_per_tree": 64350
+  },
+  {
+    "species": "camphor",
+    "mode": "adapted",
+    "moved_records": 4088,
+    "leaf_vertices": 428445,
+    "leaf_faces": 257067,
+    "wood_vertices_per_tree": 69390,
+    "wood_faces_per_tree": 64350
+  },
+  {
+    "species": "ginkgo",
+    "mode": "base",
+    "moved_records": 0,
+    "leaf_vertices": 331020,
+    "leaf_faces": 239070,
+    "wood_vertices_per_tree": 13976,
+    "wood_faces_per_tree": 12131
+  },
+  {
+    "species": "ginkgo",
+    "mode": "adapted",
+    "moved_records": 1254,
+    "leaf_vertices": 331020,
+    "leaf_faces": 239070,
+    "wood_vertices_per_tree": 13976,
+    "wood_faces_per_tree": 12131
+  }
+]
