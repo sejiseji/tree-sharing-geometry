@@ -8,6 +8,8 @@
 
 **[13.5秒の比較動画を見る →](https://sejiseji.github.io/tree-sharing-geometry/#watch)** · [軽量MP4](docs/media/watch/comparison-ja.mp4) · [English](README.md)
 
+**v1.2研究版：四段階観測の自動選択** — 楠・杉が全4方式を実際に選択。未校正条件は直接描画へ。212観測の実描画照合、杉の新規作業フォルダ再現302画面一致。 [3.27秒の実比較動画](https://sejiseji.github.io/tree-sharing-geometry/#four-stage) · [定義・検証](research-v1.2-observation/README.ja.md)
+
 杉16本の別条件計測（65 m・M4 Pro・影なし）では、葉LODから混合パッチに変更してGPU時間の中央値が2.22–2.36 msから1.29 msに、葉マスクIoUは .902 から .885 へ変化しました。効果は樹種や視点によって異なります。
 
 [![4樹種×4方式のGodot実描画比較](docs/media/canopy/01-species-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#canopy)
@@ -30,7 +32,7 @@ TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象と�
 
 ### v1.1 追加研究プレビュー
 
-[v1.1 葉群粗密配置と観測LOD](research-v1.1-canopy/README.ja.md) は四樹種の実描画・性能比較と[追加候補を含んだ定義系統図](docs/media/v1-overview/05-definition-map-candidates-ja.png) を収録。既存のv1.0の固定タグは維持し、四段階自動切替は設計段階です。
+[v1.1 葉群粗密配置と観測LOD](research-v1.1-canopy/README.ja.md) は四樹種の実描画・性能比較と[追加候補を含んだ定義系統図](docs/media/v1-overview/05-definition-map-candidates-ja.png) を収録。既存のv1.0の固定タグは維持し、v1.1時点の四段階自動切替は設計段階です。
 
 ## 1. 共通モデル
 

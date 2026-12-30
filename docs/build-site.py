@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,12 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="four-stage"><h2>{t('v1.2 四段階観測の自動選択','v1.2 Four-stage automatic selection')}</h2>
+<figure class="card"><video controls playsinline preload="metadata" poster="media/v1.2-observation/{t('far-comparison.png','far-comparison-en.png')}" width="1440" height="820" aria-label="{t('杉の自動切替比較','Automatic cedar comparison')}"><source src="media/v1.2-observation/{t('TSG-V01B-cedar.mp4','TSG-V01B-cedar-en.mp4')}" type="video/mp4"></video>
+<figcaption>{t('Godot実描画、3.27秒・無音。左は直接、右は4段階選択。中央拡大と実画角を同時表示。','Actual Godot frames, 3.27 s, silent. Direct vs adaptive; enlarged crop and actual-view inset.')}</figcaption></figure>
+<p><strong>{t('杉の同一動線で描画プリミティブ約53.5%減。4樹種212観測の描画が検証済み画像と一致。','Cedar route: about 53.5% fewer rendered primitives. 212 observation images match their verified references.')}</strong></p>
+<p class="note">{t('有限の校正済み動線のみ。未知観測は直接法。松は品質条件で全候補を拒否。GPU計測はばらつきがあり一般高速化は未検証。','Finite certified route only; unknown conditions revert to direct. Pine rejected all approximations. GPU timing varied; general speedup unverified.')}</p>
+<p>{github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 定義・測定・再現','v1.2 definition, measurements and reproduction'))} · {link('media/v1.2-observation/'+t('TSG-V01B-cedar.mp4','TSG-V01B-cedar-en.mp4'),t('MP4を開く','Open MP4'))}</p></section>
 <section id="watch"><h2>{t('4樹種を、同じ風位相で比較','Compare four species at matched wind phase')}</h2>
 <div class="watch-grid"><figure class="card watch-player">
 <video id="comparison-video" data-lang="{L}" controls playsinline preload="metadata" poster="media/watch/poster-{L}.jpg" width="1080" height="1440" aria-label="{t('4樹種の描画方式比較','Four-species rendering comparison')}">
@@ -38,7 +44,7 @@ for ja in [True,False]:
 <div class="watch-choices" role="group" aria-label="{t('比較動画の言語','Video language')}">{buttons}</div>
 <p>{t('楠、クロマツ、銀杏、杉の順。全形状、葉LOD、混合切り抜き、不透明＋切り抜きパッチを、同一27 m視点・同一風時刻で見比べます。','Camphor, Japanese black pine, ginkgo and Japanese cedar. Compare full geometry, leaf LOD, mixed cutout and opaque/cutout patches at the same 27 m view and shader time.')}</p>
 <p><strong>{t('杉：GPU時間中央値 2.22–2.36 → 1.29 ms、葉マスクIoU .902 → .885。','Cedar: GPU median 2.22–2.36 → 1.29 ms; leaf-mask IoU .902 → .885.')}</strong></p>
-<p class="note">{t('動画は固定の4描画方式の比較です。四段階の実時間自動切替は未実装。杉のGPU時間は別条件（16本・65 m・影なし・M4 Pro）の既往計測です。','The video compares four fixed rendering modes; online four-stage switching is not implemented. Cedar GPU times are from a separate prior test (16 trees, 65 m, shadows off, M4 Pro).')}</p>
+<p class="note">{t('動画は固定の4描画方式の比較です。v1.1動画は四段階自動切替の実演ではありません。杉のGPU時間は別条件（16本・65 m・影なし・M4 Pro）の既往計測です。','The video compares four fixed rendering modes; online four-stage switching is not implemented. Cedar GPU times are from a separate prior test (16 trees, 65 m, shadows off, M4 Pro).')}</p>
 <p class="small">{t('軽量MP4を直接開く：','Open lightweight MP4:')} {lightweight}</p>
 <p class="small">{t('オリジナル動画を開く／保存：','Open or save the original videos:')} {originals}</p>
 <p class="video-error small" hidden>{t('プレーヤーが読み込めない場合、上の軽量MP4か原版を直接開けます。','If playback fails, open a lightweight MP4 or original above.')}</p>
@@ -76,6 +82,8 @@ for ja in [True,False]:
  github('LIMITATIONS.md',t('適用限界・未検証事項','Limitations and unverified items')),
  link(G+'/tree/v1.0',t('v1.0固定版','Fixed v1.0 release')),
  link(G+'/tree/v1.1-research',t('v1.1研究固定版','Fixed v1.1 research release')),
+ link(G+'/tree/v1.2-research',t('v1.2研究固定版','Fixed v1.2 research release')),
+ github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),
  github('RELEASE-VALIDATION.ja.md',t('v1.0公開検証','v1.0 release verification')),
  github('research-v1.1-canopy/README'+suffix+'.md',t('v1.1追加研究・再現','v1.1 research and reproduction')),

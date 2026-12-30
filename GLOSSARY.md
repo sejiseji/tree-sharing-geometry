@@ -53,3 +53,7 @@ Keep the stable method ID and original term in all references. A redefinition mu
 | TSG-V03-A | Opaque/cutout patch partition / 不透明・透過パッチ分割 | V03 submode; proxy coverage is not an arbitrary-view certificate / V03下位方式 |
 
 These are research candidates outside the v1.0 tag; the stable IDs and original contracts of v1.0 remain unchanged.
+
+
+## v1.2 research / 四段階観測の有限実証
+[TSG-V01-B / Four-stage observation contract](research-v1.2-observation/README.ja.md) selects L0–L3 from exact, individually measured finite-view certificates with direct fallback, stable wind clock and safe dwell. It is an implementation of the v1.1 design candidate for the tested finite route only, not an arbitrary-view guarantee or a change to V01's original contract. L3 uses approximate area-compensated sparse foliage.

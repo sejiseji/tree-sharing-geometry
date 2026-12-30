@@ -8,6 +8,8 @@
 
 **[Watch the complete 13.5-second comparison →](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#watch)** · [Lightweight MP4](docs/media/watch/comparison-en.mp4) · [日本語](README.ja.md)
 
+**v1.2 research — four-stage automatic observation selection:** all four modes exercised by camphor and cedar; uncertified conditions revert to full geometry. 212 runtime render comparisons; 302 matching images in fresh cedar reproduction. [Watch the 3.27 s comparison](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#four-stage) · [Definition and evidence](research-v1.2-observation/README.md)
+
 In the separate 16-tree cedar benchmark (65 m, M4 Pro, shadows off), median GPU time fell from 2.22–2.36 ms (leaf LOD) to 1.29 ms (hybrid patches); the leaf-mask IoU changed from .902 to .885. Results differ by species and view.
 
 [![Four species, four representations: actual Godot renders](docs/media/canopy/01-species-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#canopy)
@@ -30,7 +32,7 @@ Explanations using actual renders: [trunk, branches, leaves and roots](docs/medi
 
 ### v1.1 research preview
 
-[Canopy density layout and view-conditioned LOD](research-v1.1-canopy/README.md) adds four-species render and performance comparisons, as well as an [extended definition map](docs/media/v1-overview/05-definition-map-candidates-en.png). The v1.0 pinned tag is preserved; four-stage automatic switching remains a design candidate.
+[Canopy density layout and view-conditioned LOD](research-v1.1-canopy/README.md) adds four-species render and performance comparisons, as well as an [extended definition map](docs/media/v1-overview/05-definition-map-candidates-en.png). The v1.0 pinned tag is preserved; four-stage automatic switching was a design candidate in v1.1; see the new v1.2 research above.
 
 ## 1. Common model
 
