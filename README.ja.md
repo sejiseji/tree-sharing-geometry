@@ -2,6 +2,15 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+[![48本の森林・150ステップの実3D描画](docs/media/v1.7-forest-growth/forest48.jpg)](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)
+
+**v1.7研究版：動的器官森林共有（DOFS）** — 12・24・48本を個体ごとの環境に応じて生育させ、繰り返し剪定・再成長を検証。48本で11,503器官、空間索引の再構築129万件→差分更新11,891件、全状態の直接法との一致を確認。Lean 19定理・独立再生80.8万器官時刻。有限モデル・Blender実描画で、実植物やGodot統合の検証は未実施。 [図解と再現](research-v1.7-forest-growth/README.ja.md) · [公開ページ](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)
+
+[![12本の森林生育・剪定・再成長の実描画11時点](docs/media/v1.7-forest-growth/forest-growth-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)
+[![中央2本の剪定から新たな枝が育つ比較](docs/media/v1.7-forest-growth/prune-regrow-forest-ja.jpg)](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)
+
+*11時点の実レンダリングを7.2秒に並べたループ。連続時間のシミュレーション映像ではありません。*
+
 [![成長・剪定・再成長の実3D早送り](docs/media/v1.6-coupled-growth/growth-pruning-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/#coupled-growth)
 
 **v1.6研究版：生育・環境フィードバック連成** — 根の乾燥が冠と幹根の肥大まで波及し、剪定後に別の枝が育つ有限モデル。253,600成長許可の独立照合、Lean 15補題、Godot固定観測検査。 [12.4秒の動画・比較図を見る](https://sejiseji.github.io/tree-sharing-geometry/#coupled-growth) · [定義と検証・再現](research-v1.6-coupled-growth/README.ja.md)

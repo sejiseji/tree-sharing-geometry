@@ -1,0 +1,99 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Fra:1 Mem:93.14M (Peak 96.53M) | Time:00:01.33 | Rendering 1 / 64 samples
+Fra:1 Mem:90.52M (Peak 96.53M) | Time:00:01.61 | Rendering 25 / 64 samples
+Fra:1 Mem:90.52M (Peak 96.53M) | Time:00:01.80 | Rendering 50 / 64 samples
+Fra:1 Mem:90.59M (Peak 96.53M) | Time:00:01.90 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-20.png'
+Time: 00:02.00 (Saving: 00:00.09)
+
+MATERIALIZED stress 20 {'tick': 20, 'trees': [(0, 50, 1739, 564, 2628), (1, 51, 1739, 611, 2556), (2, 52, 1833, 564, 2748), (3, 50, 1739, 564, 2556), (4, 51, 1786, 564, 2652), (5, 47, 1598, 564, 2340), (6, 50, 1739, 564, 2556), (7, 49, 1692, 564, 2460), (8, 51, 1786, 564, 2652), (9, 51, 1739, 611, 2556), (10, 47, 1598, 564, 2340), (11, 51, 1739, 611, 2556)], 'nodes': 600, 'verts': 70002, 'faces': 58236}
+Fra:1 Mem:115.52M (Peak 126.12M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:115.52M (Peak 126.12M) | Time:00:00.25 | Rendering 25 / 64 samples
+Fra:1 Mem:115.58M (Peak 126.12M) | Time:00:00.49 | Rendering 50 / 64 samples
+Fra:1 Mem:115.52M (Peak 126.12M) | Time:00:00.62 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-45.png'
+Time: 00:00.70 (Saving: 00:00.06)
+
+MATERIALIZED stress 45 {'tick': 45, 'trees': [(0, 149, 4935, 2021, 8388), (1, 153, 4841, 2303, 7920), (2, 167, 5546, 2256, 9288), (3, 150, 4794, 2209, 7824), (4, 161, 5264, 2256, 8820), (5, 129, 4512, 1504, 7500), (6, 120, 4324, 1269, 7140), (7, 142, 4653, 1974, 7464), (8, 161, 5264, 2256, 8820), (9, 151, 4606, 2444, 7500), (10, 151, 4841, 2209, 8196), (11, 151, 4606, 2444, 7440)], 'nodes': 1785, 'verts': 216117, 'faces': 179631}
+Fra:1 Mem:131.12M (Peak 146.93M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:131.12M (Peak 146.93M) | Time:00:00.26 | Rendering 25 / 64 samples
+Fra:1 Mem:131.19M (Peak 146.93M) | Time:00:00.50 | Rendering 50 / 64 samples
+Fra:1 Mem:131.12M (Peak 146.93M) | Time:00:00.63 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-65.png'
+Time: 00:00.71 (Saving: 00:00.07)
+
+MATERIALIZED stress 65 {'tick': 65, 'trees': [(0, 186, 6486, 2209, 11448), (1, 196, 6674, 2491, 11316), (2, 241, 8507, 2773, 14988), (3, 201, 7003, 2397, 11976), (4, 216, 7426, 2679, 12912), (5, 187, 6674, 2068, 11532), (6, 193, 7144, 1880, 12420), (7, 188, 6580, 2209, 10980), (8, 221, 7849, 2491, 13704), (9, 200, 6580, 2773, 11244), (10, 203, 7097, 2397, 12396), (11, 197, 6533, 2679, 11028)], 'nodes': 2429, 'verts': 312948, 'faces': 259543}
+Fra:1 Mem:143.06M (Peak 162.89M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:143.06M (Peak 162.89M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:143.12M (Peak 162.89M) | Time:00:00.53 | Rendering 50 / 64 samples
+Fra:1 Mem:143.06M (Peak 162.89M) | Time:00:00.66 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-89.png'
+Time: 00:00.74 (Saving: 00:00.06)
+
+MATERIALIZED stress 89 {'tick': 89, 'trees': [(0, 210, 7614, 2209, 13716), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 235, 8695, 2303, 15324), (6, 245, 8883, 2585, 15732), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2878, 'verts': 385779, 'faces': 319514}
+Fra:1 Mem:140.27M (Peak 159.16M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:140.27M (Peak 159.16M) | Time:00:00.25 | Rendering 25 / 64 samples
+Fra:1 Mem:140.33M (Peak 159.16M) | Time:00:00.48 | Rendering 50 / 64 samples
+Fra:1 Mem:140.27M (Peak 159.16M) | Time:00:00.61 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-90.png'
+Time: 00:00.68 (Saving: 00:00.06)
+
+MATERIALIZED stress 90 {'tick': 90, 'trees': [(0, 211, 7661, 2209, 13812), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 192, 6674, 2303, 11268), (6, 188, 6204, 2585, 10404), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2779, 'verts': 368823, 'faces': 305573}
+Fra:1 Mem:140.74M (Peak 159.79M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:140.74M (Peak 159.79M) | Time:00:00.30 | Rendering 25 / 64 samples
+Fra:1 Mem:140.80M (Peak 159.79M) | Time:00:00.55 | Rendering 50 / 64 samples
+Fra:1 Mem:140.74M (Peak 159.79M) | Time:00:00.68 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-101.png'
+Time: 00:00.76 (Saving: 00:00.06)
+
+MATERIALIZED stress 101 {'tick': 101, 'trees': [(0, 217, 7943, 2209, 14388), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 198, 6956, 2303, 11736), (6, 194, 6486, 2585, 10836), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2797, 'verts': 371640, 'faces': 307895}
+Fra:1 Mem:142.31M (Peak 161.90M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:142.31M (Peak 161.90M) | Time:00:00.28 | Rendering 25 / 64 samples
+Fra:1 Mem:142.38M (Peak 161.90M) | Time:00:00.53 | Rendering 50 / 64 samples
+Fra:1 Mem:142.31M (Peak 161.90M) | Time:00:00.66 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-125.png'
+Time: 00:00.74 (Saving: 00:00.06)
+
+MATERIALIZED stress 125 {'tick': 125, 'trees': [(0, 227, 8413, 2209, 15348), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 230, 8460, 2303, 14808), (6, 207, 7097, 2585, 12084), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2852, 'verts': 381210, 'faces': 315760}
+Fra:1 Mem:143.03M (Peak 162.86M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:143.03M (Peak 162.86M) | Time:00:00.28 | Rendering 25 / 64 samples
+Fra:1 Mem:143.09M (Peak 162.86M) | Time:00:00.53 | Rendering 50 / 64 samples
+Fra:1 Mem:143.03M (Peak 162.86M) | Time:00:00.67 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-139.png'
+Time: 00:00.74 (Saving: 00:00.06)
+
+MATERIALIZED stress 139 {'tick': 139, 'trees': [(0, 231, 8601, 2209, 15732), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 240, 8930, 2303, 15768), (6, 218, 7614, 2585, 13140), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2877, 'verts': 385560, 'faces': 319335}
+Fra:1 Mem:140.21M (Peak 159.09M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:140.21M (Peak 159.09M) | Time:00:00.27 | Rendering 25 / 64 samples
+Fra:1 Mem:140.28M (Peak 159.09M) | Time:00:00.52 | Rendering 50 / 64 samples
+Fra:1 Mem:140.21M (Peak 159.09M) | Time:00:00.65 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-140.png'
+Time: 00:00.72 (Saving: 00:00.06)
+
+MATERIALIZED stress 140 {'tick': 140, 'trees': [(0, 232, 8648, 2209, 15828), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 192, 6674, 2303, 11268), (6, 165, 5123, 2585, 8196), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2777, 'verts': 368475, 'faces': 305287}
+Fra:1 Mem:141.46M (Peak 160.76M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:141.46M (Peak 160.76M) | Time:00:00.28 | Rendering 25 / 64 samples
+Fra:1 Mem:141.53M (Peak 160.76M) | Time:00:00.53 | Rendering 50 / 64 samples
+Fra:1 Mem:141.46M (Peak 160.76M) | Time:00:00.66 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-160.png'
+Time: 00:00.74 (Saving: 00:00.06)
+
+MATERIALIZED stress 160 {'tick': 160, 'trees': [(0, 234, 8742, 2209, 16020), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 212, 7614, 2303, 13080), (6, 188, 6204, 2585, 10296), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2822, 'verts': 376035, 'faces': 311506}
+Fra:1 Mem:142.63M (Peak 162.32M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:142.63M (Peak 162.32M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:142.69M (Peak 162.32M) | Time:00:00.54 | Rendering 50 / 64 samples
+Fra:1 Mem:142.63M (Peak 162.32M) | Time:00:00.68 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-180.png'
+Time: 00:00.75 (Saving: 00:00.06)
+
+Fra:1 Mem:150.12M (Peak 172.50M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:150.12M (Peak 172.50M) | Time:00:00.17 | Rendering 25 / 64 samples
+Fra:1 Mem:150.19M (Peak 172.50M) | Time:00:00.31 | Rendering 50 / 64 samples
+Fra:1 Mem:150.12M (Peak 172.50M) | Time:00:00.39 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/stress-180-roots.png'
+Time: 00:00.46 (Saving: 00:00.06)
+
+Info: Saved "stress-180.blend"
+MATERIALIZED stress 180 {'tick': 180, 'trees': [(0, 234, 8742, 2209, 16020), (1, 244, 8930, 2491, 15552), (2, 248, 8836, 2773, 15624), (3, 239, 8789, 2397, 15516), (4, 245, 8789, 2679, 15624), (5, 232, 8554, 2303, 15000), (6, 209, 7191, 2585, 12276), (7, 236, 8836, 2209, 15264), (8, 241, 8789, 2491, 15588), (9, 246, 8742, 2773, 15624), (10, 242, 8930, 2397, 15804), (11, 247, 8883, 2679, 15444)], 'nodes': 2863, 'verts': 383124, 'faces': 317333}
+
+Blender quit

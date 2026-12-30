@@ -2,6 +2,15 @@
 
 **Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
 
+[![Actual 3D render of 48 trees after 150 ticks](docs/media/v1.7-forest-growth/forest48.jpg)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)
+
+**v1.7 research — Dynamic Organ Forest Sharing (DOFS):** individual growth, repeated pruning and regrowth in 12-, 24- and 48-tree forests. 48 trees with 11,503 organs; spatial-index reconstruction visits 1,291,588 → 11,891 incremental updates, exactly matching the direct state. 19 Lean theorems; 808,301 independently replayed organ-ticks. Finite model and actual Blender rendering, not biological calibration or Godot integration. [Definition and reproduction](research-v1.7-forest-growth/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)
+
+[![Eleven actual render snapshots of a 12-tree forest growing and recovering from pruning](docs/media/v1.7-forest-growth/forest-growth-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)
+[![Repeated pruning and new branch growth in two central trees](docs/media/v1.7-forest-growth/prune-regrow-forest-en.jpg)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)
+
+*7.2-second loop of 11 rendered snapshots, not continuous-time simulation footage.*
+
 [![Actual 3D growth, pruning and regrowth timelapse](docs/media/v1.6-coupled-growth/growth-pruning-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#coupled-growth)
 
 **v1.6 research — Coupled growth and environmental feedback:** an abstract finite model where root drought affects crown and radial development, and a new branch grows after pruning. 253,600 independently replayed grants, 15 Lean lemmas, fixed-observation Godot checks. [Watch the 12.4 s video and figures](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#coupled-growth) · [Definition, checks and reproduction](research-v1.6-coupled-growth/README.md)

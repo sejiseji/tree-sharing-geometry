@@ -1,0 +1,25 @@
+results/normal.json 5120d8c259ab171bddf561884394850e0f90125d04e5adfb7e8cda2a1ae8369a
+results/stress.json d86d30c3bee4eaf0e81dceb2b50d9cb098643eaf36f129c1312adc738b858aa2
+results/verification.json baf5edb52d278692f423f4ff88aa54d9725e12c1f79abd51b86d74f3ddc4e389
+results/scale-24.json 0a3dcb52813cae2cff8857088e162316b3b29ab89cc8cc29b3ecc192d6c7498d
+results/scale-48.json e6708f8a11d8dd9039b1fda43da3a449cc3b96efeba31f73c779f3ff857dad1b
+normal.json {'flights': 714604, 'organ_ticks': 405889, 'ticks': 180, 'arrivals': 708648, 'births': 3010, 'cancelled_flights': 385, 'new_at_cut_host': 4} {'trunk/same': 79, 'root/same': 502, 'branch/same': 1844, 'root/different': 112, 'branch/different': 466, 'trunk/different': 7}
+stress.json {'flights': 700527, 'organ_ticks': 402412, 'ticks': 180, 'arrivals': 694641, 'births': 3002, 'cancelled_flights': 415, 'new_at_cut_host': 4} {'trunk/same': 79, 'root/same': 511, 'branch/same': 1871, 'root/different': 103, 'branch/different': 432, 'trunk/different': 6}
+False False seconds 3.711 live 2885 births 3082 cuts [(5, 48), (6, 54), (5, 43), (6, 52)] reuse 0 216143 field_visits 402879 0
+False True seconds 3.324 live 2885 births 3082 cuts [(5, 48), (6, 54), (5, 43), (6, 52)] reuse 216089 54 field_visits 0 3279
+EXACT direct/shared False
+True False seconds 3.683 live 2863 births 3074 cuts [(5, 49), (6, 58), (5, 49), (6, 55)] reuse 0 216655 field_visits 399410 0
+True True seconds 3.404 live 2863 births 3074 cuts [(5, 49), (6, 58), (5, 49), (6, 55)] reuse 216598 57 field_visits 0 3284
+EXACT direct/shared True
+24 direct {'elapsed_with_audit_sec': 7.318468709010631, 'digest': '63e019b9e70a07d0ff06500c34e2091637619b78c32c9f939671095d87b238b9', 'live': 5634, 'ever_created': 5835, 'cut_count': 4, 'reuse': 0, 'miss': 388876, 'field_scan': 810113, 'field_updates': 0, 'organ_ticks': 815804, 'flights': 1399836, 'direction_counterfactual': {'trunk/same': 121, 'root/same': 953, 'branch/same': 2910, 'root/different': 271, 'branch/different': 1391, 'trunk/different': 45}}
+24 shared {'elapsed_with_audit_sec': 6.70968445786275, 'digest': '63e019b9e70a07d0ff06500c34e2091637619b78c32c9f939671095d87b238b9', 'live': 5634, 'ever_created': 5835, 'cut_count': 4, 'reuse': 388814, 'miss': 62, 'field_scan': 0, 'field_updates': 6035, 'organ_ticks': 815804, 'flights': 1399836, 'direction_counterfactual': {'trunk/same': 121, 'root/same': 953, 'branch/same': 2910, 'root/different': 271, 'branch/different': 1391, 'trunk/different': 45}}
+48 direct {'elapsed_with_audit_sec': 12.418610916938633, 'digest': '7db07997b6551b54e1fb2d32ac15e0a5bde124253609f083b482f29d79bf7e65', 'live': 11503, 'ever_created': 11699, 'cut_count': 4, 'reuse': 0, 'miss': 693292, 'field_scan': 1291588, 'field_updates': 0, 'organ_ticks': 1302999, 'flights': 2212734, 'direction_counterfactual': {'trunk/same': 311, 'root/same': 2008, 'branch/same': 6768, 'root/different': 438, 'branch/different': 1852, 'trunk/different': 34}}
+48 shared {'elapsed_with_audit_sec': 11.234912708867341, 'digest': '7db07997b6551b54e1fb2d32ac15e0a5bde124253609f083b482f29d79bf7e65', 'live': 11503, 'ever_created': 11699, 'cut_count': 4, 'reuse': 693230, 'miss': 62, 'field_scan': 0, 'field_updates': 11891, 'organ_ticks': 1302999, 'flights': 2212734, 'direction_counterfactual': {'trunk/same': 311, 'root/same': 2008, 'branch/same': 6768, 'root/different': 438, 'branch/different': 1852, 'trunk/different': 34}}
+results/normal.json 5120d8c259ab171bddf561884394850e0f90125d04e5adfb7e8cda2a1ae8369a
+results/stress.json d86d30c3bee4eaf0e81dceb2b50d9cb098643eaf36f129c1312adc738b858aa2
+results/verification.json baf5edb52d278692f423f4ff88aa54d9725e12c1f79abd51b86d74f3ddc4e389
+results/scale-24.json 0a3dcb52813cae2cff8857088e162316b3b29ab89cc8cc29b3ecc192d6c7498d
+results/scale-48.json e6708f8a11d8dd9039b1fda43da3a449cc3b96efeba31f73c779f3ff857dad1b
+
+Lean 4.19.0: exit 0 (19 named theorems and 2 examples).
+All commands completed successfully; 5 recovered JSON hashes matched after regeneration.

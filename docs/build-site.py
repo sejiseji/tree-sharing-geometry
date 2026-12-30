@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,18 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="forest-growth"><h2>{t('v1.7 森林が育つ、剪定する、また育つ','v1.7 Growing, pruning and regrowing a forest')}</h2>
+<figure class="card"><a href="media/v1.7-forest-growth/forest48.jpg"><img src="media/v1.7-forest-growth/forest48.jpg" width="1500" height="1000" alt="{t('48本の森林のBlender実描画','Actual Blender render of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本・150ステップ、11,503器官。近隣環境に応じた新生器官から実3D生成。','48 trees, 150 ticks, 11,503 organs. Actual 3D geometry from environment-dependent organ births.')}</figcaption></figure>
+<p><strong>{t('空間索引の再構築129万件から差分更新11,891件へ。全整数状態・収支・成長履歴が直接法と一致。','1,291,588 spatial-index reconstruction visits versus 11,891 incremental updates, with exact agreement in integer states, balances and growth history.')}</strong></p>
+<p>{t('12本の独立照合808,301器官時刻、24・48本の直接／差分比較、Lean 19定理。48本の監査込みCPU時間12.99→11.68秒（単回計測）。','808,301 independently replayed organ-ticks for 12-tree trials, direct/incremental checks for 24 and 48 trees, 19 Lean theorems. Audit-inclusive CPU time 12.99→11.68 s for 48 trees (single run).')}</p>
+<div class="grid">
+{figure('media/v1.7-forest-growth/forest-growth-preview.gif',t('森林の生育と2回の剪定','Forest growth and two pruning cycles'),t('11時点の実描画、7.2秒のループ。連続時間のシミュレーション映像ではない。','11 rendered snapshots in a 7.2 s loop, not continuous-time simulation footage.'))}
+{figure('media/v1.7-forest-growth/forest12-roots.jpg',t('12本の地下根系','Root systems of 12 trees'),t('根・幹・枝・葉を同じ器官グラフから生成。','Roots, trunks, branches and foliage from one organ graph.'))}
+</div>
+{figure('media/v1.7-forest-growth/prune-regrow-forest-'+L+'.jpg',t('中央2本の剪定と新しい枝','Repeated pruning and new branches on two central trees'),t('乾燥・遮光条件。1回目に107器官、2回目に104器官を除去し、切除部から80／57器官が新生。','Drought and shade. 107 and 104 organs removed; 80 and 57 new organs at the cut hosts, by the stated observation ticks.'))}
+<p class="note">{t('有限の整数モデルとBlender実描画。植物生理、連続曲線の非交差、肥料・土壌水分在庫、Godotへの統合は未検証。更新対象の減少は全処理時間の減少と同一ではありません。','Finite integer model and actual Blender renders. Plant physiology, continuous collision, fertilizer/soil water stocks and Godot integration remain unverified. Fewer index updates do not imply the same overall speedup.')}</p>
+<p>{github('research-v1.7-forest-growth/README'+suffix+'.md',t('v1.7 定義・検証・再現','v1.7 definition, checks and reproduction'))}</p>
+</section>
 <section id="coupled-growth"><h2>{t('v1.6 成長、剪定、再成長','v1.6 Growth, pruning and regrowth')}</h2>
 <div class="watch-grid"><figure class="card watch-player growth-player">
 <video id="growth-video" controls playsinline muted autoplay loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="{t('成長と剪定再成長の実3D動画','Actual 3D growth and pruning timelapse')}">
@@ -124,6 +136,7 @@ for ja in [True,False]:
  link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
  link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
  link(G+'/tree/v1.5-research',t('v1.5研究固定版','Fixed v1.5 research release')),
+ link(G+'/tree/v1.7-research',t('v1.7研究固定版','Fixed v1.7 research release')),
  link(G+'/tree/v1.6-research',t('v1.6研究固定版','Fixed v1.6 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),

@@ -31,3 +31,9 @@
 本研究の「厳密」は、指定した有限データや成立条件についての語です。実植物の生理・力学・成長時間・適用可能樹種を保証しません。造形の接続条件が正しくても、視覚的な美しさや水密性は別の評価です。カメラ用の描画省略は影・反射・衝突や生育状態にまで適用しないよう分離します。計算量・評価数・保存配列の減少と、同一条件の実測CPU/GPU時間・フレームレートを混同しないことが重要です。
 
 初期試作の不自然な形状、接続不一致、予算競合、差分依存キーの失敗、キャッシュによる速度逆転、DLFSの未知視点不合格を隠さず、直接法への復帰と限定条件を確認する研究として扱います。
+
+## v1.7 forest research / 森林生育研究の境界
+- Dynamic organ births use quantized 3D points, not a continuous collision or biomechanics certificate. Leaf clusters and curve radii are visual materialization; radial resource accounting is not yet integrated with this candidate.
+- Soil and light supply are per-tick external inputs; persistent water stocks and fertilizer are future game-oriented modeling, not implemented. Capacity reservation protects regrowth slots, not a guarantee of regrowth.
+- A local counterfactual at the same state without neighboring organs is not a full independent forest trajectory. The reported decrease in visited index entries is not an equivalent reduction in overall CPU/GPU cost.
+- 植物生理、連続曲線の非交差、土壌の水・肥料の在庫、動的LOD・Godot統合は未検証。詳細は[v1.7研究資料](research-v1.7-forest-growth/README.ja.md)。

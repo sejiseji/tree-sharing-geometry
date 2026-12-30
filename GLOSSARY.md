@@ -70,3 +70,6 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.6 research / 生育・環境フィードバック連成
 [TSG-E04（研究候補） / Coupled growth and environmental feedback](research-v1.6-coupled-growth/README.ja.md): feedback of current root/leaf demands into E02 role-level resource transport, paid prefix/radial growth and generation-separated pruning/regrowth; stage-specific, fixed-observation rendering with direct fallback. 役割単位の抽象輸送、実段階需要、別払い肥大、新ID、固定観測の契約。既存E01/E02/U03/U04/U05を接続した有限候補。
+
+## v1.7 research / 動的器官森林共有
+[TSG-E05 / DOFS — Dynamic Organ Forest Sharing](research-v1.7-forest-growth/README.ja.md): finite growing organ graph with unique IDs, per-organ delayed resource transfers, direction selection from frozen environment, incremental spatial support updates, prune loss and reserved regrowth capacity. 新規器官を局所環境に応じて生成する有限モデル。固定成長ガイドと区別し、既存のE01–E04を変更しない。

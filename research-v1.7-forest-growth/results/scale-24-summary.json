@@ -1,0 +1,44 @@
+{
+  "direct": {
+    "elapsed_with_audit_sec": 7.587711666012183,
+    "digest": "63e019b9e70a07d0ff06500c34e2091637619b78c32c9f939671095d87b238b9",
+    "live": 5634,
+    "ever_created": 5835,
+    "cut_count": 4,
+    "reuse": 0,
+    "miss": 388876,
+    "field_scan": 810113,
+    "field_updates": 0,
+    "organ_ticks": 815804,
+    "flights": 1399836,
+    "direction_counterfactual": {
+      "trunk/same": 121,
+      "root/same": 953,
+      "branch/same": 2910,
+      "root/different": 271,
+      "branch/different": 1391,
+      "trunk/different": 45
+    }
+  },
+  "shared": {
+    "elapsed_with_audit_sec": 6.955278833163902,
+    "digest": "63e019b9e70a07d0ff06500c34e2091637619b78c32c9f939671095d87b238b9",
+    "live": 5634,
+    "ever_created": 5835,
+    "cut_count": 4,
+    "reuse": 388814,
+    "miss": 62,
+    "field_scan": 0,
+    "field_updates": 6035,
+    "organ_ticks": 815804,
+    "flights": 1399836,
+    "direction_counterfactual": {
+      "trunk/same": 121,
+      "root/same": 953,
+      "branch/same": 2910,
+      "root/different": 271,
+      "branch/different": 1391,
+      "trunk/different": 45
+    }
+  }
+}

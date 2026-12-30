@@ -1,0 +1,6 @@
+False False seconds 3.928 live 2885 births 3082 cuts [(5, 48), (6, 54), (5, 43), (6, 52)] reuse 0 216143 field_visits 402879 0
+False True seconds 3.56 live 2885 births 3082 cuts [(5, 48), (6, 54), (5, 43), (6, 52)] reuse 216089 54 field_visits 0 3279
+EXACT direct/shared False
+True False seconds 3.928 live 2863 births 3074 cuts [(5, 49), (6, 58), (5, 49), (6, 55)] reuse 0 216655 field_visits 399410 0
+True True seconds 3.566 live 2863 births 3074 cuts [(5, 49), (6, 58), (5, 49), (6, 55)] reuse 216598 57 field_visits 0 3284
+EXACT direct/shared True

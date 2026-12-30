@@ -1,0 +1,59 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Fra:1 Mem:81.50M (Peak 83.94M) | Time:00:01.29 | Rendering 1 / 64 samples
+Fra:1 Mem:79.63M (Peak 83.94M) | Time:00:01.54 | Rendering 25 / 64 samples
+Fra:1 Mem:79.63M (Peak 83.94M) | Time:00:01.74 | Rendering 50 / 64 samples
+Fra:1 Mem:79.69M (Peak 83.94M) | Time:00:01.85 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-65.png'
+Time: 00:01.98 (Saving: 00:00.11)
+
+MATERIALIZED stress 65 {'tick': 65, 'trees': [(5, 187, 6674, 2068, 11532), (6, 193, 7144, 1880, 12420)], 'nodes': 2429, 'verts': 50352, 'faces': 41718}
+Fra:1 Mem:83.86M (Peak 87.14M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:83.86M (Peak 87.14M) | Time:00:00.23 | Rendering 25 / 64 samples
+Fra:1 Mem:83.93M (Peak 87.14M) | Time:00:00.45 | Rendering 50 / 64 samples
+Fra:1 Mem:83.86M (Peak 87.14M) | Time:00:00.58 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-89.png'
+Time: 00:00.68 (Saving: 00:00.09)
+
+MATERIALIZED stress 89 {'tick': 89, 'trees': [(5, 235, 8695, 2303, 15324), (6, 245, 8883, 2585, 15732)], 'nodes': 2878, 'verts': 64632, 'faces': 53522}
+Fra:1 Mem:81.05M (Peak 81.05M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:81.05M (Peak 81.05M) | Time:00:00.23 | Rendering 25 / 64 samples
+Fra:1 Mem:81.11M (Peak 81.11M) | Time:00:00.45 | Rendering 50 / 64 samples
+Fra:1 Mem:81.05M (Peak 81.11M) | Time:00:00.58 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-90.png'
+Time: 00:00.68 (Saving: 00:00.09)
+
+MATERIALIZED stress 90 {'tick': 90, 'trees': [(5, 192, 6674, 2303, 11268), (6, 188, 6204, 2585, 10404)], 'nodes': 2779, 'verts': 47502, 'faces': 39438}
+Fra:1 Mem:83.24M (Peak 86.30M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:83.24M (Peak 86.30M) | Time:00:00.22 | Rendering 25 / 64 samples
+Fra:1 Mem:83.30M (Peak 86.30M) | Time:00:00.44 | Rendering 50 / 64 samples
+Fra:1 Mem:83.24M (Peak 86.30M) | Time:00:00.57 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-139.png'
+Time: 00:00.67 (Saving: 00:00.08)
+
+MATERIALIZED stress 139 {'tick': 139, 'trees': [(5, 240, 8930, 2303, 15768), (6, 218, 7614, 2585, 13140)], 'nodes': 2877, 'verts': 60759, 'faces': 50340}
+Fra:1 Mem:80.39M (Peak 80.39M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:80.39M (Peak 80.39M) | Time:00:00.22 | Rendering 25 / 64 samples
+Fra:1 Mem:80.46M (Peak 80.46M) | Time:00:00.44 | Rendering 50 / 64 samples
+Fra:1 Mem:80.39M (Peak 80.46M) | Time:00:00.57 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-140.png'
+Time: 00:00.67 (Saving: 00:00.08)
+
+MATERIALIZED stress 140 {'tick': 140, 'trees': [(5, 192, 6674, 2303, 11268), (6, 165, 5123, 2585, 8196)], 'nodes': 2777, 'verts': 43500, 'faces': 36149}
+Fra:1 Mem:82.75M (Peak 85.65M) | Time:00:00.01 | Rendering 1 / 64 samples
+Fra:1 Mem:82.75M (Peak 85.65M) | Time:00:00.21 | Rendering 25 / 64 samples
+Fra:1 Mem:82.81M (Peak 85.65M) | Time:00:00.43 | Rendering 50 / 64 samples
+Fra:1 Mem:82.75M (Peak 85.65M) | Time:00:00.55 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-180.png'
+Time: 00:00.66 (Saving: 00:00.08)
+
+Fra:1 Mem:83.83M (Peak 87.16M) | Time:00:00.01 | Rendering 1 / 64 samples
+Fra:1 Mem:83.83M (Peak 87.16M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:83.90M (Peak 87.16M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:83.83M (Peak 87.16M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: '<research-directory>/media/focus-5-6-stress-180-roots.png'
+Time: 00:00.34 (Saving: 00:00.07)
+
+Info: Saved "focus-5-6-stress-180.blend"
+MATERIALIZED stress 180 {'tick': 180, 'trees': [(5, 232, 8554, 2303, 15000), (6, 209, 7191, 2585, 12276)], 'nodes': 2863, 'verts': 57801, 'faces': 47909}
+
+Blender quit

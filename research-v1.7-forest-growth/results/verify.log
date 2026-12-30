@@ -1,0 +1,2 @@
+normal.json {'flights': 714604, 'organ_ticks': 405889, 'ticks': 180, 'arrivals': 708648, 'births': 3010, 'cancelled_flights': 385, 'new_at_cut_host': 4} {'trunk/same': 79, 'root/same': 502, 'branch/same': 1844, 'root/different': 112, 'branch/different': 466, 'trunk/different': 7}
+stress.json {'flights': 700527, 'organ_ticks': 402412, 'ticks': 180, 'arrivals': 694641, 'births': 3002, 'cancelled_flights': 415, 'new_at_cut_host': 4} {'trunk/same': 79, 'root/same': 511, 'branch/same': 1871, 'root/different': 103, 'branch/different': 432, 'trunk/different': 6}

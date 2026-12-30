@@ -31,3 +31,6 @@ The repository copies exclude third-party papers, private game assets unrelated 
 `reproduce-core.py` は有限モデルの数値再現、`reproduce-demo.py --test` はBlenderの保存原本から統合Godot検証台を生成して実描画します。旧試作のすべてのレンダーを再生成する手順ではありません。計算の一致と画面のピクセル一致、観測時間と全フレーム時間を分けて読みます。別OS・異なるGPUの再現性は未確認です。
 
 配布用コピーはMITライセンスです。公開後の匿名取得とマニフェスト照合は別途実施します。
+
+## v1.7 forest growth
+[Reproduction and finite model](research-v1.7-forest-growth/README.md) / [日本語](research-v1.7-forest-growth/README.ja.md). In a separate working copy, `python3 unpack-evidence.py` restores compressed audit JSON files with SHA-256 checks. `python3 forest.py`, `python3 verify.py`, `python3 scale.py`, `lean Forest.lean` reproduce numerical validation; Blender and the optional macOS Swift figure tools recreate visual evidence. No Godot integration required or claimed for v1.7.
