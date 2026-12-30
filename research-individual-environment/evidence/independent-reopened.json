@@ -1,0 +1,17 @@
+{
+  "broad": {
+    "wood": "e4c6afa9cc1f3c4b9bf2ec43b1924286a568ca6b71031755a258d412c59b839c",
+    "leaves": "38fc9eaac58ed131824eb703270b6efc89fc0086e54f372b9f46136ca060c78e",
+    "root": "9764591ef6bae7bd74f66ed565e7a84c1a4dc88348c3deee2a3deab2d08dc766"
+  },
+  "open": {
+    "wood": "768d0dbcb21596292f1930736f932199f3c268178b6e6bd10e1dcb308b4bdb2a",
+    "leaves": "1202b6b037636c85dda49b46f75fe9f2a96aa1fc8ff101a312c532fc83affa5b",
+    "root": "43a95d13fc31c028de9b238a9a7dab7c8c549666cbbe358096b6b722b5aae771"
+  },
+  "lean": {
+    "wood": "a2dc66e5d9072cf908729313f8a7dde6d0a53d00d6ac394cfb7aa08fa866e282",
+    "leaves": "af416442f38bf53a9cbd03b2d93bb9ba094dfce0caf76e390ad264cf628198f8",
+    "root": "2622077e1335eeebc9af403a89946c58a72ce144e50484d4e77a466ee5d494ef"
+  }
+}

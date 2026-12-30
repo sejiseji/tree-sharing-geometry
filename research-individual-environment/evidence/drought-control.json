@@ -1,0 +1,219 @@
+[
+  {
+    "t": 18,
+    "dry": [
+      {
+        "root_stages": 387,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 115,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 578,
+        "leaf_stages": 0
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 388,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 361,
+        "leaf_stages": 0
+      },
+      {
+        "root_stages": 578,
+        "leaf_stages": 0
+      }
+    ]
+  },
+  {
+    "t": 36,
+    "dry": [
+      {
+        "root_stages": 2154,
+        "leaf_stages": 3651
+      },
+      {
+        "root_stages": 115,
+        "leaf_stages": 1870
+      },
+      {
+        "root_stages": 2625,
+        "leaf_stages": 1563
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 2230,
+        "leaf_stages": 3651
+      },
+      {
+        "root_stages": 1641,
+        "leaf_stages": 1870
+      },
+      {
+        "root_stages": 2624,
+        "leaf_stages": 1563
+      }
+    ]
+  },
+  {
+    "t": 44,
+    "dry": [
+      {
+        "root_stages": 2958,
+        "leaf_stages": 13543
+      },
+      {
+        "root_stages": 115,
+        "leaf_stages": 6936
+      },
+      {
+        "root_stages": 3534,
+        "leaf_stages": 5232
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3144,
+        "leaf_stages": 13543
+      },
+      {
+        "root_stages": 2369,
+        "leaf_stages": 6936
+      },
+      {
+        "root_stages": 3521,
+        "leaf_stages": 5232
+      }
+    ]
+  },
+  {
+    "t": 52,
+    "dry": [
+      {
+        "root_stages": 3405,
+        "leaf_stages": 25451
+      },
+      {
+        "root_stages": 447,
+        "leaf_stages": 14328
+      },
+      {
+        "root_stages": 3951,
+        "leaf_stages": 9978
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3590,
+        "leaf_stages": 25451
+      },
+      {
+        "root_stages": 2945,
+        "leaf_stages": 14328
+      },
+      {
+        "root_stages": 3951,
+        "leaf_stages": 9978
+      }
+    ]
+  },
+  {
+    "t": 72,
+    "dry": [
+      {
+        "root_stages": 3840,
+        "leaf_stages": 40036
+      },
+      {
+        "root_stages": 1949,
+        "leaf_stages": 21288
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14731
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3924,
+        "leaf_stages": 40036
+      },
+      {
+        "root_stages": 3500,
+        "leaf_stages": 21288
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14731
+      }
+    ]
+  },
+  {
+    "t": 96,
+    "dry": [
+      {
+        "root_stages": 3922,
+        "leaf_stages": 43697
+      },
+      {
+        "root_stages": 3359,
+        "leaf_stages": 21412
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14732
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3947,
+        "leaf_stages": 43697
+      },
+      {
+        "root_stages": 3822,
+        "leaf_stages": 21412
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14732
+      }
+    ]
+  },
+  {
+    "t": 145,
+    "dry": [
+      {
+        "root_stages": 3947,
+        "leaf_stages": 44592
+      },
+      {
+        "root_stages": 3942,
+        "leaf_stages": 21412
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14732
+      }
+    ],
+    "normal": [
+      {
+        "root_stages": 3947,
+        "leaf_stages": 44592
+      },
+      {
+        "root_stages": 3942,
+        "leaf_stages": 21412
+      },
+      {
+        "root_stages": 4223,
+        "leaf_stages": 14732
+      }
+    ]
+  }
+]

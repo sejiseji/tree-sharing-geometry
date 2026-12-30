@@ -1,0 +1,84 @@
+{
+  "metrics": {
+    "trunk": {
+      "vertices": 1776,
+      "faces": 1734,
+      "occurrences": 3,
+      "templates": 1,
+      "raw_topology_bytes": 29766,
+      "shared_topology_bytes": 9959,
+      "raw_arrays_bytes": 54546,
+      "shared_arrays_bytes": 34739,
+      "raw_zlib_bytes": 28866,
+      "shared_zlib_bytes": 23357,
+      "independent_template_count": 3,
+      "independent_shared_bytes": 54645,
+      "independent_shared_zlib_bytes": 29937
+    },
+    "branch": {
+      "vertices": 159963,
+      "faces": 148364,
+      "occurrences": 3462,
+      "templates": 4,
+      "raw_topology_bytes": 2559588,
+      "shared_topology_bytes": 11851,
+      "raw_arrays_bytes": 4775872,
+      "shared_arrays_bytes": 2228135,
+      "raw_zlib_bytes": 2528580,
+      "shared_zlib_bytes": 1752370,
+      "independent_template_count": 12,
+      "independent_shared_bytes": 2237989,
+      "independent_shared_zlib_bytes": 1756554
+    },
+    "leaf": {
+      "vertices": 309915,
+      "faces": 185949,
+      "occurrences": 20661,
+      "templates": 1,
+      "raw_topology_bytes": 3078489,
+      "shared_topology_bytes": 41502,
+      "raw_arrays_bytes": 7169367,
+      "shared_arrays_bytes": 4132380,
+      "raw_zlib_bytes": 4431482,
+      "shared_zlib_bytes": 3363057,
+      "independent_template_count": 3,
+      "independent_shared_bytes": 4132740,
+      "independent_shared_zlib_bytes": 3364596
+    },
+    "root_flare": {
+      "vertices": 864,
+      "faces": 696,
+      "occurrences": 24,
+      "templates": 1,
+      "raw_topology_bytes": 12792,
+      "shared_topology_bytes": 612,
+      "raw_arrays_bytes": 24552,
+      "shared_arrays_bytes": 12372,
+      "raw_zlib_bytes": 14702,
+      "shared_zlib_bytes": 10277,
+      "independent_template_count": 3,
+      "independent_shared_bytes": 13500,
+      "independent_shared_zlib_bytes": 10893
+    },
+    "root_underground": {
+      "vertices": 99248,
+      "faces": 90236,
+      "occurrences": 1478,
+      "templates": 7,
+      "raw_topology_bytes": 1582460,
+      "shared_topology_bytes": 19325,
+      "raw_arrays_bytes": 2953908,
+      "shared_arrays_bytes": 1390773,
+      "raw_zlib_bytes": 1563383,
+      "shared_zlib_bytes": 1094268,
+      "independent_template_count": 21,
+      "independent_shared_bytes": 1423511,
+      "independent_shared_zlib_bytes": 1104006
+    }
+  },
+  "negative": {
+    "same_trunk_topology": true,
+    "cross_tree_branch_socket_max_gap_m": 3.576756504050058,
+    "root_seam_equal": false
+  }
+}

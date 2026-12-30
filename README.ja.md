@@ -8,6 +8,10 @@
 
 **[13.5秒の比較動画を見る →](https://sejiseji.github.io/tree-sharing-geometry/#watch)** · [軽量MP4](docs/media/watch/comparison-ja.mp4) · [English](README.md)
 
+[![同じ広葉樹型から生成した異なる3個体](docs/media/individual-environment/individual-comparison-ja.jpg)](https://sejiseji.github.io/tree-sharing-geometry/#individuals)
+
+**個体差の追加検証：** 葉混在セル35→9、根混在セル17→10、通常/乾燥117/145ステップで成熟。 [比較図・再現](research-individual-environment/README.ja.md)
+
 **v1.2研究版：四段階観測の自動選択** — 楠・杉が全4方式を実際に選択。未校正条件は直接描画へ。212観測の実描画照合、杉の新規作業フォルダ再現302画面一致。 [3.27秒の実比較動画](https://sejiseji.github.io/tree-sharing-geometry/#four-stage) · [定義・検証](research-v1.2-observation/README.ja.md)
 
 **v1.3研究版：複素位相因子共有（CPFS）** — 268群の風の共通時間因子。CPU計算は改善、GPUテクスチャ方式は杉で性能逆転のため既定不採用。 [実描画・定義・反例](research-v1.3-complex-phase/README.ja.md) · [公開図解](https://sejiseji.github.io/tree-sharing-geometry/#complex-phase)
@@ -26,7 +30,11 @@ TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象と�
 
 ## 定義系統と解説図
 
-![幹・枝・葉・根の実描画と接続規則](docs/media/v1-overview/01-structure-ja.png)
+![個体の幹・枝・根](docs/media/individual-environment/individual-structure-ja.jpg)
+
+![近隣環境応答](docs/media/individual-environment/environment-ja.jpg)
+
+![乾燥時の成長](docs/media/individual-environment/growth-ja.jpg)
 
 ![公開済みv1.0の定義系統](docs/media/v1-overview/04-definition-map-ja.png)
 

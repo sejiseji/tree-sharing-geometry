@@ -8,6 +8,10 @@
 
 **[Watch the complete 13.5-second comparison →](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#watch)** · [Lightweight MP4](docs/media/watch/comparison-en.mp4) · [日本語](README.ja.md)
 
+[![Three different individuals from one broadleaf generator](docs/media/individual-environment/individual-comparison-en.jpg)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#individuals)
+
+**Individual-tree recheck:** mixed leaf cells 35→9, root cells 17→10; normal/dry maturity 117/145 ticks. [Figures and reproduction](research-individual-environment/README.md)
+
 **v1.2 research — four-stage automatic observation selection:** all four modes exercised by camphor and cedar; uncertified conditions revert to full geometry. 212 runtime render comparisons; 302 matching images in fresh cedar reproduction. [Watch the 3.27 s comparison](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#four-stage) · [Definition and evidence](research-v1.2-observation/README.md)
 
 **v1.3 research — Complex Phase Factor Sharing (CPFS):** CPU evaluation of the common temporal wind factor improved; cedar GPU texture approach slowed down and is not adopted by default. [Actual renders, definition and counterexamples](research-v1.3-complex-phase/README.md) · [Visual guide](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#complex-phase)
@@ -26,7 +30,11 @@ The project does not claim to replace established plant modeling, DAG compressio
 
 ## Definition map and visual guides
 
-![Trunk, branches, leaves and roots — actual renders](docs/media/v1-overview/01-structure-en.png)
+![Individual structures and roots](docs/media/individual-environment/individual-structure-en.jpg)
+
+![Neighborhood response](docs/media/individual-environment/environment-en.jpg)
+
+![Growth under drought](docs/media/individual-environment/growth-en.jpg)
 
 ![Published v1.0 definition map](docs/media/v1-overview/04-definition-map-en.png)
 

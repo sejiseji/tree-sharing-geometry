@@ -1,0 +1,23 @@
+{
+  "checks_byte_identical": {
+    "tsg-individual-environment/results/field.json": "7177698f5e7f3022b4b4b6caf8dce5d234676b61fdac8b4dd0515622bf49101b",
+    "tsg-individual-environment/results/field-responsive.json": "14b44318c7906b84bed29b7e7a848b4d295504db9c762c9df72037b73dc3409e",
+    "tsg-individual-environment/results/environment-verification.json": "018b9286167812b32daf1fe2560138bfc07bcfc8981167b6d5f387a10d4b4fb8",
+    "tsg-individual-study/forest/independent-reopened.json": "0bbe60eb2cb10dfad3f5cf5d4bbcffbbf8356b41b3cb7f5c881bff037182e61b",
+    "tsg-individual-growth/results/drought-control.json": "962637fb533023dbac1571a7030d4fbd8c0d67669e759643dec3b01daea492d9",
+    "tsg-individual-growth/results/history.jsonl": "7b4aa4397a0dbb4afb25f13c1d51d345a03156c80069f94005d4d028d3d9b19a",
+    "tsg-individual-growth/results/catalog.csv": "c2971c86eed0afea9b929c50f002d3c5e7ddbacfa1e923c741aebbc9b5f67cb4",
+    "tsg-individual-growth/results/grants.csv": "4c03d6a5196f6c21a7a24d4efc085065e0908f206edbba2ebc2d3b5d5d59ddc3"
+  },
+  "mature_meshes_dry": 9,
+  "mature_meshes_normal": 9,
+  "reopened_individual_meshes": 9,
+  "independent_rust_replay": {
+    "organs": 25151,
+    "grants": 122993,
+    "ticks": 145,
+    "source_identical_existing_executable": true
+  },
+  "blender": "4.3.2",
+  "figure_composition": "macOS Swift; four bilingual pairs produced"
+}

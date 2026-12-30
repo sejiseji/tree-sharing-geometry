@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,15 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="individuals"><h2>{t('同じ生成規則、異なる樹形','One generator, distinct trees')}</h2>
+{figure('media/individual-environment/individual-comparison-'+L+'.jpg',t('個体ごとの樹形','Individual tree forms'),t('同じ広葉樹の生成規則から異なる枝・葉・幹・根を生成。','Distinct branches, foliage, trunks and roots from one broadleaf generator.'))}
+<p><strong>{t('25,628器官の接続型を14種類に共有し、9メッシュを完全復元。','25,628 organs, 14 shared connectivity types, nine exactly reconstructed meshes.')}</strong></p>
+<div class="grid">
+{figure('media/individual-environment/individual-structure-'+L+'.jpg',t('個体の構造と根','Individual structures and roots'),t('個体固有の座標と接続先を保持。','Individual coordinates and sockets retained.'))}
+{figure('media/individual-environment/environment-'+L+'.jpg',t('近隣環境への応答','Neighborhood response'),t('葉混在セル35→9、根混在セル17→10。','Mixed leaf cells 35→9; root cells 17→10.'))}
+{figure('media/individual-environment/growth-'+L+'.jpg',t('乾燥条件と成長履歴','Drought and growth history'),t('通常117、乾燥145ステップで成熟。','Maturity: 117 normal, 145 drought ticks.'))}
+</div><p class="note">{t('有限造形モデル。混在セルは代理指標。実植物の成長・物理的衝突は未検証。','Finite modeling experiment; mixed cells are a proxy, not physical collision or biological growth.')}</p>
+<p>{github('research-individual-environment/README'+suffix+'.md',t('実測・再現・適用限界','Evidence, reproduction and limitations'))}</p></section>
 <section id="complex-phase"><h2>{t('v1.3 複素位相因子共有','v1.3 Complex phase factor sharing')}</h2>
 <div class="watch-grid"><figure class="card"><a href="media/v1.3-complex-phase/phase-{L}.gif"><img src="media/v1.3-complex-phase/phase-{L}.gif" alt="{t('直接・複素位相の楠と杉の実描画','Actual direct and complex-phase camphor and cedar renders')}" width="720" height="800"></a><figcaption>{t('同位相の実Godot描画を並べた短いGIF。左が直接、右が複素因子の試作。','Short GIF of matched actual Godot render frames. Direct left, complex factor prototype right.')}</figcaption></figure>
 <div class="watch-details"><p><strong>{t('風の時間因子を共通化：CPUの群振動計算166.2→31.2ms（256組・240時刻）。','Shared temporal wind factor: CPU scalar evaluation 166.2→31.2ms (256 copies, 240 ticks).')}</strong></p>
@@ -61,9 +70,7 @@ for ja in [True,False]:
 <p>{t('個体の構造、更新、近隣環境、カメラからの観測を分け、それぞれの成立条件の下でのみ共有します。単純な骨格の合成だけで自然な見た目が得られるわけではありません。','Structure, updates, neighborhood environment and camera observations are separate contracts. Sharing is allowed only when the appropriate conditions hold; combining simple skeletons alone does not ensure natural appearance.')}</p>
 {figure(paths('04-definition-map-'+L+'.png'),t('公開済みv1.0の定義体系','Published v1.0 definition map'),t('構造・更新・環境・観測の4系統。','Four families: structure, update, environment, observation.'))}
 </section>
-<section id="guides"><h2>{t('定義と実装を図で読む','Read the definitions through figures')}</h2><div class="grid">
-{figure(paths('01-structure-'+L+'.png'),t('幹・枝・葉・根','Trunk, branches, leaves, roots'),t('実描画と接続規則。','Actual renders and attachment rules.'))}
-{figure(paths('02-environment-growth-'+L+'.png'),t('近隣環境・成長・剪定','Neighborhood, growth, pruning'),t('個体の成長履歴と近隣の影響。','Individual growth history and neighbor response.'))}
+<section id="guides"><h2>{t('観測・描画と追加定義','Observation, rendering and extended definitions')}</h2><div class="grid">
 {figure(paths('03-observation-'+L+'.png'),t('視点LOD・奥行き代理','View-conditioned LOD and depth proxy'),t('観測契約と描画上の近似。','Observation contracts and rendering approximations.'))}
 {figure(paths('05-definition-map-candidates-'+L+'.png'),t('追加研究v1.1と設計候補','v1.1 research and design candidates'),t('公開済みv1.0に追加候補を明示。','Separates new candidates from published v1.0 contracts.'))}
 </div><p class="small">{github('docs/media/v1-overview/SOURCES.md',t('図版の出典・再生成','Figure sources and regeneration'))}</p></section>

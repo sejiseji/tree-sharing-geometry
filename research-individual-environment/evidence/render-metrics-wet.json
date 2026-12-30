@@ -1,0 +1,217 @@
+[
+  {
+    "tick": 36,
+    "changed_payloads": 25151,
+    "all_organs": 25151,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 21112,
+        "faces": 18920
+      },
+      "(0, 'root')": {
+        "vertices": 18356,
+        "faces": 16376
+      },
+      "(0, 'leaf')": {
+        "vertices": 19950,
+        "faces": 11970
+      },
+      "(1, 'wood')": {
+        "vertices": 13503,
+        "faces": 12122
+      },
+      "(1, 'root')": {
+        "vertices": 13630,
+        "faces": 12202
+      },
+      "(1, 'leaf')": {
+        "vertices": 9735,
+        "faces": 5841
+      },
+      "(2, 'wood')": {
+        "vertices": 12674,
+        "faces": 11410
+      },
+      "(2, 'root')": {
+        "vertices": 21588,
+        "faces": 19350
+      },
+      "(2, 'leaf')": {
+        "vertices": 8070,
+        "faces": 4842
+      }
+    }
+  },
+  {
+    "tick": 52,
+    "changed_payloads": 16741,
+    "all_organs": 25151,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 60871,
+        "faces": 55853
+      },
+      "(0, 'root')": {
+        "vertices": 29438,
+        "faces": 26666
+      },
+      "(0, 'leaf')": {
+        "vertices": 110535,
+        "faces": 66321
+      },
+      "(1, 'wood')": {
+        "vertices": 41021,
+        "faces": 37758
+      },
+      "(1, 'root')": {
+        "vertices": 24198,
+        "faces": 21840
+      },
+      "(1, 'leaf')": {
+        "vertices": 60495,
+        "faces": 36297
+      },
+      "(2, 'wood')": {
+        "vertices": 36530,
+        "faces": 33602
+      },
+      "(2, 'root')": {
+        "vertices": 32328,
+        "faces": 29340
+      },
+      "(2, 'leaf')": {
+        "vertices": 41310,
+        "faces": 24786
+      }
+    }
+  },
+  {
+    "tick": 72,
+    "changed_payloads": 9891,
+    "all_organs": 25151,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 71753,
+        "faces": 66408
+      },
+      "(0, 'root')": {
+        "vertices": 32160,
+        "faces": 29238
+      },
+      "(0, 'leaf')": {
+        "vertices": 155175,
+        "faces": 93105
+      },
+      "(1, 'wood')": {
+        "vertices": 46315,
+        "faces": 42950
+      },
+      "(1, 'root')": {
+        "vertices": 28694,
+        "faces": 26000
+      },
+      "(1, 'leaf')": {
+        "vertices": 80115,
+        "faces": 48069
+      },
+      "(2, 'wood')": {
+        "vertices": 41997,
+        "faces": 38946
+      },
+      "(2, 'root')": {
+        "vertices": 34568,
+        "faces": 31418
+      },
+      "(2, 'leaf')": {
+        "vertices": 55245,
+        "faces": 33147
+      }
+    }
+  },
+  {
+    "tick": 96,
+    "changed_payloads": 1631,
+    "all_organs": 25151,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 73896,
+        "faces": 68506
+      },
+      "(0, 'root')": {
+        "vertices": 32360,
+        "faces": 29426
+      },
+      "(0, 'leaf')": {
+        "vertices": 165225,
+        "faces": 99135
+      },
+      "(1, 'wood')": {
+        "vertices": 46345,
+        "faces": 42980
+      },
+      "(1, 'root')": {
+        "vertices": 31312,
+        "faces": 28444
+      },
+      "(1, 'leaf')": {
+        "vertices": 80295,
+        "faces": 48177
+      },
+      "(2, 'wood')": {
+        "vertices": 41997,
+        "faces": 38946
+      },
+      "(2, 'root')": {
+        "vertices": 34568,
+        "faces": 31418
+      },
+      "(2, 'leaf')": {
+        "vertices": 55245,
+        "faces": 33147
+      }
+    }
+  },
+  {
+    "tick": 117,
+    "changed_payloads": 377,
+    "all_organs": 25151,
+    "meshes": {
+      "(0, 'wood')": {
+        "vertices": 74261,
+        "faces": 68868
+      },
+      "(0, 'root')": {
+        "vertices": 32360,
+        "faces": 29426
+      },
+      "(0, 'leaf')": {
+        "vertices": 167220,
+        "faces": 100332
+      },
+      "(1, 'wood')": {
+        "vertices": 46345,
+        "faces": 42980
+      },
+      "(1, 'root')": {
+        "vertices": 32320,
+        "faces": 29392
+      },
+      "(1, 'leaf')": {
+        "vertices": 80295,
+        "faces": 48177
+      },
+      "(2, 'wood')": {
+        "vertices": 41997,
+        "faces": 38946
+      },
+      "(2, 'root')": {
+        "vertices": 34568,
+        "faces": 31418
+      },
+      "(2, 'leaf')": {
+        "vertices": 55245,
+        "faces": 33147
+      }
+    }
+  }
+]

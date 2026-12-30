@@ -1,0 +1,8 @@
+{
+  "exact_rational_serialized_checks": true,
+  "incremental_matches_direct": true,
+  "changed_light_columns": 90,
+  "total_light_columns": 158,
+  "changed_soil_cells": 70,
+  "total_soil_cells": 96
+}

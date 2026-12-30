@@ -4,8 +4,17 @@
 <meta name="description" content="有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="watch.css">
 <link rel="icon" href="favicon.svg"><link rel="alternate" hreflang="en" href="index.en.html"></head>
 <body><header><div class="top"><a href="https://github.com/sejiseji/tree-sharing-geometry">TSG · GitHub</a><a href="index.en.html">English</a></div>
-<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
+<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#individuals">個体差・環境</a><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
 <main>
+<section id="individuals"><h2>同じ生成規則、異なる樹形</h2>
+<figure class="card"><h3>個体ごとの樹形</h3><a href="media/individual-environment/individual-comparison-ja.jpg" aria-label="個体ごとの樹形"><img src="media/individual-environment/individual-comparison-ja.jpg" loading="lazy" alt="個体ごとの樹形"></a><figcaption>同じ広葉樹の生成規則から異なる枝・葉・幹・根を生成。</figcaption></figure>
+<p><strong>25,628器官の接続型を14種類に共有し、9メッシュを完全復元。</strong></p>
+<div class="grid">
+<figure class="card"><h3>個体の構造と根</h3><a href="media/individual-environment/individual-structure-ja.jpg" aria-label="個体の構造と根"><img src="media/individual-environment/individual-structure-ja.jpg" loading="lazy" alt="個体の構造と根"></a><figcaption>個体固有の座標と接続先を保持。</figcaption></figure>
+<figure class="card"><h3>近隣環境への応答</h3><a href="media/individual-environment/environment-ja.jpg" aria-label="近隣環境への応答"><img src="media/individual-environment/environment-ja.jpg" loading="lazy" alt="近隣環境への応答"></a><figcaption>葉混在セル35→9、根混在セル17→10。</figcaption></figure>
+<figure class="card"><h3>乾燥条件と成長履歴</h3><a href="media/individual-environment/growth-ja.jpg" aria-label="乾燥条件と成長履歴"><img src="media/individual-environment/growth-ja.jpg" loading="lazy" alt="乾燥条件と成長履歴"></a><figcaption>通常117、乾燥145ステップで成熟。</figcaption></figure>
+</div><p class="note">有限造形モデル。混在セルは代理指標。実植物の成長・物理的衝突は未検証。</p>
+<p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-individual-environment/README.ja.md">実測・再現・適用限界</a></p></section>
 <section id="complex-phase"><h2>v1.3 複素位相因子共有</h2>
 <div class="watch-grid"><figure class="card"><a href="media/v1.3-complex-phase/phase-ja.gif"><img src="media/v1.3-complex-phase/phase-ja.gif" alt="直接・複素位相の楠と杉の実描画" width="720" height="800"></a><figcaption>同位相の実Godot描画を並べた短いGIF。左が直接、右が複素因子の試作。</figcaption></figure>
 <div class="watch-details"><p><strong>風の時間因子を共通化：CPUの群振動計算166.2→31.2ms（256組・240時刻）。</strong></p>
@@ -38,9 +47,7 @@
 <p>個体の構造、更新、近隣環境、カメラからの観測を分け、それぞれの成立条件の下でのみ共有します。単純な骨格の合成だけで自然な見た目が得られるわけではありません。</p>
 <figure class="card"><h3>公開済みv1.0の定義体系</h3><a href="media/v1-overview/04-definition-map-ja.png" aria-label="公開済みv1.0の定義体系"><img src="media/v1-overview/04-definition-map-ja.png" loading="lazy" alt="公開済みv1.0の定義体系"></a><figcaption>構造・更新・環境・観測の4系統。</figcaption></figure>
 </section>
-<section id="guides"><h2>定義と実装を図で読む</h2><div class="grid">
-<figure class="card"><h3>幹・枝・葉・根</h3><a href="media/v1-overview/01-structure-ja.png" aria-label="幹・枝・葉・根"><img src="media/v1-overview/01-structure-ja.png" loading="lazy" alt="幹・枝・葉・根"></a><figcaption>実描画と接続規則。</figcaption></figure>
-<figure class="card"><h3>近隣環境・成長・剪定</h3><a href="media/v1-overview/02-environment-growth-ja.png" aria-label="近隣環境・成長・剪定"><img src="media/v1-overview/02-environment-growth-ja.png" loading="lazy" alt="近隣環境・成長・剪定"></a><figcaption>個体の成長履歴と近隣の影響。</figcaption></figure>
+<section id="guides"><h2>観測・描画と追加定義</h2><div class="grid">
 <figure class="card"><h3>視点LOD・奥行き代理</h3><a href="media/v1-overview/03-observation-ja.png" aria-label="視点LOD・奥行き代理"><img src="media/v1-overview/03-observation-ja.png" loading="lazy" alt="視点LOD・奥行き代理"></a><figcaption>観測契約と描画上の近似。</figcaption></figure>
 <figure class="card"><h3>追加研究v1.1と設計候補</h3><a href="media/v1-overview/05-definition-map-candidates-ja.png" aria-label="追加研究v1.1と設計候補"><img src="media/v1-overview/05-definition-map-candidates-ja.png" loading="lazy" alt="追加研究v1.1と設計候補"></a><figcaption>公開済みv1.0に追加候補を明示。</figcaption></figure>
 </div><p class="small"><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/docs/media/v1-overview/SOURCES.md">図版の出典・再生成</a></p></section>
