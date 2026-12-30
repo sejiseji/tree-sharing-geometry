@@ -34,3 +34,7 @@ The repository copies exclude third-party papers, private game assets unrelated 
 
 ## v1.7 forest growth
 [Reproduction and finite model](research-v1.7-forest-growth/README.md) / [日本語](research-v1.7-forest-growth/README.ja.md). In a separate working copy, `python3 unpack-evidence.py` restores compressed audit JSON files with SHA-256 checks. `python3 forest.py`, `python3 verify.py`, `python3 scale.py`, `lean Forest.lean` reproduce numerical validation; Blender and the optional macOS Swift figure tools recreate visual evidence. No Godot integration required or claimed for v1.7.
+
+## v1.8 Dynamic Observation Support Contract (DOSC) / 動的観測支持契約（DOSC）
+
+Run Lean Dynamic.lean and Python verify.py stress scale-48 against the compressed reports and recorded native PNGs. [Research evidence](research-v1.8-dynamic-observation/README.md) / [日本語](research-v1.8-dynamic-observation/README.ja.md)。

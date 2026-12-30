@@ -2,6 +2,12 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+[![48本の近景・遠景の実Godot描画](docs/media/v1.8-dynamic-observation/dynamic-observation-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#dynamic-observation)
+
+**v1.8研究版：動的観測支持契約（DOSC）** — 12・48本の成長・剪定・移動視点に応じた四段階葉群選択。56実画像比較は画面支持5%以内、葉だけの時系列20遷移で支持外の差0。葉三角形合計57.0%減（GPU時間ではない）。 [定義・実測・再現](research-v1.8-dynamic-observation/README.ja.md) · [解説ページ](https://sejiseji.github.io/tree-sharing-geometry/#dynamic-observation)
+
+[![旧・新支持と剪定の比較](docs/media/v1.8-dynamic-observation/dynamic-pruning-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#dynamic-observation)
+
 [![48本の森林・150ステップの実3D描画](docs/media/v1.7-forest-growth/forest48.jpg)](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)
 
 **v1.7研究版：動的器官森林共有（DOFS）** — 12・24・48本を個体ごとの環境に応じて生育させ、繰り返し剪定・再成長を検証。48本で11,503器官、空間索引の再構築129万件→差分更新11,891件、全状態の直接法との一致を確認。Lean 19定理・独立再生80.8万器官時刻。有限モデル・Blender実描画で、実植物やGodot統合の検証は未実施。 [図解と再現](research-v1.7-forest-growth/README.ja.md) · [公開ページ](https://sejiseji.github.io/tree-sharing-geometry/#forest-growth)

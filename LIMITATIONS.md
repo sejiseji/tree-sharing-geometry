@@ -37,3 +37,7 @@
 - Soil and light supply are per-tick external inputs; persistent water stocks and fertilizer are future game-oriented modeling, not implemented. Capacity reservation protects regrowth slots, not a guarantee of regrowth.
 - A local counterfactual at the same state without neighboring organs is not a full independent forest trajectory. The reported decrease in visited index entries is not an equivalent reduction in overall CPU/GPU cost.
 - 植物生理、連続曲線の非交差、土壌の水・肥料の在庫、動的LOD・Godot統合は未検証。詳細は[v1.7研究資料](research-v1.7-forest-growth/README.ja.md)。
+
+## v1.8 Dynamic Observation Support Contract (DOSC) / 動的観測支持契約（DOSC）
+
+Not a perceptual, shadow/reflection, GPU-time or actual plant-growth guarantee. Fixed pose, phase and background for temporal leaf-only support. [Research evidence](research-v1.8-dynamic-observation/README.md) / [日本語](research-v1.8-dynamic-observation/README.ja.md)。

@@ -2,6 +2,12 @@
 
 **Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
 
+[![Actual Godot renders of 48 trees](docs/media/v1.8-dynamic-observation/dynamic-observation-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#dynamic-observation)
+
+**v1.8 research — Dynamic Observation Support Contract (DOSC)** — Four leaf levels on growing 12- and 48-tree forests. All 56 image comparisons were within a 5% screen-support budget; 20 leaf-only temporal transitions had zero differences outside support. Leaf triangles decreased 57.0% (not GPU time). [Definition, measurements and reproduction](research-v1.8-dynamic-observation/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#dynamic-observation)
+
+[![Old and new supports after pruning](docs/media/v1.8-dynamic-observation/dynamic-pruning-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#dynamic-observation)
+
 [![Actual 3D render of 48 trees after 150 ticks](docs/media/v1.7-forest-growth/forest48.jpg)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)
 
 **v1.7 research — Dynamic Organ Forest Sharing (DOFS):** individual growth, repeated pruning and regrowth in 12-, 24- and 48-tree forests. 48 trees with 11,503 organs; spatial-index reconstruction visits 1,291,588 → 11,891 incremental updates, exactly matching the direct state. 19 Lean theorems; 808,301 independently replayed organ-ticks. Finite model and actual Blender rendering, not biological calibration or Godot integration. [Definition and reproduction](research-v1.7-forest-growth/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#forest-growth)

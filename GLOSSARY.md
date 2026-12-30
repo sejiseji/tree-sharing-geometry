@@ -73,3 +73,7 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.7 research / 動的器官森林共有
 [TSG-E05 / DOFS — Dynamic Organ Forest Sharing](research-v1.7-forest-growth/README.ja.md): finite growing organ graph with unique IDs, per-organ delayed resource transfers, direction selection from frozen environment, incremental spatial support updates, prune loss and reserved regrowth capacity. 新規器官を局所環境に応じて生成する有限モデル。固定成長ガイドと区別し、既存のE01–E04を変更しない。
+
+## v1.8 Dynamic Observation Support Contract (DOSC) / 動的観測支持契約（DOSC）
+
+TSG-V01-D / DOSC: stable organ IDs, exact leaf payload identity, old and new supports, bounded camera cells and four leaf levels with a union budget. [Research evidence](research-v1.8-dynamic-observation/README.md) / [日本語](research-v1.8-dynamic-observation/README.ja.md)。

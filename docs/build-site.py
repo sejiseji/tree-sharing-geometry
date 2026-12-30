@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,12 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="dynamic-observation"><h2>{t('v1.8 動的観測支持契約（DOSC）','v1.8 Dynamic Observation Support Contract (DOSC)')}</h2>
+<figure class="card"><a href="media/v1.8-dynamic-observation/dynamic-observation-{L}.png"><img src="media/v1.8-dynamic-observation/dynamic-observation-{L}.png" width="1600" height="1040" alt="{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}</figcaption></figure>
+<p><strong>{t('12・48本の成長・剪定・移動視点に応じた四段階葉群選択。56実画像比較は画面支持5%以内、葉だけの時系列20遷移で支持外の差0。葉三角形合計57.0%減（GPU時間ではない）。','Four leaf levels on growing 12- and 48-tree forests. All 56 image comparisons were within a 5% screen-support budget; 20 leaf-only temporal transitions had zero differences outside support. Leaf triangles decreased 57.0% (not GPU time).')}</strong></p>
+{figure('media/v1.8-dynamic-observation/dynamic-pruning-'+L+'.png',t('旧・新支持と剪定の比較','Old and new supports after pruning'),t('固定視点・固定風位相の葉の時系列変化。旧支持だけでは208画素、新支持だけでは200画素を見落とす実例。','Fixed-view, fixed-wind leaf-only changes. Old-only support missed 208 pixels; new-only support missed 200.'))}
+<p class="note">{t('画質全般、影・反射、GPU時間、実植物の生育そのものの保証ではありません。','Not a perceptual, shadow/reflection, GPU-time or actual plant-growth guarantee.')}</p>
+<p>{github('research-v1.8-dynamic-observation/README'+suffix+'.md',t('v1.8 定義・検証・再現','v1.8 definition, evidence and reproduction'))}</p></section>
 <section id="forest-growth"><h2>{t('v1.7 森林が育つ、剪定する、また育つ','v1.7 Growing, pruning and regrowing a forest')}</h2>
 <figure class="card"><a href="media/v1.7-forest-growth/forest48.jpg"><img src="media/v1.7-forest-growth/forest48.jpg" width="1500" height="1000" alt="{t('48本の森林のBlender実描画','Actual Blender render of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本・150ステップ、11,503器官。近隣環境に応じた新生器官から実3D生成。','48 trees, 150 ticks, 11,503 organs. Actual 3D geometry from environment-dependent organ births.')}</figcaption></figure>
 <p><strong>{t('空間索引の再構築129万件から差分更新11,891件へ。全整数状態・収支・成長履歴が直接法と一致。','1,291,588 spatial-index reconstruction visits versus 11,891 incremental updates, with exact agreement in integer states, balances and growth history.')}</strong></p>
@@ -136,10 +142,12 @@ for ja in [True,False]:
  link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
  link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
  link(G+'/tree/v1.5-research',t('v1.5研究固定版','Fixed v1.5 research release')),
+ link(G+'/tree/v1.8-research',t('v1.8研究固定版','Fixed v1.8 research release')),
  link(G+'/tree/v1.7-research',t('v1.7研究固定版','Fixed v1.7 research release')),
  link(G+'/tree/v1.6-research',t('v1.6研究固定版','Fixed v1.6 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
+ github('research-v1.8-dynamic-observation/README'+suffix+'.md',t('v1.8研究・再現','v1.8 research and reproduction')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),
  github('RELEASE-VALIDATION.ja.md',t('v1.0公開検証','v1.0 release verification')),
  github('research-v1.1-canopy/README'+suffix+'.md',t('v1.1追加研究・再現','v1.1 research and reproduction')),
