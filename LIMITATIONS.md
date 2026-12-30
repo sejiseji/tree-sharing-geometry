@@ -41,3 +41,7 @@
 ## v1.8 Dynamic Observation Support Contract (DOSC) / 動的観測支持契約（DOSC）
 
 Not a perceptual, shadow/reflection, GPU-time or actual plant-growth guarantee. Fixed pose, phase and background for temporal leaf-only support. [Research evidence](research-v1.8-dynamic-observation/README.md) / [日本語](research-v1.8-dynamic-observation/README.ja.md)。
+
+## v1.9 Resource-Adaptive Rendering Selection (RARS) / 資源適応型描画選択（RARS）
+
+No overall memory reduction, general speedup or FPS guarantee. Error safety is independent of cost predictions. Logical 64/128 MiB preferences are not whole-process memory caps. RSS can increase. [Research evidence](research-v1.9-adaptive-forest/README.md) / [日本語](research-v1.9-adaptive-forest/README.ja.md)。

@@ -2,6 +2,12 @@
 
 **Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
 
+[![Actual Godot renders of 48 trees](docs/media/v1.9-adaptive-forest/adaptive-forest-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#adaptive-forest)
+
+**v1.9 research — Resource-Adaptive Rendering Selection (RARS)** — 29,412 measured test frames and 123 image comparisons within the 5% screen-support budget. Distant 48-tree buffer memory: 64.9 to 21.8 MiB, while process RSS rose from 662.9 to 806.7 MiB. The policy also selects direct rendering depending on speed and memory objectives. [Definition, measurements and reproduction](research-v1.9-adaptive-forest/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#adaptive-forest)
+
+[![Measured setup, CPU, GPU and memory comparison](docs/media/v1.9-adaptive-forest/adaptive-performance-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#adaptive-forest)
+
 [![Actual Godot renders of 48 trees](docs/media/v1.8-dynamic-observation/dynamic-observation-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#dynamic-observation)
 
 **v1.8 research — Dynamic Observation Support Contract (DOSC)** — Four leaf levels on growing 12- and 48-tree forests. All 56 image comparisons were within a 5% screen-support budget; 20 leaf-only temporal transitions had zero differences outside support. Leaf triangles decreased 57.0% (not GPU time). [Definition, measurements and reproduction](research-v1.8-dynamic-observation/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#dynamic-observation)

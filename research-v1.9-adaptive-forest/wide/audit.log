@@ -1,0 +1,20 @@
+wide stress 0 direct amortized_score scores 6.95 10.12 8.49 diff 0 bound 0
+wide stress 1 cert amortized_score scores 98.97 105.95 93.83 diff 4764 bound 12304
+wide stress 2 cert amortized_score scores 168.35 158.42 153.19 diff 1649 bound 4864
+wide stress 3 cert amortized_score scores 183.35 224.5 215.08 diff 401 bound 2016
+wide stress 4 cert amortized_score scores 247.12 235.89 217.52 diff 308 bound 1584
+wide stress 5 cert amortized_score scores 137.72 127.09 108.49 diff 337 bound 1760
+wide stress 6 direct unsupported scores 60.9 55.77 53.9 diff 0 bound 0
+wide stress 7 direct amortized_score scores 18.2 46.86 33.32 diff 0 bound 0
+wide stress 8 direct uncertain_pose_horizon scores 110.28 378.87 95.62 diff 0 bound 0
+wide stress {'corners': 202968, 'direct_score': 1031.8380021702349, 'direct_triangles': 1642944, 'direct_frames': 1316, 'direct_gpu_total': 904.3390020951629, 'direct_cpu_total': 99.20800007507205, 'direct_setup_total': 28.290999999999997, 'direct_wall_total': 18017.033000000003, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 15932, 'cert_score': 1343.4700002531263, 'cert_triangles': 793136, 'cert_frames': 1316, 'cert_gpu_total': 652.9950002133846, 'cert_cpu_total': 181.9470000397414, 'cert_setup_total': 508.528, 'cert_wall_total': 19525.149999999998, 'auto_score': 979.4539998572319, 'auto_triangles': 945536, 'auto_frames': 1316, 'auto_gpu_total': 676.2159999161959, 'auto_cpu_total': 176.5379999410361, 'auto_setup_total': 126.69999999999997, 'auto_wall_total': 18056.319}
+wide scale-48 0 cert amortized_score scores 13.73 23.08 28.17 29.75 diff 502 bound 9312
+wide scale-48 1 cert logical_memory scores 149.54 211.87 219.1 219.18 diff 5399 bound 12800
+wide scale-48 2 cert logical_memory scores 320.23 343.77 340.79 345.71 diff 4763 bound 10928
+wide scale-48 3 cert logical_memory scores 574.64 489.23 515.7 505.86 diff 1189 bound 3856
+wide scale-48 4 cert logical_memory scores 504.53 512.39 489.61 501.41 diff 872 bound 3008
+wide scale-48 5 cert logical_memory scores 219.58 267.19 260.56 256.81 diff 1006 bound 3360
+wide scale-48 6 direct unsupported scores 169.71 87.93 150.28 102.61 diff 0 bound 0
+wide scale-48 7 direct cert_memory_estimate scores 46.3 108.43 83.15 37.73 diff 0 bound 0
+wide scale-48 8 direct uncertain_pose_horizon scores 50.13 1635.47 100.42 61.97 diff 0 bound 0
+wide scale-48 {'corners': 1198368, 'direct_score': 2048.367000640258, 'direct_triangles': 6701952, 'direct_frames': 1316, 'direct_gpu_total': 1779.3820007741451, 'direct_cpu_total': 169.61499986611307, 'direct_setup_total': 99.36999999999999, 'direct_wall_total': 18291.738999999998, 'pixel_positions': 6912000, 'compares': 27, 'diff_pixels': 44184, 'cert_score': 3679.361997628443, 'cert_triangles': 3356312, 'cert_frames': 1316, 'cert_gpu_total': 1272.3649976849556, 'cert_cpu_total': 214.56999994348737, 'cert_setup_total': 2192.427, 'cert_wall_total': 19772.572999999997, 'auto_score': 2187.763999771401, 'auto_triangles': 4018168, 'auto_frames': 1316, 'auto_gpu_total': 1427.4389997422695, 'auto_cpu_total': 234.65500002913177, 'auto_setup_total': 525.6700000000001, 'auto_wall_total': 18416.411000000004, 'auto-fast_score': 2061.0230000885426, 'auto-fast_triangles': 4018168, 'auto-fast_frames': 1316, 'auto-fast_gpu_total': 1318.132000118494, 'auto-fast_cpu_total': 212.96499997004867, 'auto-fast_setup_total': 529.9259999999999, 'auto-fast_wall_total': 19162.42799999999}

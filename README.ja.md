@@ -2,6 +2,12 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+[![48本の近景・遠景の実Godot描画](docs/media/v1.9-adaptive-forest/adaptive-forest-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#adaptive-forest)
+
+**v1.9研究版：資源適応型描画選択（RARS）** — 29,412計測フレーム・123実画像比較、画面支持5%以内。48本の遠景でGodot報告バッファ64.9→21.8MiB。一方、プロセス全体のRSSは662.9→806.7MiBに増加。速度・メモリ目的に応じて直接法も選択。 [定義・実測・再現](research-v1.9-adaptive-forest/README.ja.md) · [解説ページ](https://sejiseji.github.io/tree-sharing-geometry/#adaptive-forest)
+
+[![構築・CPU・GPU・メモリの実測比較](docs/media/v1.9-adaptive-forest/adaptive-performance-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#adaptive-forest)
+
 [![48本の近景・遠景の実Godot描画](docs/media/v1.8-dynamic-observation/dynamic-observation-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#dynamic-observation)
 
 **v1.8研究版：動的観測支持契約（DOSC）** — 12・48本の成長・剪定・移動視点に応じた四段階葉群選択。56実画像比較は画面支持5%以内、葉だけの時系列20遷移で支持外の差0。葉三角形合計57.0%減（GPU時間ではない）。 [定義・実測・再現](research-v1.8-dynamic-observation/README.ja.md) · [解説ページ](https://sejiseji.github.io/tree-sharing-geometry/#dynamic-observation)

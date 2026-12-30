@@ -77,3 +77,7 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 ## v1.8 Dynamic Observation Support Contract (DOSC) / 動的観測支持契約（DOSC）
 
 TSG-V01-D / DOSC: stable organ IDs, exact leaf payload identity, old and new supports, bounded camera cells and four leaf levels with a union budget. [Research evidence](research-v1.8-dynamic-observation/README.md) / [日本語](research-v1.8-dynamic-observation/README.ja.md)。
+
+## v1.9 Resource-Adaptive Rendering Selection (RARS) / 資源適応型描画選択（RARS）
+
+TSG-V05 / RARS: measured setup/render costs, predicted camera-cell transitions, logical memory preferences and error-gated selection; per-tree mesh identity and shared wind/season uniforms. V05 avoids conflict with V04 (CPFS). [Research evidence](research-v1.9-adaptive-forest/README.md) / [日本語](research-v1.9-adaptive-forest/README.ja.md)。

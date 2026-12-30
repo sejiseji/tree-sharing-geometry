@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('adaptive-forest',t('v1.9 資源適応型描画選択','v1.9 adaptive rendering')),('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,12 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="adaptive-forest"><h2>{t('v1.9 資源適応型描画選択（RARS）','v1.9 Resource-Adaptive Rendering Selection (RARS)')}</h2>
+<figure class="card"><a href="media/v1.9-adaptive-forest/adaptive-forest-{L}.png"><img src="media/v1.9-adaptive-forest/adaptive-forest-{L}.png" width="1600" height="1040" alt="{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}</figcaption></figure>
+<p><strong>{t('29,412計測フレーム・123実画像比較、画面支持5%以内。48本の遠景でGodot報告バッファ64.9→21.8MiB。一方、プロセス全体のRSSは662.9→806.7MiBに増加。速度・メモリ目的に応じて直接法も選択。','29,412 measured test frames and 123 image comparisons within the 5% screen-support budget. Distant 48-tree buffer memory: 64.9 to 21.8 MiB, while process RSS rose from 662.9 to 806.7 MiB. The policy also selects direct rendering depending on speed and memory objectives.')}</strong></p>
+{figure('media/v1.9-adaptive-forest/adaptive-performance-'+L+'.png',t('構築・CPU・GPU・メモリの実測比較','Measured setup, CPU, GPU and memory comparison'),t('短い8フレーム×2場面では64MiB優先が代理（費用指標213ms）、128MiB優先が直接（56ms）。CPU/GPU時間と構築費の和はFPSや実経過時間とは異なる。','For two 8-frame episodes, 64 MiB preference chose proxy (213 ms resource score), 128 MiB preference chose direct (56 ms). The additive setup/CPU/GPU resource score is not FPS or wall time.'))}
+<p class="note">{t('全体のメモリ削減・一般的高速化・FPSは保証しない。誤差の安全条件を費用予測から独立に維持する。','No overall memory reduction, general speedup or FPS guarantee. Error safety is independent of cost predictions.')}</p>
+<p>{github('research-v1.9-adaptive-forest/README'+suffix+'.md',t('v1.9 定義・検証・再現','v1.9 definition, evidence and reproduction'))}</p></section>
 <section id="dynamic-observation"><h2>{t('v1.8 動的観測支持契約（DOSC）','v1.8 Dynamic Observation Support Contract (DOSC)')}</h2>
 <figure class="card"><a href="media/v1.8-dynamic-observation/dynamic-observation-{L}.png"><img src="media/v1.8-dynamic-observation/dynamic-observation-{L}.png" width="1600" height="1040" alt="{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}</figcaption></figure>
 <p><strong>{t('12・48本の成長・剪定・移動視点に応じた四段階葉群選択。56実画像比較は画面支持5%以内、葉だけの時系列20遷移で支持外の差0。葉三角形合計57.0%減（GPU時間ではない）。','Four leaf levels on growing 12- and 48-tree forests. All 56 image comparisons were within a 5% screen-support budget; 20 leaf-only temporal transitions had zero differences outside support. Leaf triangles decreased 57.0% (not GPU time).')}</strong></p>
@@ -143,11 +149,13 @@ for ja in [True,False]:
  link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
  link(G+'/tree/v1.5-research',t('v1.5研究固定版','Fixed v1.5 research release')),
  link(G+'/tree/v1.8-research',t('v1.8研究固定版','Fixed v1.8 research release')),
+ link(G+'/tree/v1.9-research',t('v1.9研究固定版','Fixed v1.9 research release')),
  link(G+'/tree/v1.7-research',t('v1.7研究固定版','Fixed v1.7 research release')),
  link(G+'/tree/v1.6-research',t('v1.6研究固定版','Fixed v1.6 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('research-v1.8-dynamic-observation/README'+suffix+'.md',t('v1.8研究・再現','v1.8 research and reproduction')),
+ github('research-v1.9-adaptive-forest/README'+suffix+'.md',t('v1.9研究・再現','v1.9 research and reproduction')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),
  github('RELEASE-VALIDATION.ja.md',t('v1.0公開検証','v1.0 release verification')),
  github('research-v1.1-canopy/README'+suffix+'.md',t('v1.1追加研究・再現','v1.1 research and reproduction')),

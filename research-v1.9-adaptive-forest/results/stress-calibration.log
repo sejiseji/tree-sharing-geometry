@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 Pro (Apple9)
+
+calibration episode 0 direct ticks 45 n 36 setup 4.09 gpu 0.37 cpu 0.05 wall 16.51 bytes 12006144 bound 0 cell rebuilds 0
+calibration episode 0 cert ticks 45 n 36 setup 37.24 gpu 0.59 cpu 0.04 wall 16.61 bytes 11990592 bound 1344 cell rebuilds 0
+calibration episode 0 cert ticks 45 n 36 setup 36.08 gpu 0.4 cpu 0.06 wall 16.66 bytes 11990592 bound 1344 cell rebuilds 0
+calibration episode 0 direct ticks 45 n 36 setup 5.79 gpu 0.49 cpu 0.06 wall 16.62 bytes 12006144 bound 0 cell rebuilds 0
+calibration episode 1 cert ticks 65 n 36 setup 30.78 gpu 0.39 cpu 0.03 wall 16.59 bytes 6334848 bound 6560 cell rebuilds 0
+calibration episode 1 direct ticks 65 n 36 setup 9.27 gpu 0.41 cpu 0.05 wall 16.61 bytes 17729280 bound 0 cell rebuilds 0
+calibration episode 1 direct ticks 65 n 36 setup 8.64 gpu 0.29 cpu 0.06 wall 16.61 bytes 17729280 bound 0 cell rebuilds 0
+calibration episode 1 cert ticks 65 n 36 setup 47.38 gpu 0.29 cpu 0.04 wall 16.51 bytes 6334848 bound 6560 cell rebuilds 0
+calibration episode 2 direct ticks 65 n 36 setup 8.63 gpu 0.42 cpu 0.05 wall 16.69 bytes 17729280 bound 0 cell rebuilds 0
+calibration episode 2 cert ticks 65 n 36 setup 42.61 gpu 0.24 cpu 0.07 wall 16.63 bytes 2780352 bound 1488 cell rebuilds 0
+calibration episode 2 cert ticks 65 n 36 setup 42.48 gpu 0.24 cpu 0.1 wall 16.61 bytes 2780352 bound 1488 cell rebuilds 0
+calibration episode 2 direct ticks 65 n 36 setup 10.72 gpu 0.4 cpu 0.06 wall 16.6 bytes 17729280 bound 0 cell rebuilds 0
+PASS v1.9 calibration

@@ -1,0 +1,386 @@
+Adaptive.lean: OK
+LICENSE: OK
+README.ja.md: OK
+README.md: OK
+compress.py: OK
+compression.log: OK
+final/audit.log: OK
+final/lean.log: OK
+final/numeric.json: OK
+final/scale-48/audit.json: OK
+final/scale-48/auto/frame-00.png: OK
+final/scale-48/auto/frame-01.png: OK
+final/scale-48/auto/frame-02.png: OK
+final/scale-48/auto/frame-03.png: OK
+final/scale-48/auto/frame-04.png: OK
+final/scale-48/auto/frame-05.png: OK
+final/scale-48/auto/frame-06.png: OK
+final/scale-48/auto/frame-07.png: OK
+final/scale-48/auto/frame-08.png: OK
+final/scale-48/auto/report.json.xz: OK
+final/scale-48/calibration/report.json.xz: OK
+final/scale-48/cert/frame-00.png: OK
+final/scale-48/cert/frame-01.png: OK
+final/scale-48/cert/frame-02.png: OK
+final/scale-48/cert/frame-03.png: OK
+final/scale-48/cert/frame-04.png: OK
+final/scale-48/cert/frame-05.png: OK
+final/scale-48/cert/frame-06.png: OK
+final/scale-48/cert/frame-07.png: OK
+final/scale-48/cert/frame-08.png: OK
+final/scale-48/cert/report.json.xz: OK
+final/scale-48/direct/frame-00.png: OK
+final/scale-48/direct/frame-01.png: OK
+final/scale-48/direct/frame-02.png: OK
+final/scale-48/direct/frame-03.png: OK
+final/scale-48/direct/frame-04.png: OK
+final/scale-48/direct/frame-05.png: OK
+final/scale-48/direct/frame-06.png: OK
+final/scale-48/direct/frame-07.png: OK
+final/scale-48/direct/frame-08.png: OK
+final/scale-48/direct/report.json.xz: OK
+final/scale-48-auto.log: OK
+final/scale-48-calibration.log: OK
+final/scale-48-cert.log: OK
+final/scale-48-direct.log: OK
+final/stress/audit.json: OK
+final/stress/auto/frame-00.png: OK
+final/stress/auto/frame-01.png: OK
+final/stress/auto/frame-02.png: OK
+final/stress/auto/frame-03.png: OK
+final/stress/auto/frame-04.png: OK
+final/stress/auto/frame-05.png: OK
+final/stress/auto/frame-06.png: OK
+final/stress/auto/frame-07.png: OK
+final/stress/auto/frame-08.png: OK
+final/stress/auto/report.json.xz: OK
+final/stress/calibration/report.json.xz: OK
+final/stress/cert/frame-00.png: OK
+final/stress/cert/frame-01.png: OK
+final/stress/cert/frame-02.png: OK
+final/stress/cert/frame-03.png: OK
+final/stress/cert/frame-04.png: OK
+final/stress/cert/frame-05.png: OK
+final/stress/cert/frame-06.png: OK
+final/stress/cert/frame-07.png: OK
+final/stress/cert/frame-08.png: OK
+final/stress/cert/report.json.xz: OK
+final/stress/direct/frame-00.png: OK
+final/stress/direct/frame-01.png: OK
+final/stress/direct/frame-02.png: OK
+final/stress/direct/frame-03.png: OK
+final/stress/direct/frame-04.png: OK
+final/stress/direct/frame-05.png: OK
+final/stress/direct/frame-06.png: OK
+final/stress/direct/frame-07.png: OK
+final/stress/direct/frame-08.png: OK
+final/stress/direct/report.json.xz: OK
+final/stress-auto.log: OK
+final/stress-calibration.log: OK
+final/stress-cert.log: OK
+final/stress-direct.log: OK
+game/Adaptive.gd: OK
+game/Adaptive.tscn: OK
+game/Lab.gd: OK
+game/Wind.gdshader: OK
+game/project.godot: OK
+game-fast/Adaptive.gd: OK
+game-fast/Adaptive.tscn: OK
+game-fast/Lab.gd: OK
+game-fast/Wind.gdshader: OK
+game-fast/project.godot: OK
+game-short/Adaptive.gd: OK
+game-short/Adaptive.tscn: OK
+game-short/Lab.gd: OK
+game-short/Wind.gdshader: OK
+game-short/project.godot: OK
+game-speed/Adaptive.gd: OK
+game-speed/Adaptive.tscn: OK
+game-speed/Lab.gd: OK
+game-speed/Wind.gdshader: OK
+game-speed/project.godot: OK
+game-wide/Adaptive.gd: OK
+game-wide/Adaptive.tscn: OK
+game-wide/Lab.gd: OK
+game-wide/Wind.gdshader: OK
+game-wide/project.godot: OK
+inputs/scale-48.json: OK
+inputs/stress.json: OK
+media/adaptive-forest-en.png: OK
+media/adaptive-forest-ja.png: OK
+media/adaptive-performance-en.png: OK
+media/adaptive-performance-ja.png: OK
+media/summary.json: OK
+numeric.py: OK
+package.py: OK
+panels.swift: OK
+results/pilot-audit.log: OK
+results/scale-48/audit.json: OK
+results/scale-48/auto/frame-00.png: OK
+results/scale-48/auto/frame-01.png: OK
+results/scale-48/auto/frame-02.png: OK
+results/scale-48/auto/frame-03.png: OK
+results/scale-48/auto/frame-04.png: OK
+results/scale-48/auto/frame-05.png: OK
+results/scale-48/auto/frame-06.png: OK
+results/scale-48/auto/frame-07.png: OK
+results/scale-48/auto/frame-08.png: OK
+results/scale-48/auto/report.json.xz: OK
+results/scale-48/calibration/report.json.xz: OK
+results/scale-48/cert/frame-00.png: OK
+results/scale-48/cert/frame-01.png: OK
+results/scale-48/cert/frame-02.png: OK
+results/scale-48/cert/frame-03.png: OK
+results/scale-48/cert/frame-04.png: OK
+results/scale-48/cert/frame-05.png: OK
+results/scale-48/cert/frame-06.png: OK
+results/scale-48/cert/frame-07.png: OK
+results/scale-48/cert/frame-08.png: OK
+results/scale-48/cert/report.json.xz: OK
+results/scale-48/direct/frame-00.png: OK
+results/scale-48/direct/frame-01.png: OK
+results/scale-48/direct/frame-02.png: OK
+results/scale-48/direct/frame-03.png: OK
+results/scale-48/direct/frame-04.png: OK
+results/scale-48/direct/frame-05.png: OK
+results/scale-48/direct/frame-06.png: OK
+results/scale-48/direct/frame-07.png: OK
+results/scale-48/direct/frame-08.png: OK
+results/scale-48/direct/report.json.xz: OK
+results/scale-48-auto.log: OK
+results/scale-48-calibration.log: OK
+results/scale-48-cert.log: OK
+results/scale-48-direct.log: OK
+results/stress/audit.json: OK
+results/stress/auto/frame-00.png: OK
+results/stress/auto/frame-01.png: OK
+results/stress/auto/frame-02.png: OK
+results/stress/auto/frame-03.png: OK
+results/stress/auto/frame-04.png: OK
+results/stress/auto/frame-05.png: OK
+results/stress/auto/frame-06.png: OK
+results/stress/auto/frame-07.png: OK
+results/stress/auto/frame-08.png: OK
+results/stress/auto/report.json.xz: OK
+results/stress/calibration/report.json.xz: OK
+results/stress/cert/frame-00.png: OK
+results/stress/cert/frame-01.png: OK
+results/stress/cert/frame-02.png: OK
+results/stress/cert/frame-03.png: OK
+results/stress/cert/frame-04.png: OK
+results/stress/cert/frame-05.png: OK
+results/stress/cert/frame-06.png: OK
+results/stress/cert/frame-07.png: OK
+results/stress/cert/frame-08.png: OK
+results/stress/cert/report.json.xz: OK
+results/stress/direct/frame-00.png: OK
+results/stress/direct/frame-01.png: OK
+results/stress/direct/frame-02.png: OK
+results/stress/direct/frame-03.png: OK
+results/stress/direct/frame-04.png: OK
+results/stress/direct/frame-05.png: OK
+results/stress/direct/frame-06.png: OK
+results/stress/direct/frame-07.png: OK
+results/stress/direct/frame-08.png: OK
+results/stress/direct/report.json.xz: OK
+results/stress-auto.log: OK
+results/stress-calibration.log: OK
+results/stress-cert.log: OK
+results/stress-direct.log: OK
+short/audit.log: OK
+short/scale-48/audit.json: OK
+short/scale-48/auto/frame-00.png: OK
+short/scale-48/auto/frame-01.png: OK
+short/scale-48/auto/report.json.xz: OK
+short/scale-48/auto-fast/frame-00.png: OK
+short/scale-48/auto-fast/frame-01.png: OK
+short/scale-48/auto-fast/report.json.xz: OK
+short/scale-48/calibration/report.json.xz: OK
+short/scale-48/cert/frame-00.png: OK
+short/scale-48/cert/frame-01.png: OK
+short/scale-48/cert/report.json.xz: OK
+short/scale-48/direct/frame-00.png: OK
+short/scale-48/direct/frame-01.png: OK
+short/scale-48/direct/report.json.xz: OK
+short/scale-48-auto-fast.log: OK
+short/scale-48-auto.log: OK
+short/scale-48-cert.log: OK
+short/scale-48-direct.log: OK
+summarize.py: OK
+unpack_calibration.py: OK
+verify.py: OK
+verify18.py: OK
+wide/audit.log: OK
+wide/scale-48/audit.json: OK
+wide/scale-48/auto/frame-00.png: OK
+wide/scale-48/auto/frame-01.png: OK
+wide/scale-48/auto/frame-02.png: OK
+wide/scale-48/auto/frame-03.png: OK
+wide/scale-48/auto/frame-04.png: OK
+wide/scale-48/auto/frame-05.png: OK
+wide/scale-48/auto/frame-06.png: OK
+wide/scale-48/auto/frame-07.png: OK
+wide/scale-48/auto/frame-08.png: OK
+wide/scale-48/auto/report.json.xz: OK
+wide/scale-48/auto-fast/frame-00.png: OK
+wide/scale-48/auto-fast/frame-01.png: OK
+wide/scale-48/auto-fast/frame-02.png: OK
+wide/scale-48/auto-fast/frame-03.png: OK
+wide/scale-48/auto-fast/frame-04.png: OK
+wide/scale-48/auto-fast/frame-05.png: OK
+wide/scale-48/auto-fast/frame-06.png: OK
+wide/scale-48/auto-fast/frame-07.png: OK
+wide/scale-48/auto-fast/frame-08.png: OK
+wide/scale-48/auto-fast/report.json.xz: OK
+wide/scale-48/calibration/report.json.xz: OK
+wide/scale-48/cert/frame-00.png: OK
+wide/scale-48/cert/frame-01.png: OK
+wide/scale-48/cert/frame-02.png: OK
+wide/scale-48/cert/frame-03.png: OK
+wide/scale-48/cert/frame-04.png: OK
+wide/scale-48/cert/frame-05.png: OK
+wide/scale-48/cert/frame-06.png: OK
+wide/scale-48/cert/frame-07.png: OK
+wide/scale-48/cert/frame-08.png: OK
+wide/scale-48/cert/report.json.xz: OK
+wide/scale-48/direct/frame-00.png: OK
+wide/scale-48/direct/frame-01.png: OK
+wide/scale-48/direct/frame-02.png: OK
+wide/scale-48/direct/frame-03.png: OK
+wide/scale-48/direct/frame-04.png: OK
+wide/scale-48/direct/frame-05.png: OK
+wide/scale-48/direct/frame-06.png: OK
+wide/scale-48/direct/frame-07.png: OK
+wide/scale-48/direct/frame-08.png: OK
+wide/scale-48/direct/report.json.xz: OK
+wide/scale-48-auto-fast.log: OK
+wide/scale-48-auto.log: OK
+wide/scale-48-calibration.log: OK
+wide/scale-48-cert.log: OK
+wide/scale-48-direct.log: OK
+wide/stress/audit.json: OK
+wide/stress/auto/frame-00.png: OK
+wide/stress/auto/frame-01.png: OK
+wide/stress/auto/frame-02.png: OK
+wide/stress/auto/frame-03.png: OK
+wide/stress/auto/frame-04.png: OK
+wide/stress/auto/frame-05.png: OK
+wide/stress/auto/frame-06.png: OK
+wide/stress/auto/frame-07.png: OK
+wide/stress/auto/frame-08.png: OK
+wide/stress/auto/report.json.xz: OK
+wide/stress/calibration/report.json.xz: OK
+wide/stress/cert/frame-00.png: OK
+wide/stress/cert/frame-01.png: OK
+wide/stress/cert/frame-02.png: OK
+wide/stress/cert/frame-03.png: OK
+wide/stress/cert/frame-04.png: OK
+wide/stress/cert/frame-05.png: OK
+wide/stress/cert/frame-06.png: OK
+wide/stress/cert/frame-07.png: OK
+wide/stress/cert/frame-08.png: OK
+wide/stress/cert/report.json.xz: OK
+wide/stress/direct/frame-00.png: OK
+wide/stress/direct/frame-01.png: OK
+wide/stress/direct/frame-02.png: OK
+wide/stress/direct/frame-03.png: OK
+wide/stress/direct/frame-04.png: OK
+wide/stress/direct/frame-05.png: OK
+wide/stress/direct/frame-06.png: OK
+wide/stress/direct/frame-07.png: OK
+wide/stress/direct/frame-08.png: OK
+wide/stress/direct/report.json.xz: OK
+wide/stress-audit.log: OK
+wide/stress-auto.log: OK
+wide/stress-calibration.log: OK
+wide/stress-cert.log: OK
+wide/stress-direct.log: OK
+PASS Lean
+{'cases': 25000, 'corner_checks': 200000, 'interior_checks': 25000, 'perspective_checks': 25000, 'seed': 917319}
+results stress 0 direct amortized_score scores 15.52 57.4 21.26 diff 0 bound 0
+results stress 1 direct amortized_score scores 86.16 125.81 101.63 diff 0 bound 0
+results stress 2 direct amortized_score scores 159.97 192.06 243.57 diff 0 bound 0
+results stress 3 cert amortized_score scores 273.62 435.64 417.16 diff 282 bound 1504
+results stress 4 cert amortized_score scores 409.34 444.28 434.17 diff 294 bound 1504
+results stress 5 direct amortized_score scores 167.02 129.79 148.19 diff 0 bound 0
+results stress 6 direct unsupported scores 76.34 78.96 82.16 diff 0 bound 0
+results stress 7 direct amortized_score scores 22.32 76.54 30.84 diff 0 bound 0
+results stress 8 direct uncertain_pose_horizon scores 53.48 719.05 46.42 diff 0 bound 0
+results stress {'corners': 167560, 'direct_score': 1263.7719995080308, 'direct_triangles': 1807296, 'direct_frames': 1678, 'direct_gpu_total': 1055.3259991258383, 'direct_cpu_total': 179.32600038219243, 'direct_setup_total': 29.119999999999997, 'direct_wall_total': 25925.655, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 7569, 'cert_score': 2259.517000997037, 'cert_triangles': 898728, 'cert_frames': 1678, 'cert_gpu_total': 772.9780006334186, 'cert_cpu_total': 225.83200036361814, 'cert_setup_total': 1260.7069999999999, 'cert_wall_total': 24593.895, 'auto_score': 1525.3910002303794, 'auto_triangles': 1464264, 'auto_frames': 1678, 'auto_gpu_total': 932.6569999754429, 'auto_cpu_total': 235.56100025493652, 'auto_setup_total': 357.173, 'auto_wall_total': 24644.733000000004}
+results scale-48 0 direct cert_memory_estimate scores 49.19 238.12 58.88 diff 0 bound 0
+results scale-48 1 cert logical_memory scores 203.03 345.68 265.47 diff 6170 bound 12800
+results scale-48 2 cert logical_memory scores 371.63 345.39 358.53 diff 6123 bound 12800
+results scale-48 3 cert logical_memory scores 668.92 960.49 979.35 diff 849 bound 2896
+results scale-48 4 cert logical_memory scores 708.87 1038.33 1024.87 diff 897 bound 2896
+results scale-48 5 cert logical_memory scores 189.96 331.66 337.61 diff 872 bound 2896
+results scale-48 6 direct unsupported scores 234.58 156.21 125.06 diff 0 bound 0
+results scale-48 7 direct cert_memory_estimate scores 49.87 279.81 37.61 diff 0 bound 0
+results scale-48 8 direct uncertain_pose_horizon scores 68.25 3028.73 135.16 diff 0 bound 0
+results scale-48 {'corners': 887432, 'direct_score': 2544.312999826326, 'direct_triangles': 7371936, 'direct_frames': 1678, 'direct_gpu_total': 2155.9899995923042, 'direct_cpu_total': 287.40500023402274, 'direct_setup_total': 100.91799999999999, 'direct_wall_total': 24062.56700000001, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 33152, 'cert_score': 6724.426001015276, 'cert_triangles': 3719496, 'cert_frames': 1678, 'cert_gpu_total': 1544.4050011336803, 'cert_cpu_total': 284.2889998815954, 'cert_setup_total': 4895.732, 'cert_wall_total': 27306.629999999997, 'auto_score': 3322.5390000451653, 'auto_triangles': 4345280, 'auto_frames': 1678, 'auto_gpu_total': 1463.4789999723434, 'auto_cpu_total': 278.092000072822, 'auto_setup_total': 1580.9679999999998, 'auto_wall_total': 24076.553}
+final stress 0 direct amortized_score scores 22.31 26.93 22.43 diff 0 bound 0
+final stress 1 cert amortized_score scores 109.9 67.99 111.97 diff 2462 bound 7232
+final stress 2 cert amortized_score scores 238.35 118.23 203.84 diff 2521 bound 7232
+final stress 3 cert amortized_score scores 449.37 225.57 360.29 diff 283 bound 1504
+final stress 4 cert amortized_score scores 459.2 344.57 362.97 diff 295 bound 1504
+final stress 5 cert amortized_score scores 159.77 113.34 124.73 diff 309 bound 1504
+final stress 6 direct unsupported scores 84.95 70.84 94.41 diff 0 bound 0
+final stress 7 direct amortized_score scores 20.6 40.16 18.07 diff 0 bound 0
+final stress 8 direct uncertain_pose_horizon scores 36.72 391.47 48.7 diff 0 bound 0
+final stress {'corners': 216456, 'direct_score': 1581.1600005811752, 'direct_triangles': 1807296, 'direct_frames': 1678, 'direct_gpu_total': 1299.7800005972385, 'direct_cpu_total': 250.77699998393655, 'direct_setup_total': 30.603, 'direct_wall_total': 24758.967999999993, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 12829, 'cert_score': 1399.0879999991507, 'cert_triangles': 912288, 'cert_frames': 1678, 'cert_gpu_total': 610.5959998592734, 'cert_cpu_total': 139.9670001398772, 'cert_setup_total': 648.525, 'cert_wall_total': 22639.52200000001, 'auto_score': 1347.4150002729516, 'auto_triangles': 1064688, 'auto_frames': 1678, 'auto_gpu_total': 815.8000003620982, 'auto_cpu_total': 248.9049999108538, 'auto_setup_total': 282.7099999999999, 'auto_wall_total': 24631.211}
+final scale-48 0 direct cert_memory_estimate scores 56.12 111.45 60.82 diff 0 bound 0
+final scale-48 1 cert logical_memory scores 206.71 281.81 198.0 diff 5895 bound 12800
+final scale-48 2 cert logical_memory scores 306.01 314.19 398.32 diff 5880 bound 12800
+final scale-48 3 cert logical_memory scores 710.4 777.34 804.65 diff 853 bound 2896
+final scale-48 4 cert logical_memory scores 649.48 768.2 783.28 diff 897 bound 2896
+final scale-48 5 cert logical_memory scores 212.42 212.47 275.73 diff 880 bound 2960
+final scale-48 6 direct unsupported scores 108.21 183.08 117.83 diff 0 bound 0
+final scale-48 7 direct cert_memory_estimate scores 48.61 104.97 33.3 diff 0 bound 0
+final scale-48 8 direct uncertain_pose_horizon scores 90.93 1555.55 93.66 diff 0 bound 0
+final scale-48 {'corners': 887432, 'direct_score': 2388.893999552578, 'direct_triangles': 7371936, 'direct_frames': 1678, 'direct_gpu_total': 2023.8559992313385, 'direct_cpu_total': 265.15300032123923, 'direct_setup_total': 99.88499999999999, 'direct_wall_total': 24841.283, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 31994, 'cert_score': 4309.058999405063, 'cert_triangles': 3818944, 'cert_frames': 1678, 'cert_gpu_total': 1536.2769995331764, 'cert_cpu_total': 228.5649998718873, 'cert_setup_total': 2544.217, 'cert_wall_total': 23923.394, 'auto_score': 2765.5909997311683, 'auto_triangles': 4439136, 'auto_frames': 1678, 'auto_gpu_total': 1545.6849999129772, 'auto_cpu_total': 272.20899981819093, 'auto_setup_total': 947.6970000000001, 'auto_wall_total': 25551.670000000002}
+wide stress 0 direct amortized_score scores 6.95 10.12 8.49 diff 0 bound 0
+wide stress 1 cert amortized_score scores 98.97 105.95 93.83 diff 4764 bound 12304
+wide stress 2 cert amortized_score scores 168.35 158.42 153.19 diff 1649 bound 4864
+wide stress 3 cert amortized_score scores 183.35 224.5 215.08 diff 401 bound 2016
+wide stress 4 cert amortized_score scores 247.12 235.89 217.52 diff 308 bound 1584
+wide stress 5 cert amortized_score scores 137.72 127.09 108.49 diff 337 bound 1760
+wide stress 6 direct unsupported scores 60.9 55.77 53.9 diff 0 bound 0
+wide stress 7 direct amortized_score scores 18.2 46.86 33.32 diff 0 bound 0
+wide stress 8 direct uncertain_pose_horizon scores 110.28 378.87 95.62 diff 0 bound 0
+wide stress {'corners': 202968, 'direct_score': 1031.8380021702349, 'direct_triangles': 1642944, 'direct_frames': 1316, 'direct_gpu_total': 904.3390020951629, 'direct_cpu_total': 99.20800007507205, 'direct_setup_total': 28.290999999999997, 'direct_wall_total': 18017.033000000003, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 15932, 'cert_score': 1343.4700002531263, 'cert_triangles': 793136, 'cert_frames': 1316, 'cert_gpu_total': 652.9950002133846, 'cert_cpu_total': 181.9470000397414, 'cert_setup_total': 508.528, 'cert_wall_total': 19525.149999999998, 'auto_score': 979.4539998572319, 'auto_triangles': 945536, 'auto_frames': 1316, 'auto_gpu_total': 676.2159999161959, 'auto_cpu_total': 176.5379999410361, 'auto_setup_total': 126.69999999999997, 'auto_wall_total': 18056.319}
+wide scale-48 0 cert amortized_score scores 13.73 23.08 28.17 29.75 diff 502 bound 9312
+wide scale-48 1 cert logical_memory scores 149.54 211.87 219.1 219.18 diff 5399 bound 12800
+wide scale-48 2 cert logical_memory scores 320.23 343.77 340.79 345.71 diff 4763 bound 10928
+wide scale-48 3 cert logical_memory scores 574.64 489.23 515.7 505.86 diff 1189 bound 3856
+wide scale-48 4 cert logical_memory scores 504.53 512.39 489.61 501.41 diff 872 bound 3008
+wide scale-48 5 cert logical_memory scores 219.58 267.19 260.56 256.81 diff 1006 bound 3360
+wide scale-48 6 direct unsupported scores 169.71 87.93 150.28 102.61 diff 0 bound 0
+wide scale-48 7 direct cert_memory_estimate scores 46.3 108.43 83.15 37.73 diff 0 bound 0
+wide scale-48 8 direct uncertain_pose_horizon scores 50.13 1635.47 100.42 61.97 diff 0 bound 0
+wide scale-48 {'corners': 1198368, 'direct_score': 2048.367000640258, 'direct_triangles': 6701952, 'direct_frames': 1316, 'direct_gpu_total': 1779.3820007741451, 'direct_cpu_total': 169.61499986611307, 'direct_setup_total': 99.36999999999999, 'direct_wall_total': 18291.738999999998, 'pixel_positions': 6912000, 'compares': 27, 'diff_pixels': 44184, 'cert_score': 3679.361997628443, 'cert_triangles': 3356312, 'cert_frames': 1316, 'cert_gpu_total': 1272.3649976849556, 'cert_cpu_total': 214.56999994348737, 'cert_setup_total': 2192.427, 'cert_wall_total': 19772.572999999997, 'auto_score': 2187.763999771401, 'auto_triangles': 4018168, 'auto_frames': 1316, 'auto_gpu_total': 1427.4389997422695, 'auto_cpu_total': 234.65500002913177, 'auto_setup_total': 525.6700000000001, 'auto_wall_total': 18416.411000000004, 'auto-fast_score': 2061.0230000885426, 'auto-fast_triangles': 4018168, 'auto-fast_frames': 1316, 'auto-fast_gpu_total': 1318.132000118494, 'auto-fast_cpu_total': 212.96499997004867, 'auto-fast_setup_total': 529.9259999999999, 'auto-fast_wall_total': 19162.42799999999}
+short scale-48 0 cert logical_memory scores 41.56 107.16 108.96 39.93 diff 5715 bound 12800
+short scale-48 1 cert logical_memory scores 21.49 102.79 104.38 15.63 diff 1009 bound 3360
+short scale-48 {'corners': 272000, 'direct_score': 63.05099995531141, 'direct_triangles': 1632000, 'direct_frames': 16, 'direct_gpu_total': 25.73399996757507, 'direct_cpu_total': 0.8569999877363443, 'direct_setup_total': 36.46, 'direct_wall_total': 259.908, 'pixel_positions': 1536000, 'compares': 6, 'diff_pixels': 13448, 'cert_score': 209.94999998867513, 'cert_triangles': 675016, 'cert_frames': 16, 'cert_gpu_total': 15.685999989509579, 'cert_cpu_total': 0.7789999991655352, 'cert_setup_total': 193.485, 'cert_wall_total': 266.672, 'auto_score': 213.33800000466408, 'auto_triangles': 675016, 'auto_frames': 16, 'auto_gpu_total': 9.904000014066696, 'auto_cpu_total': 0.8289999905973675, 'auto_setup_total': 202.60500000000002, 'auto_wall_total': 266.656, 'auto-fast_score': 55.55500006270409, 'auto-fast_triangles': 1632000, 'auto-fast_frames': 16, 'auto-fast_gpu_total': 19.537000060081482, 'auto-fast_cpu_total': 0.6410000026226045, 'auto-fast_setup_total': 35.377, 'auto-fast_wall_total': 100.232}
+PASS archived 123 image comparisons, policy and numeric checks
+short/scale-48/calibration/report.json
+wide/scale-48/calibration/report.json
+wide/stress/calibration/report.json
+results/scale-48/calibration/report.json
+results/stress/calibration/report.json
+final/scale-48/calibration/report.json
+final/stress/calibration/report.json
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 Pro (Apple9)
+
+auto episode 0 cert ticks 140 n 8 setup 99.57 gpu 1.9 cpu 0.06 wall 16.72 bytes 51132384 bound 12800 cell rebuilds 0
+auto episode 1 cert ticks 140 n 8 setup 100.74 gpu 0.3 cpu 0.03 wall 16.64 bytes 21769344 bound 3360 cell rebuilds 0
+PASS v1.9 auto
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 Pro (Apple9)
+
+auto-fast episode 0 direct ticks 140 n 8 setup 30.44 gpu 1.17 cpu 0.05 wall 16.68 bytes 88128000 bound 0 cell rebuilds 0
+auto-fast episode 1 direct ticks 140 n 8 setup 6.51 gpu 2.45 cpu 0.05 wall 16.6 bytes 88128000 bound 0 cell rebuilds 0
+PASS v1.9 auto-fast
+short scale-48 0 cert logical_memory scores 41.56 107.16 115.55 39.87 diff 5715 bound 12800
+short scale-48 1 cert logical_memory scores 21.49 102.79 103.48 26.22 diff 1009 bound 3360
+short scale-48 {'corners': 272000, 'direct_score': 63.05099995531141, 'direct_triangles': 1632000, 'direct_frames': 16, 'direct_gpu_total': 25.73399996757507, 'direct_cpu_total': 0.8569999877363443, 'direct_setup_total': 36.46, 'direct_wall_total': 259.908, 'pixel_positions': 1536000, 'compares': 6, 'diff_pixels': 13448, 'cert_score': 209.94999998867513, 'cert_triangles': 675016, 'cert_frames': 16, 'cert_gpu_total': 15.685999989509579, 'cert_cpu_total': 0.7789999991655352, 'cert_setup_total': 193.485, 'cert_wall_total': 266.672, 'auto_score': 219.02900001809002, 'auto_triangles': 675016, 'auto_frames': 16, 'auto_gpu_total': 17.98700001835824, 'auto_cpu_total': 0.7369999997317791, 'auto_setup_total': 200.305, 'auto_wall_total': 251.262, 'auto-fast_score': 66.09000000026822, 'auto-fast_triangles': 1632000, 'auto-fast_frames': 16, 'auto-fast_gpu_total': 28.30099999904632, 'auto-fast_cpu_total': 0.8370000012218952, 'auto-fast_setup_total': 36.952, 'auto-fast_wall_total': 265.96500000000003}
+PASS clean native replay: 64 MiB proxy and 128 MiB direct on both short episodes; independent pixel audit passed

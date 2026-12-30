@@ -1,0 +1,7 @@
+{
+  "cases": 25000,
+  "corner_checks": 200000,
+  "interior_checks": 25000,
+  "perspective_checks": 25000,
+  "seed": 917319
+}

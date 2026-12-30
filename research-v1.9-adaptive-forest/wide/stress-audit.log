@@ -1,0 +1,10 @@
+wide stress 0 direct amortized_score scores 6.95 10.12 8.49 diff 0 bound 0
+wide stress 1 cert amortized_score scores 98.97 105.95 93.83 diff 4764 bound 12304
+wide stress 2 cert amortized_score scores 168.35 158.42 153.19 diff 1649 bound 4864
+wide stress 3 cert amortized_score scores 183.35 224.5 215.08 diff 401 bound 2016
+wide stress 4 cert amortized_score scores 247.12 235.89 217.52 diff 308 bound 1584
+wide stress 5 cert amortized_score scores 137.72 127.09 108.49 diff 337 bound 1760
+wide stress 6 direct unsupported scores 60.9 55.77 53.9 diff 0 bound 0
+wide stress 7 direct amortized_score scores 18.2 46.86 33.32 diff 0 bound 0
+wide stress 8 direct uncertain_pose_horizon scores 110.28 378.87 95.62 diff 0 bound 0
+{'corners': 202968, 'direct_score': 1031.8380021702349, 'direct_triangles': 1642944, 'direct_frames': 1316, 'direct_gpu_total': 904.3390020951629, 'direct_cpu_total': 99.20800007507205, 'direct_setup_total': 28.290999999999997, 'direct_wall_total': 18017.033000000003, 'pixel_positions': 4608000, 'compares': 18, 'diff_pixels': 15932, 'cert_score': 1343.4700002531263, 'cert_triangles': 793136, 'cert_frames': 1316, 'cert_gpu_total': 652.9950002133846, 'cert_cpu_total': 181.9470000397414, 'cert_setup_total': 508.528, 'cert_wall_total': 19525.149999999998, 'auto_score': 979.4539998572319, 'auto_triangles': 945536, 'auto_frames': 1316, 'auto_gpu_total': 676.2159999161959, 'auto_cpu_total': 176.5379999410361, 'auto_setup_total': 126.69999999999997, 'auto_wall_total': 18056.319}

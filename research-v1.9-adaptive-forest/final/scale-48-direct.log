@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 Pro (Apple9)
+
+direct episode 0 direct ticks 89 n 18 setup 31.03 gpu 1.27 cpu 0.06 wall 16.64 bytes 88884864 bound 0 cell rebuilds 0
+direct episode 1 direct ticks 90 n 120 setup 14.19 gpu 0.93 cpu 0.15 wall 16.68 bytes 87899904 bound 0 cell rebuilds 0
+direct episode 2 direct ticks 101 n 240 setup 12.56 gpu 0.82 cpu 0.15 wall 16.63 bytes 88304256 bound 0 cell rebuilds 0
+direct episode 3 direct ticks 125 n 480 setup 7.98 gpu 0.88 cpu 0.15 wall 16.58 bytes 88864128 bound 0 cell rebuilds 0
+direct episode 4 direct ticks 139 n 480 setup 6.33 gpu 0.85 cpu 0.15 wall 16.61 bytes 89081856 bound 0 cell rebuilds 0
+direct episode 5 direct ticks 140 n 180 setup 5.25 gpu 0.88 cpu 0.16 wall 16.62 bytes 88128000 bound 0 cell rebuilds 0
+direct episode 6 direct ticks 150 n 90 setup 5.77 gpu 0.91 cpu 0.17 wall 16.66 bytes 88335360 bound 0 cell rebuilds 0
+direct episode 7 direct ticks 150 n 20 setup 8.68 gpu 1.57 cpu 0.25 wall 16.71 bytes 88335360 bound 0 cell rebuilds 0
+direct episode 8 direct ticks 150 n 50 setup 8.09 gpu 1.25 cpu 0.22 wall 16.64 bytes 88335360 bound 0 cell rebuilds 0
+PASS v1.9 direct

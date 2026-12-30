@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M4 Pro (Apple9)
+
+cert episode 0 cert ticks 89 n 18 setup 193.35 gpu 2.07 cpu 0.06 wall 16.68 bytes 87962112 bound 11280 cell rebuilds 0
+cert episode 1 cert ticks 90 n 120 setup 176.18 gpu 0.88 cpu 0.17 wall 16.6 bytes 35691840 bound 12800 cell rebuilds 0
+cert episode 2 cert ticks 101 n 240 setup 99.81 gpu 0.69 cpu 0.16 wall 16.5 bytes 35881056 bound 12800 cell rebuilds 0
+cert episode 3 cert ticks 125 n 480 setup 505.92 gpu 0.81 cpu 0.18 wall 16.62 bytes 14628384 bound 2896 cell rebuilds 2
+cert episode 4 cert ticks 139 n 480 setup 539.83 gpu 0.83 cpu 0.18 wall 16.52 bytes 14660352 bound 2896 cell rebuilds 2
+cert episode 5 cert ticks 140 n 180 setup 158.56 gpu 0.8 cpu 0.18 wall 16.51 bytes 14537664 bound 2896 cell rebuilds 0
+cert episode 6 direct ticks 150 n 90 setup 31.55 gpu 0.87 cpu 0.14 wall 16.67 bytes 88335360 bound 0 cell rebuilds 0
+cert episode 7 cert ticks 150 n 20 setup 206.34 gpu 3.87 cpu 0.04 wall 16.7 bytes 87924960 bound 7632 cell rebuilds 0
+cert episode 8 cert ticks 150 n 50 setup 2984.2 gpu 0.64 cpu 0.02 wall 13.04 bytes 22083840 bound 7616 cell rebuilds 18
+PASS v1.9 cert
