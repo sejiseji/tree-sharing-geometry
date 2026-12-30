@@ -1,0 +1,11 @@
+v1.0 commit: f1807a974ca4d8144f3727670778615465d8b86f
+b32a32febaccf38e3a9a0b8c6a65431401298cf7e5a0a86adf644f3697ec9e7a  tsg-root-foundation/results-v2/render-shared/full-front.png
+b8221cc595f37bce9d2d654828856d1785b81348bed25bedb0f8d9adb9642368  tsg-nes/results/grove-baseline/grove-front.png
+fc2e431a9855621acc32cf117ae04b78cc9e59fa17a61b4459dbbf2678244c0e  tsg-nes/results/grove-responsive/grove-front.png
+f345a7ea3dae1fb3f2c6a608e3a7e3e04a02288ef952985378cda685fb34e666  tsg-growth-history/results/growth-36.png
+cdd73316c31ef64af26dc7cd20f8b18b1f7ad3491443eeac0e07bc900805adfe  tsg-growth-history/results/growth-72.png
+422515d12ee1e811c7a1322af31ef2b4c935cba1f49dc0048d7d23200f62d58d  tsg-growth-history/results/growth-200.png
+8f4adc3eb073bd4efb1565735e8d1912ae32e5be08e38d58e8a2fba436e5c7fc  tsg-final-candidate/prune/before.png
+e9dfbdf89059ba44c877b25c0e59a60ec1549e00eff9ce7c9decb3d9a2965005  tsg-final-candidate/prune/pruned.png
+f60696ecd129e9b4194ab4f153fd267d0e513988865f9ba2076c0aa1dbe31c10  tsg-final-candidate/prune/regrown.png
+718a08ef6ea6dae42bb461a3e49fcc4938c56ae4b8134ce26996f02bf9e84157  tsg-vcts-leaf/results-v2/lod-comparison.png

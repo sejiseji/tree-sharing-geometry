@@ -1,0 +1,82 @@
+{
+  "camphor": {
+    "records": 9521,
+    "tip_fixed": 2021,
+    "moved_records": 6991,
+    "max_translation_m": 0.10999221526743055,
+    "max_nontranslation_residual_m": 8.881784197001252e-16,
+    "glbs": {
+      "catalog.glb": {
+        "triangles_all_variants": 552314,
+        "sha256": "083940b389bb8d255daa06d79d09ce19f5c98d04a74e2d936a693c760a92e4e9"
+      },
+      "patch.glb": {
+        "triangles_all_variants": 15184,
+        "sha256": "6615edeb93469deaa7058b90e2fc87ed5499f66ad46639270e0db8ff91eca3c5"
+      }
+    },
+    "rendered_static": 144,
+    "rendered_paired_motion": 200,
+    "benchmark_runs": 60
+  },
+  "pine": {
+    "records": 5600,
+    "tip_fixed": 560,
+    "moved_records": 4480,
+    "max_translation_m": 0.18877953411320847,
+    "max_nontranslation_residual_m": 2.6645352591003757e-15,
+    "glbs": {
+      "catalog.glb": {
+        "triangles_all_variants": 1989572,
+        "sha256": "1352e8234ab965e9f926b663662779ee2253dfcbeea88a5664689cffafbcca00"
+      },
+      "patch.glb": {
+        "triangles_all_variants": 17321,
+        "sha256": "42286a5453cbc9dc83bcc12138645a340d7ce6ebcd379c0ef2937941b80f0539"
+      }
+    },
+    "rendered_static": 144,
+    "rendered_paired_motion": 200,
+    "benchmark_runs": 60
+  },
+  "ginkgo": {
+    "records": 6130,
+    "tip_fixed": 890,
+    "moved_records": 5240,
+    "max_translation_m": 1.5915975650405514,
+    "max_nontranslation_residual_m": 1.9073486328125e-06,
+    "glbs": {
+      "catalog.glb": {
+        "triangles_all_variants": 487604,
+        "sha256": "0ca43848c5deb1b2dd110e87a60444476e00dd5426f01adaef79d10c15b05892"
+      },
+      "patch.glb": {
+        "triangles_all_variants": 21461,
+        "sha256": "defc980a2aac4de8b78a090dc9a3b2373a2406a61d013f96fb4d6f9057dee2cf"
+      }
+    },
+    "rendered_static": 144,
+    "rendered_paired_motion": 200,
+    "benchmark_runs": 60
+  },
+  "cedar": {
+    "records": 2587,
+    "tip_fixed": 631,
+    "moved_records": 1956,
+    "max_translation_m": 0.7246105774531586,
+    "max_nontranslation_residual_m": 1.7763568394002505e-15,
+    "glbs": {
+      "catalog.glb": {
+        "triangles_all_variants": 1876954,
+        "sha256": "52f45148cc63a18e3f35130ee9c3b71698f0122bd1da69434411a7f88d4bc328"
+      },
+      "patch.glb": {
+        "triangles_all_variants": 18380,
+        "sha256": "56ba1a810a58a4bff22a96bc9100eebd92907bfa5188a63ba3ea1cd9e6a04309"
+      }
+    },
+    "rendered_static": 144,
+    "rendered_paired_motion": 200,
+    "benchmark_runs": 60
+  }
+}

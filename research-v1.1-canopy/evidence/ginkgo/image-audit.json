@@ -1,0 +1,1758 @@
+{
+  "static": [
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9676119293617645,
+      "sky_lost": 0.006299883418527486,
+      "leaf_opened": 0.01204548855304504,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7105765338576303,
+      "sky_lost": 0.08804143126177025,
+      "leaf_opened": 0.0806524016160407,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7049424431590402,
+      "sky_lost": 0.09180790960451977,
+      "leaf_opened": 0.07908125093520874,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9673410701448084,
+      "sky_lost": 0.004066566566566567,
+      "leaf_opened": 0.012890379375393,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7446190638879399,
+      "sky_lost": 0.04517017017017017,
+      "leaf_opened": 0.08635506183190107,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7372781065088757,
+      "sky_lost": 0.04771438104771438,
+      "leaf_opened": 0.08593586250261999,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9657164869029276,
+      "sky_lost": 0.0062555649414396935,
+      "leaf_opened": 0.013458208720289628,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7091505252292185,
+      "sky_lost": 0.08591128056437068,
+      "leaf_opened": 0.08082795529671022,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7024848083749473,
+      "sky_lost": 0.08938152096984087,
+      "leaf_opened": 0.08106406422162758,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9680473372781065,
+      "sky_lost": 0.003623806275579809,
+      "leaf_opened": 0.013917808219178082,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.74993246285457,
+      "sky_lost": 0.04220668485675307,
+      "leaf_opened": 0.08734246575342466,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7439100562148657,
+      "sky_lost": 0.044380968622100954,
+      "leaf_opened": 0.08635616438356164,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9665327978580991,
+      "sky_lost": 0.006131061390238076,
+      "leaf_opened": 0.012027367662945624,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7035881435257411,
+      "sky_lost": 0.08087825463810813,
+      "leaf_opened": 0.0905293482175009,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.6982425113297226,
+      "sky_lost": 0.08378453698542877,
+      "leaf_opened": 0.09009722722362261,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9657887063854602,
+      "sky_lost": 0.003922729627710754,
+      "leaf_opened": 0.013893023717376203,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7637834268735556,
+      "sky_lost": 0.03772851750425579,
+      "leaf_opened": 0.08167113228143297,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7569115000817929,
+      "sky_lost": 0.03976389608467175,
+      "leaf_opened": 0.08167113228143297,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9643657552666965,
+      "sky_lost": 0.006015893339837002,
+      "leaf_opened": 0.013827349121466768,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7007234868537144,
+      "sky_lost": 0.07948702314899499,
+      "leaf_opened": 0.08991596638655462,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.6942404103999067,
+      "sky_lost": 0.08259658963884316,
+      "leaf_opened": 0.09022154316271963,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9671241294551414,
+      "sky_lost": 0.0036985054244746225,
+      "leaf_opened": 0.013167520117044623,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7621818813515157,
+      "sky_lost": 0.03687125407783932,
+      "leaf_opened": 0.08297627756296373,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7537416136246344,
+      "sky_lost": 0.03901449055458615,
+      "leaf_opened": 0.08423032709792037,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9671161580317009,
+      "sky_lost": 0.005392051557465092,
+      "leaf_opened": 0.01335478680611424,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.734242559428972,
+      "sky_lost": 0.07005370569280343,
+      "leaf_opened": 0.07312952534191472,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7286552659809428,
+      "sky_lost": 0.07340494092373792,
+      "leaf_opened": 0.07103781174577635,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9667248527165612,
+      "sky_lost": 0.0037224971925300505,
+      "leaf_opened": 0.014020251474351842,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7824973926234948,
+      "sky_lost": 0.03244187497400491,
+      "leaf_opened": 0.08167352842995437,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7751501501501501,
+      "sky_lost": 0.03470864700744499,
+      "leaf_opened": 0.08089462557026816,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9680648236415634,
+      "sky_lost": 0.005065355970037132,
+      "leaf_opened": 0.013439119170984455,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7319277108433735,
+      "sky_lost": 0.06979888819729133,
+      "leaf_opened": 0.07537240932642487,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7265244095485341,
+      "sky_lost": 0.0738554656478719,
+      "leaf_opened": 0.07108160621761658,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9690755565303213,
+      "sky_lost": 0.003529387339880001,
+      "leaf_opened": 0.012515364845234104,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7807827825921341,
+      "sky_lost": 0.032221230302904476,
+      "leaf_opened": 0.08380824673147838,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 28,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7720982773227901,
+      "sky_lost": 0.03475408474681836,
+      "leaf_opened": 0.08347301374455246,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.968503937007874,
+      "sky_lost": 0.0045943406077059625,
+      "leaf_opened": 0.014423076923076924,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7191116671879887,
+      "sky_lost": 0.07319619922731545,
+      "leaf_opened": 0.07892628205128205,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7132239083307526,
+      "sky_lost": 0.0765375378511016,
+      "leaf_opened": 0.07732371794871795,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9690436705362079,
+      "sky_lost": 0.0035294117647058825,
+      "leaf_opened": 0.011280315848843767,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7435064935064936,
+      "sky_lost": 0.03754901960784314,
+      "leaf_opened": 0.09588268471517203,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.736455463728191,
+      "sky_lost": 0.039705882352941174,
+      "leaf_opened": 0.09531866892272983,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9650526315789474,
+      "sky_lost": 0.0056215528213831144,
+      "leaf_opened": 0.012919896640826873,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7006203068886713,
+      "sky_lost": 0.07859567246499788,
+      "leaf_opened": 0.07579672695951765,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.6928778601353529,
+      "sky_lost": 0.08283835383962665,
+      "leaf_opened": 0.07407407407407407,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9719626168224299,
+      "sky_lost": 0.0025085289985952238,
+      "leaf_opened": 0.013633669235328987,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7430521696733301,
+      "sky_lost": 0.03652418221954646,
+      "leaf_opened": 0.09662122110254891,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 0,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7341040462427746,
+      "sky_lost": 0.03903271121814168,
+      "leaf_opened": 0.09662122110254891,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9624903325599381,
+      "sky_lost": 0.0045514887161008915,
+      "leaf_opened": 0.019306540583136328,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7007541478129713,
+      "sky_lost": 0.07367722359188318,
+      "leaf_opened": 0.0847123719464145,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.693993993993994,
+      "sky_lost": 0.07509956381566471,
+      "leaf_opened": 0.08944050433412136,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9591295116772823,
+      "sky_lost": 0.0037359900373599006,
+      "leaf_opened": 0.019001085776330078,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7628032345013477,
+      "sky_lost": 0.03415762319871909,
+      "leaf_opened": 0.0781758957654723,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7576700755891508,
+      "sky_lost": 0.036203522504892366,
+      "leaf_opened": 0.0749185667752443,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9601609657947686,
+      "sky_lost": 0.005748806391893208,
+      "leaf_opened": 0.016488046166529265,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.6970551378446115,
+      "sky_lost": 0.07463704569813895,
+      "leaf_opened": 0.08285243198680957,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.6903426791277258,
+      "sky_lost": 0.07639091883464874,
+      "leaf_opened": 0.08656224237427865,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9655172413793104,
+      "sky_lost": 0.0032033681127585575,
+      "leaf_opened": 0.015314804310833806,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7544517338331771,
+      "sky_lost": 0.03395570199524071,
+      "leaf_opened": 0.0867838910947249,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 1,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7505805852299118,
+      "sky_lost": 0.0356946732564525,
+      "leaf_opened": 0.08338060124787294,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9695784441547154,
+      "sky_lost": 0.004142140832788315,
+      "leaf_opened": 0.014140521431727796,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7225274725274725,
+      "sky_lost": 0.07074340527577938,
+      "leaf_opened": 0.07026071586389748,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7173024523160763,
+      "sky_lost": 0.07335949422280358,
+      "leaf_opened": 0.06937693327441449,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9613759806879904,
+      "sky_lost": 0.003371615214413655,
+      "leaf_opened": 0.019692307692307693,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7725612936880543,
+      "sky_lost": 0.030765988831524604,
+      "leaf_opened": 0.08861538461538461,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 0,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7678756476683938,
+      "sky_lost": 0.03213570751238015,
+      "leaf_opened": 0.088,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Far",
+      "iou": 0.9659090909090909,
+      "sky_lost": 0.005538060592898251,
+      "leaf_opened": 0.012069736253911488,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Mixed",
+      "iou": 0.7198753462603878,
+      "sky_lost": 0.07069171462699533,
+      "leaf_opened": 0.07063030844881538,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Base",
+      "mode": "Patch",
+      "iou": 0.7105713308244954,
+      "sky_lost": 0.07449234444565099,
+      "leaf_opened": 0.07152436298614215,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Far",
+      "iou": 0.9660400242571255,
+      "sky_lost": 0.003531733665731796,
+      "leaf_opened": 0.013622291021671827,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Mixed",
+      "iou": 0.7622993267736924,
+      "sky_lost": 0.032824348187389635,
+      "leaf_opened": 0.08854489164086687,
+      "largest_new_occlusion_px": 0
+    },
+    {
+      "distance": 65,
+      "view": 2,
+      "phase": 21,
+      "variant": "Auth",
+      "mode": "Patch",
+      "iou": 0.7566735112936345,
+      "sky_lost": 0.034590215020255534,
+      "leaf_opened": 0.08730650154798762,
+      "largest_new_occlusion_px": 0
+    }
+  ],
+  "motion": [
+    {
+      "frame": 0,
+      "mode": "FarAuth",
+      "iou": 0.9681935053804399,
+      "sky_lost": 0.004099960952752831,
+      "leaf_opened": 0.012049363521523661,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 0,
+      "mode": "MixedAuth",
+      "iou": 0.7447499801886045,
+      "sky_lost": 0.045450995704802814,
+      "leaf_opened": 0.08677485181226315,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 0,
+      "mode": "PatchAuth",
+      "iou": 0.7369081216682346,
+      "sky_lost": 0.04812573213588442,
+      "leaf_opened": 0.08658050723933534,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 1,
+      "mode": "FarAuth",
+      "iou": 0.9679038060973301,
+      "sky_lost": 0.004064961587085481,
+      "leaf_opened": 0.0125567468366657,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 1,
+      "mode": "MixedAuth",
+      "iou": 0.7466814159292036,
+      "sky_lost": 0.04479237576582709,
+      "leaf_opened": 0.0872210953346856,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 1,
+      "mode": "PatchAuth",
+      "iou": 0.7385564755506953,
+      "sky_lost": 0.04763201400369542,
+      "leaf_opened": 0.08673814353327539,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 2,
+      "mode": "FarAuth",
+      "iou": 0.9662643732775824,
+      "sky_lost": 0.004412822456795164,
+      "leaf_opened": 0.012432012432012432,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 2,
+      "mode": "MixedAuth",
+      "iou": 0.7441437163659386,
+      "sky_lost": 0.045489006823351025,
+      "leaf_opened": 0.08673271173271173,
+      "largest_new_occlusion_px": 66
+    },
+    {
+      "frame": 2,
+      "mode": "PatchAuth",
+      "iou": 0.7358490566037735,
+      "sky_lost": 0.04815225209463268,
+      "leaf_opened": 0.08712121212121213,
+      "largest_new_occlusion_px": 72
+    },
+    {
+      "frame": 3,
+      "mode": "FarAuth",
+      "iou": 0.9680587337909993,
+      "sky_lost": 0.003944734847748781,
+      "leaf_opened": 0.012834224598930482,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 3,
+      "mode": "MixedAuth",
+      "iou": 0.7450031725888325,
+      "sky_lost": 0.04514098054837644,
+      "leaf_opened": 0.08672824501701507,
+      "largest_new_occlusion_px": 66
+    },
+    {
+      "frame": 3,
+      "mode": "PatchAuth",
+      "iou": 0.7374823418615601,
+      "sky_lost": 0.047744894191718,
+      "leaf_opened": 0.08633932912007779,
+      "largest_new_occlusion_px": 69
+    },
+    {
+      "frame": 4,
+      "mode": "FarAuth",
+      "iou": 0.9691115998852443,
+      "sky_lost": 0.0037114764292099024,
+      "leaf_opened": 0.012857977790765635,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 4,
+      "mode": "MixedAuth",
+      "iou": 0.7457748155201143,
+      "sky_lost": 0.04541214876996619,
+      "leaf_opened": 0.08445353594389246,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 4,
+      "mode": "PatchAuth",
+      "iou": 0.7388229747780309,
+      "sky_lost": 0.0478216936768878,
+      "leaf_opened": 0.0840639002532632,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 5,
+      "mode": "FarAuth",
+      "iou": 0.9692499281540378,
+      "sky_lost": 0.0035961433792084598,
+      "leaf_opened": 0.013263116832455627,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 5,
+      "mode": "MixedAuth",
+      "iou": 0.7446283622473341,
+      "sky_lost": 0.044942072933675456,
+      "leaf_opened": 0.08747805734347572,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 5,
+      "mode": "PatchAuth",
+      "iou": 0.7377914303717706,
+      "sky_lost": 0.04746909260555167,
+      "leaf_opened": 0.08650282816461868,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 6,
+      "mode": "FarAuth",
+      "iou": 0.9683162630420217,
+      "sky_lost": 0.0038849284201938577,
+      "leaf_opened": 0.01278422953059432,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 6,
+      "mode": "MixedAuth",
+      "iou": 0.7443339960238569,
+      "sky_lost": 0.0452205668110565,
+      "leaf_opened": 0.08656192056211574,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 6,
+      "mode": "PatchAuth",
+      "iou": 0.7363914853507187,
+      "sky_lost": 0.048250810978807714,
+      "leaf_opened": 0.08509807748609349,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 7,
+      "mode": "FarAuth",
+      "iou": 0.970714490126872,
+      "sky_lost": 0.003442173431088466,
+      "leaf_opened": 0.012614011255579274,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 7,
+      "mode": "MixedAuth",
+      "iou": 0.7433320142461417,
+      "sky_lost": 0.04529277921471772,
+      "leaf_opened": 0.08868620221230351,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 7,
+      "mode": "PatchAuth",
+      "iou": 0.7392498430634024,
+      "sky_lost": 0.047412535734427566,
+      "leaf_opened": 0.08587230739375121,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 8,
+      "mode": "FarAuth",
+      "iou": 0.9692351652538337,
+      "sky_lost": 0.003989283688914094,
+      "leaf_opened": 0.011559009227780475,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 8,
+      "mode": "MixedAuth",
+      "iou": 0.7464453093970927,
+      "sky_lost": 0.044859886188082995,
+      "leaf_opened": 0.08722680913064594,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 8,
+      "mode": "PatchAuth",
+      "iou": 0.7399025616847399,
+      "sky_lost": 0.047538963959559616,
+      "leaf_opened": 0.0853812530354541,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 9,
+      "mode": "FarAuth",
+      "iou": 0.9684971923479585,
+      "sky_lost": 0.00394878311015541,
+      "leaf_opened": 0.012518195050946142,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 9,
+      "mode": "MixedAuth",
+      "iou": 0.7446926489226869,
+      "sky_lost": 0.04533281204183364,
+      "leaf_opened": 0.08772440562833576,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 9,
+      "mode": "PatchAuth",
+      "iou": 0.7383565940097224,
+      "sky_lost": 0.04787410810282475,
+      "leaf_opened": 0.08617176128093158,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 10,
+      "mode": "FarAuth",
+      "iou": 0.9669500429840482,
+      "sky_lost": 0.004121546746505434,
+      "leaf_opened": 0.013064248805693672,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 10,
+      "mode": "MixedAuth",
+      "iou": 0.745182353878006,
+      "sky_lost": 0.04473433520617454,
+      "leaf_opened": 0.08764746027103441,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 10,
+      "mode": "PatchAuth",
+      "iou": 0.7387706855791962,
+      "sky_lost": 0.04730058129362132,
+      "leaf_opened": 0.08599005557180463,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 11,
+      "mode": "FarAuth",
+      "iou": 0.9683495888315166,
+      "sky_lost": 0.003867942957608908,
+      "leaf_opened": 0.012962962962962963,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 11,
+      "mode": "MixedAuth",
+      "iou": 0.745518285395586,
+      "sky_lost": 0.04475483492869701,
+      "leaf_opened": 0.08801169590643275,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 11,
+      "mode": "PatchAuth",
+      "iou": 0.738647114474929,
+      "sky_lost": 0.04735299863254542,
+      "leaf_opened": 0.0868421052631579,
+      "largest_new_occlusion_px": 71
+    },
+    {
+      "frame": 12,
+      "mode": "FarAuth",
+      "iou": 0.9698737566947208,
+      "sky_lost": 0.003614106674438939,
+      "leaf_opened": 0.012560856864654333,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 12,
+      "mode": "MixedAuth",
+      "iou": 0.7477082502989238,
+      "sky_lost": 0.04420479937821821,
+      "leaf_opened": 0.0866601752677702,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 12,
+      "mode": "PatchAuth",
+      "iou": 0.7405422446406053,
+      "sky_lost": 0.046983386767706206,
+      "leaf_opened": 0.08510223953261928,
+      "largest_new_occlusion_px": 73
+    },
+    {
+      "frame": 13,
+      "mode": "FarAuth",
+      "iou": 0.9706896551724138,
+      "sky_lost": 0.0033815298507462684,
+      "leaf_opened": 0.012857977790765635,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 13,
+      "mode": "MixedAuth",
+      "iou": 0.7481813094571909,
+      "sky_lost": 0.04359064054726368,
+      "leaf_opened": 0.08834989285018507,
+      "largest_new_occlusion_px": 60
+    },
+    {
+      "frame": 13,
+      "mode": "PatchAuth",
+      "iou": 0.7410128782491902,
+      "sky_lost": 0.04646688432835821,
+      "leaf_opened": 0.08640171439703877,
+      "largest_new_occlusion_px": 72
+    },
+    {
+      "frame": 14,
+      "mode": "FarAuth",
+      "iou": 0.9697520819373983,
+      "sky_lost": 0.003594745841753459,
+      "leaf_opened": 0.012765542779185344,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 14,
+      "mode": "MixedAuth",
+      "iou": 0.7485207100591716,
+      "sky_lost": 0.043603295507539254,
+      "leaf_opened": 0.0877996491911908,
+      "largest_new_occlusion_px": 60
+    },
+    {
+      "frame": 14,
+      "mode": "PatchAuth",
+      "iou": 0.740506828767664,
+      "sky_lost": 0.046731695942794964,
+      "leaf_opened": 0.08594815825375171,
+      "largest_new_occlusion_px": 71
+    },
+    {
+      "frame": 15,
+      "mode": "FarAuth",
+      "iou": 0.9690354841811712,
+      "sky_lost": 0.0036679087098276664,
+      "leaf_opened": 0.013026444662095984,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 15,
+      "mode": "MixedAuth",
+      "iou": 0.7467147435897435,
+      "sky_lost": 0.04405371836671324,
+      "leaf_opened": 0.08726738491674829,
+      "largest_new_occlusion_px": 59
+    },
+    {
+      "frame": 15,
+      "mode": "PatchAuth",
+      "iou": 0.7403708987161198,
+      "sky_lost": 0.046731873932619156,
+      "leaf_opened": 0.08501469147894221,
+      "largest_new_occlusion_px": 71
+    },
+    {
+      "frame": 16,
+      "mode": "FarAuth",
+      "iou": 0.9666634643097319,
+      "sky_lost": 0.003981109246321377,
+      "leaf_opened": 0.014012738853503185,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 16,
+      "mode": "MixedAuth",
+      "iou": 0.745851038242604,
+      "sky_lost": 0.044260567503220015,
+      "leaf_opened": 0.08838804507594317,
+      "largest_new_occlusion_px": 59
+    },
+    {
+      "frame": 16,
+      "mode": "PatchAuth",
+      "iou": 0.7402174775775855,
+      "sky_lost": 0.04671948792006557,
+      "leaf_opened": 0.08613424791768741,
+      "largest_new_occlusion_px": 69
+    },
+    {
+      "frame": 17,
+      "mode": "FarAuth",
+      "iou": 0.9669365721997301,
+      "sky_lost": 0.004289084280506112,
+      "leaf_opened": 0.012113452826472327,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 17,
+      "mode": "MixedAuth",
+      "iou": 0.7484697164948454,
+      "sky_lost": 0.0440995847386583,
+      "leaf_opened": 0.08479416978530628,
+      "largest_new_occlusion_px": 58
+    },
+    {
+      "frame": 17,
+      "mode": "PatchAuth",
+      "iou": 0.7399299474605955,
+      "sky_lost": 0.04694597703390326,
+      "leaf_opened": 0.08459720307268072,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 18,
+      "mode": "FarAuth",
+      "iou": 0.9652744284749687,
+      "sky_lost": 0.004464285714285714,
+      "leaf_opened": 0.012921680804892484,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 18,
+      "mode": "MixedAuth",
+      "iou": 0.7469529421260795,
+      "sky_lost": 0.04388256394260761,
+      "leaf_opened": 0.08719668573683172,
+      "largest_new_occlusion_px": 57
+    },
+    {
+      "frame": 18,
+      "mode": "PatchAuth",
+      "iou": 0.7391443167305236,
+      "sky_lost": 0.04659232688708671,
+      "leaf_opened": 0.0866048530282107,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 19,
+      "mode": "FarAuth",
+      "iou": 0.9656168737359144,
+      "sky_lost": 0.0044621110266752405,
+      "leaf_opened": 0.012605869608036242,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 19,
+      "mode": "MixedAuth",
+      "iou": 0.7488698740716823,
+      "sky_lost": 0.0435299390113209,
+      "leaf_opened": 0.08636990348631081,
+      "largest_new_occlusion_px": 60
+    },
+    {
+      "frame": 19,
+      "mode": "PatchAuth",
+      "iou": 0.7396779850151443,
+      "sky_lost": 0.04660860076771692,
+      "leaf_opened": 0.08607445341737247,
+      "largest_new_occlusion_px": 66
+    },
+    {
+      "frame": 20,
+      "mode": "FarAuth",
+      "iou": 0.9687257939581719,
+      "sky_lost": 0.00397405177955701,
+      "leaf_opened": 0.011754247333069933,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 20,
+      "mode": "MixedAuth",
+      "iou": 0.7510134587319605,
+      "sky_lost": 0.04305222761186761,
+      "leaf_opened": 0.08504543658632951,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 20,
+      "mode": "PatchAuth",
+      "iou": 0.7405837664934026,
+      "sky_lost": 0.04638341807414334,
+      "leaf_opened": 0.08524298696167523,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 21,
+      "mode": "FarAuth",
+      "iou": 0.968731848983543,
+      "sky_lost": 0.003778312875628903,
+      "leaf_opened": 0.012824306994179737,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 21,
+      "mode": "MixedAuth",
+      "iou": 0.7509519565745767,
+      "sky_lost": 0.043186311935944875,
+      "leaf_opened": 0.0856269113149847,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 21,
+      "mode": "PatchAuth",
+      "iou": 0.74144,
+      "sky_lost": 0.046259861788140406,
+      "leaf_opened": 0.08572555983032455,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 22,
+      "mode": "FarAuth",
+      "iou": 0.9698032339762322,
+      "sky_lost": 0.0036959540059057043,
+      "leaf_opened": 0.012007541927160862,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 22,
+      "mode": "MixedAuth",
+      "iou": 0.7496746909564086,
+      "sky_lost": 0.04339323777304105,
+      "leaf_opened": 0.08524362409447256,
+      "largest_new_occlusion_px": 60
+    },
+    {
+      "frame": 22,
+      "mode": "PatchAuth",
+      "iou": 0.7405948553054662,
+      "sky_lost": 0.046209202729921586,
+      "leaf_opened": 0.08573980351295028,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 23,
+      "mode": "FarAuth",
+      "iou": 0.969708775689101,
+      "sky_lost": 0.003848332714735012,
+      "leaf_opened": 0.011320754716981131,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 23,
+      "mode": "MixedAuth",
+      "iou": 0.7510789023695139,
+      "sky_lost": 0.04319118595065539,
+      "leaf_opened": 0.08401191658391262,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 23,
+      "mode": "PatchAuth",
+      "iou": 0.7431606050852912,
+      "sky_lost": 0.04606278447383329,
+      "leaf_opened": 0.08282025819265144,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 24,
+      "mode": "FarAuth",
+      "iou": 0.9687378262563303,
+      "sky_lost": 0.003904877191612324,
+      "leaf_opened": 0.012018275725069527,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 24,
+      "mode": "MixedAuth",
+      "iou": 0.7502034836399154,
+      "sky_lost": 0.04330508805498067,
+      "leaf_opened": 0.08452522844656336,
+      "largest_new_occlusion_px": 63
+    },
+    {
+      "frame": 24,
+      "mode": "PatchAuth",
+      "iou": 0.7423352377886859,
+      "sky_lost": 0.04605802647506736,
+      "leaf_opened": 0.08373063170441002,
+      "largest_new_occlusion_px": 69
+    },
+    {
+      "frame": 25,
+      "mode": "FarAuth",
+      "iou": 0.9687225957322421,
+      "sky_lost": 0.0036502049580324028,
+      "leaf_opened": 0.013298928146089718,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 25,
+      "mode": "MixedAuth",
+      "iou": 0.7494712868065723,
+      "sky_lost": 0.04329494436853406,
+      "leaf_opened": 0.08554982135768162,
+      "largest_new_occlusion_px": 63
+    },
+    {
+      "frame": 25,
+      "mode": "PatchAuth",
+      "iou": 0.741413978927049,
+      "sky_lost": 0.046008198321296115,
+      "leaf_opened": 0.0851528384279476,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 26,
+      "mode": "FarAuth",
+      "iou": 0.9681111219798494,
+      "sky_lost": 0.0036675055110122704,
+      "leaf_opened": 0.013751868460388639,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 26,
+      "mode": "MixedAuth",
+      "iou": 0.7519849390193992,
+      "sky_lost": 0.0425664735373871,
+      "leaf_opened": 0.08450423517688092,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 26,
+      "mode": "PatchAuth",
+      "iou": 0.7423997412677878,
+      "sky_lost": 0.045512182751019294,
+      "leaf_opened": 0.08500249128051819,
+      "largest_new_occlusion_px": 68
+    },
+    {
+      "frame": 27,
+      "mode": "FarAuth",
+      "iou": 0.9670555936856554,
+      "sky_lost": 0.003941253750073531,
+      "leaf_opened": 0.013502700540108022,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 27,
+      "mode": "MixedAuth",
+      "iou": 0.7511887194622069,
+      "sky_lost": 0.04313810074707347,
+      "leaf_opened": 0.08351670334066813,
+      "largest_new_occlusion_px": 63
+    },
+    {
+      "frame": 27,
+      "mode": "PatchAuth",
+      "iou": 0.7410916747651441,
+      "sky_lost": 0.04607933488891939,
+      "leaf_opened": 0.08471694338867773,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 28,
+      "mode": "FarAuth",
+      "iou": 0.9687222496299951,
+      "sky_lost": 0.0038999089361365165,
+      "leaf_opened": 0.012074864157778226,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 28,
+      "mode": "MixedAuth",
+      "iou": 0.7524964925311546,
+      "sky_lost": 0.04313655620224096,
+      "leaf_opened": 0.08251157174481787,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 28,
+      "mode": "PatchAuth",
+      "iou": 0.744165170556553,
+      "sky_lost": 0.045848675614681075,
+      "leaf_opened": 0.08241094787683638,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 29,
+      "mode": "FarAuth",
+      "iou": 0.9676938369781312,
+      "sky_lost": 0.0039564004668552555,
+      "leaf_opened": 0.012677484787018255,
+      "largest_new_occlusion_px": 3
+    },
+    {
+      "frame": 29,
+      "mode": "MixedAuth",
+      "iou": 0.74927379865549,
+      "sky_lost": 0.04330280310973077,
+      "leaf_opened": 0.08438133874239351,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 29,
+      "mode": "PatchAuth",
+      "iou": 0.7423196977164449,
+      "sky_lost": 0.045775553401515304,
+      "leaf_opened": 0.08346855983772819,
+      "largest_new_occlusion_px": 66
+    },
+    {
+      "frame": 30,
+      "mode": "FarAuth",
+      "iou": 0.9717806041335453,
+      "sky_lost": 0.0034813051944220445,
+      "leaf_opened": 0.010822291898452513,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 30,
+      "mode": "MixedAuth",
+      "iou": 0.7506213753106876,
+      "sky_lost": 0.04293609739787188,
+      "leaf_opened": 0.08364519065439466,
+      "largest_new_occlusion_px": 66
+    },
+    {
+      "frame": 30,
+      "mode": "PatchAuth",
+      "iou": 0.7437812987439455,
+      "sky_lost": 0.04511928879098401,
+      "leaf_opened": 0.08364519065439466,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 31,
+      "mode": "FarAuth",
+      "iou": 0.9696099782221342,
+      "sky_lost": 0.0038325529939350835,
+      "leaf_opened": 0.011404925312878482,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 31,
+      "mode": "MixedAuth",
+      "iou": 0.7509521443947673,
+      "sky_lost": 0.04286927833422233,
+      "leaf_opened": 0.08457811869196609,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 31,
+      "mode": "PatchAuth",
+      "iou": 0.7432365961633055,
+      "sky_lost": 0.04523992967067702,
+      "leaf_opened": 0.08498183286233346,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 32,
+      "mode": "FarAuth",
+      "iou": 0.9695592014232062,
+      "sky_lost": 0.0036349987158971926,
+      "leaf_opened": 0.012482383732635393,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 32,
+      "mode": "MixedAuth",
+      "iou": 0.7512812035047115,
+      "sky_lost": 0.042750745767399595,
+      "leaf_opened": 0.08506140527481378,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 32,
+      "mode": "PatchAuth",
+      "iou": 0.7440071995418474,
+      "sky_lost": 0.04522017424287323,
+      "leaf_opened": 0.08455808335011072,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 33,
+      "mode": "FarAuth",
+      "iou": 0.9690988835725678,
+      "sky_lost": 0.003611889630126712,
+      "leaf_opened": 0.012894710122855112,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 33,
+      "mode": "MixedAuth",
+      "iou": 0.748793877890534,
+      "sky_lost": 0.042888722220029214,
+      "leaf_opened": 0.08599857853589196,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 33,
+      "mode": "PatchAuth",
+      "iou": 0.7408473879062114,
+      "sky_lost": 0.04551375675995737,
+      "leaf_opened": 0.08569397908417098,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 34,
+      "mode": "FarAuth",
+      "iou": 0.9685471792311533,
+      "sky_lost": 0.00382861992066468,
+      "leaf_opened": 0.012320537623459932,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 34,
+      "mode": "MixedAuth",
+      "iou": 0.7521310379408324,
+      "sky_lost": 0.04233190582384401,
+      "leaf_opened": 0.08359637511455045,
+      "largest_new_occlusion_px": 63
+    },
+    {
+      "frame": 34,
+      "mode": "PatchAuth",
+      "iou": 0.7449764326469859,
+      "sky_lost": 0.044838270411083264,
+      "leaf_opened": 0.08267997148966501,
+      "largest_new_occlusion_px": 63
+    },
+    {
+      "frame": 35,
+      "mode": "FarAuth",
+      "iou": 0.967703109327984,
+      "sky_lost": 0.003926598263614838,
+      "leaf_opened": 0.012588271415412957,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 35,
+      "mode": "MixedAuth",
+      "iou": 0.7522488440521228,
+      "sky_lost": 0.041910023677979476,
+      "leaf_opened": 0.0842288404462184,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 35,
+      "mode": "PatchAuth",
+      "iou": 0.7433510638297872,
+      "sky_lost": 0.044613259668508286,
+      "leaf_opened": 0.08463821512639444,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 36,
+      "mode": "FarAuth",
+      "iou": 0.9690402476780186,
+      "sky_lost": 0.0037291346040014208,
+      "leaf_opened": 0.012316775244299675,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 36,
+      "mode": "MixedAuth",
+      "iou": 0.7512979400435438,
+      "sky_lost": 0.04178998460992068,
+      "leaf_opened": 0.08672638436482084,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 36,
+      "mode": "PatchAuth",
+      "iou": 0.7420743315950666,
+      "sky_lost": 0.04453257566788998,
+      "leaf_opened": 0.08743892508143322,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 37,
+      "mode": "FarAuth",
+      "iou": 0.9679608743387563,
+      "sky_lost": 0.0035703718315415723,
+      "leaf_opened": 0.014230534661516568,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 37,
+      "mode": "MixedAuth",
+      "iou": 0.7553727333781061,
+      "sky_lost": 0.04091133247854818,
+      "leaf_opened": 0.08538320796909941,
+      "largest_new_occlusion_px": 64
+    },
+    {
+      "frame": 37,
+      "mode": "PatchAuth",
+      "iou": 0.7460593993695039,
+      "sky_lost": 0.043712397672354276,
+      "leaf_opened": 0.08589144134986786,
+      "largest_new_occlusion_px": 65
+    },
+    {
+      "frame": 38,
+      "mode": "FarAuth",
+      "iou": 0.9703355972832601,
+      "sky_lost": 0.003667724028548771,
+      "leaf_opened": 0.011397171059326345,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 38,
+      "mode": "MixedAuth",
+      "iou": 0.7530988274706868,
+      "sky_lost": 0.041891356066613795,
+      "leaf_opened": 0.08496998066551338,
+      "largest_new_occlusion_px": 62
+    },
+    {
+      "frame": 38,
+      "mode": "PatchAuth",
+      "iou": 0.744058955038503,
+      "sky_lost": 0.044607454401268835,
+      "leaf_opened": 0.08558054340083443,
+      "largest_new_occlusion_px": 67
+    },
+    {
+      "frame": 39,
+      "mode": "FarAuth",
+      "iou": 0.9678064387122576,
+      "sky_lost": 0.0037676421338011324,
+      "leaf_opened": 0.013553449505757669,
+      "largest_new_occlusion_px": 2
+    },
+    {
+      "frame": 39,
+      "mode": "MixedAuth",
+      "iou": 0.7517189334227737,
+      "sky_lost": 0.04212184036360737,
+      "leaf_opened": 0.08641597880362784,
+      "largest_new_occlusion_px": 61
+    },
+    {
+      "frame": 39,
+      "mode": "PatchAuth",
+      "iou": 0.7447091044899992,
+      "sky_lost": 0.04457379794274779,
+      "leaf_opened": 0.08560073372057475,
+      "largest_new_occlusion_px": 66
+    }
+  ]
+}

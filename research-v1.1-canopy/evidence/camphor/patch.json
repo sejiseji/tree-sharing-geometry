@@ -1,0 +1,22 @@
+{
+  "Base": {
+    "opaque_patches": 1035,
+    "cutout_patches": 3107,
+    "discarded_patches": 938,
+    "groups_with_opaque": 53,
+    "atlas_opaque_area": 8.1899999999999,
+    "atlas_retained_area": 48.895000000003215,
+    "opaque_triangles": 2069,
+    "cutout_triangles": 5127
+  },
+  "Auth": {
+    "opaque_patches": 1504,
+    "cutout_patches": 3080,
+    "discarded_patches": 832,
+    "groups_with_opaque": 56,
+    "atlas_opaque_area": 13.205000000000132,
+    "atlas_retained_area": 49.80000000000344,
+    "opaque_triangles": 3004,
+    "cutout_triangles": 4984
+  }
+}

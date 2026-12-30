@@ -1,0 +1,14 @@
+config_version=5
+[application]
+config/name="TSG porous crown trial"
+run/main_scene="res://Lab.tscn"
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=720
+window/size/window_width_override=720
+window/size/window_height_override=720
+window/vsync/vsync_mode=0
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+environment/defaults/default_clear_color=Color(0.64,0.77,0.91,1)

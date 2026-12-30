@@ -40,3 +40,16 @@ The term “DLFS-D” in the depth experiment denotes the optional nearest-depth
 ## Versioning / 版管理
 
 Keep the stable method ID and original term in all references. A redefinition must state the previous version, changed assumptions, compatibility/rollback semantics, and tests. Display aliases do not change an implementation contract. The initial v1.0 finite-tree prototype is historical evidence; later Canopy-based work is not silently substituted for its original artifacts.
+
+## v1.1 research preview / 追加研究候補（v1.0外）
+
+[Extended definition map](docs/media/v1-overview/05-definition-map-candidates-en.png) / [日本語の統合定義](research-v1.1-canopy/TSG-Definitions-2026-12-30.ja.md)
+
+| Candidate ID | English / 日本語 | Scope |
+|---|---|---|
+| TSG-U06 | Foliage Density Layout / 葉群粗密配置 | Authored layout with fixed tips and preserved record count / 造形側の候補 |
+| TSG-V01-B | Four-stage observation contract / 四段階観測契約 | V01 selection policy, integrated switching not implemented / V01選択方針 |
+| TSG-V03 | PCGS / Porous Crown Group Sharing / 透過樹冠群共有 | Local crown proxy and representative leaves / 観測側の候補 |
+| TSG-V03-A | Opaque/cutout patch partition / 不透明・透過パッチ分割 | V03 submode; proxy coverage is not an arbitrary-view certificate / V03下位方式 |
+
+These are research candidates outside the v1.0 tag; the stable IDs and original contracts of v1.0 remain unchanged.

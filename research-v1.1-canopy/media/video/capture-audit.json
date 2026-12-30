@@ -1,0 +1,50 @@
+{
+  "camphor": {
+    "frames": 480,
+    "all_bounds": [
+      212,
+      524,
+      252,
+      513
+    ],
+    "no_subject_clip": true,
+    "original_matching_phase_exact_frames": 157,
+    "original_matching_phase_max_rgb_error": 2
+  },
+  "pine": {
+    "frames": 480,
+    "all_bounds": [
+      194,
+      527,
+      225,
+      512
+    ],
+    "no_subject_clip": true,
+    "original_matching_phase_exact_frames": 157,
+    "original_matching_phase_max_rgb_error": 2
+  },
+  "ginkgo": {
+    "frames": 480,
+    "all_bounds": [
+      179,
+      546,
+      237,
+      478
+    ],
+    "no_subject_clip": true,
+    "original_matching_phase_exact_frames": 157,
+    "original_matching_phase_max_rgb_error": 2
+  },
+  "cedar": {
+    "frames": 480,
+    "all_bounds": [
+      189,
+      538,
+      273,
+      440
+    ],
+    "no_subject_clip": true,
+    "original_matching_phase_exact_frames": 157,
+    "original_matching_phase_max_rgb_error": 2
+  }
+}

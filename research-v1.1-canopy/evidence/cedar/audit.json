@@ -1,0 +1,26 @@
+{
+  "species": "cedar",
+  "height": 10.802582,
+  "wood_vertices": 8879,
+  "wood_triangles": 14938,
+  "groups": 67,
+  "sprigs": 2587,
+  "tip_identical": 631,
+  "translated": 1956,
+  "max_shift_m": 0.7246105774531586,
+  "rigid_translation_residual_m": 1.7763568394002505e-15,
+  "foliage_triangles": 579488,
+  "lod_triangles": 144872,
+  "nearest_neighbor_mean_m": [
+    0.21099952971063035,
+    0.1934012937386769
+  ],
+  "nearest_neighbor_median_m": [
+    0.20806866979606695,
+    0.1886899613324628
+  ],
+  "nearest_neighbor_below_0_15_m": [
+    578,
+    743
+  ]
+}

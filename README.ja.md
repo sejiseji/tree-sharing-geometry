@@ -6,6 +6,16 @@ TSGは、ゲーム・映像向けの有限な三次元樹形造形を対象と�
 
 この研究は、既存の植物モデリング・DAG圧縮・インスタンシング・LOD・画像ベース描画を置き換える新理論として主張するものではありません。初期の単純な樹形が自然な造形に結び付かなかった反例を踏まえ、以前のCanopy実モデルの形状規則、器官間の接続、独立計測、描画比較から積み直しています。
 
+## 定義系統と解説図
+
+![公開済みv1.0の定義系統](docs/media/v1-overview/04-definition-map-ja.png)
+
+実描画を用いた解説： [幹・枝・葉・根の構成](docs/media/v1-overview/01-structure-ja.png) ／ [近隣環境・成長・剪定](docs/media/v1-overview/02-environment-growth-ja.png) ／ [視点LOD・奥行き代理](docs/media/v1-overview/03-observation-ja.png)。 [図版の出典と再生成](docs/media/v1-overview/SOURCES.md)。
+
+### v1.1 追加研究プレビュー
+
+[v1.1 葉群粗密配置と観測LOD](research-v1.1-canopy/README.ja.md) は四樹種の実描画・性能比較と[追加候補を含んだ定義系統図](docs/media/v1-overview/05-definition-map-candidates-ja.png) を収録。既存のv1.0の固定タグは維持し、四段階自動切替は設計段階です。
+
 ## 1. 共通モデル
 
 個体の状態を `S_i = (T_i, B_i, L_i, R_i, E_i, X_i)` と分けます。

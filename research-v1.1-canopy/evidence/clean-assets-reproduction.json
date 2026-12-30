@@ -1,0 +1,34 @@
+{
+  "camphor": {
+    "frozen_input_sha256": "f465aa946043b78e8d75f90639f1e72027302ee2ef8f9324a5121b1f933baec5",
+    "geometry_and_patch_counts_match": true,
+    "catalog_sha256": "083940b389bb8d255daa06d79d09ce19f5c98d04a74e2d936a693c760a92e4e9",
+    "patch_sha256": "6615edeb93469deaa7058b90e2fc87ed5499f66ad46639270e0db8ff91eca3c5",
+    "catalog_exact_sha256_match": true,
+    "patch_exact_sha256_match": true
+  },
+  "pine": {
+    "frozen_input_sha256": "9e4bd7b458bbde28cd122e9711e69ec20edf9d03c346884281440a1187f74311",
+    "geometry_and_patch_counts_match": true,
+    "catalog_sha256": "1352e8234ab965e9f926b663662779ee2253dfcbeea88a5664689cffafbcca00",
+    "patch_sha256": "42286a5453cbc9dc83bcc12138645a340d7ce6ebcd379c0ef2937941b80f0539",
+    "catalog_exact_sha256_match": true,
+    "patch_exact_sha256_match": true
+  },
+  "ginkgo": {
+    "frozen_input_sha256": "4f5c9b67e51cc0d63aabeb3778e4b0c5c08acaa6b9ab0d7ca1d4351e8c96f1db",
+    "geometry_and_patch_counts_match": true,
+    "catalog_sha256": "0ca43848c5deb1b2dd110e87a60444476e00dd5426f01adaef79d10c15b05892",
+    "patch_sha256": "defc980a2aac4de8b78a090dc9a3b2373a2406a61d013f96fb4d6f9057dee2cf",
+    "catalog_exact_sha256_match": true,
+    "patch_exact_sha256_match": true
+  },
+  "cedar": {
+    "frozen_input_sha256": "94b958c13ff867ce7e68bcca7485fd7691cfe5138da3c2645e8751a34e43183a",
+    "geometry_and_patch_counts_match": true,
+    "catalog_sha256": "52f45148cc63a18e3f35130ee9c3b71698f0122bd1da69434411a7f88d4bc328",
+    "patch_sha256": "56ba1a810a58a4bff22a96bc9100eebd92907bfa5188a63ba3ea1cd9e6a04309",
+    "catalog_exact_sha256_match": true,
+    "patch_exact_sha256_match": true
+  }
+}

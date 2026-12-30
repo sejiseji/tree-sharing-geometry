@@ -6,6 +6,16 @@ TSG is an AI-assisted research prototype for finite three-dimensional tree model
 
 The project does not claim to replace established plant modeling, DAG compression, instancing, level-of-detail systems, or image-based rendering. Early skeletal trials yielded visually unconvincing results. Later trials build on the earlier Canopy meshes, their organ-level geometry rules, explicit attachment conditions, independent measurements, and rendered comparisons.
 
+## Definition map and visual guides
+
+![Published v1.0 definition map](docs/media/v1-overview/04-definition-map-en.png)
+
+Explanations using actual renders: [trunk, branches, leaves and roots](docs/media/v1-overview/01-structure-en.png) / [environment, growth and pruning](docs/media/v1-overview/02-environment-growth-en.png) / [view-conditioned LOD and depth proxy](docs/media/v1-overview/03-observation-en.png). [Figure sources and regeneration](docs/media/v1-overview/SOURCES.md).
+
+### v1.1 research preview
+
+[Canopy density layout and view-conditioned LOD](research-v1.1-canopy/README.md) adds four-species render and performance comparisons, as well as an [extended definition map](docs/media/v1-overview/05-definition-map-candidates-en.png). The v1.0 pinned tag is preserved; four-stage automatic switching remains a design candidate.
+
 ## 1. Common model
 
 An individual tree has state `S_i = (T_i, B_i, L_i, R_i, E_i, X_i)`:

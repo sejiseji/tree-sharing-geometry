@@ -1,0 +1,26 @@
+{
+  "camphor": {
+    "plain_sha256": "f465aa946043b78e8d75f90639f1e72027302ee2ef8f9324a5121b1f933baec5",
+    "compressed_sha256": "8e881525fb6780d7ef5f409324ff989204d49ce0fad23799793bd55edd2260f4",
+    "plain_bytes": 93431443,
+    "compressed_bytes": 12372513
+  },
+  "pine": {
+    "plain_sha256": "9e4bd7b458bbde28cd122e9711e69ec20edf9d03c346884281440a1187f74311",
+    "compressed_sha256": "24d33855864434301d2838fcd18bc4aa5db648e55f7ce16e659ee173fc4eda72",
+    "plain_bytes": 58271283,
+    "compressed_bytes": 14322261
+  },
+  "ginkgo": {
+    "plain_sha256": "4f5c9b67e51cc0d63aabeb3778e4b0c5c08acaa6b9ab0d7ca1d4351e8c96f1db",
+    "compressed_sha256": "2612be8795545aec98ce5eea0b9f036b97a01b39c776c8e3daa001d133be046b",
+    "plain_bytes": 29501988,
+    "compressed_bytes": 6914772
+  },
+  "cedar": {
+    "plain_sha256": "94b958c13ff867ce7e68bcca7485fd7691cfe5138da3c2645e8751a34e43183a",
+    "compressed_sha256": "5e8b3313989a89e29f6c7acba8567eb6d9ea1ac5f45b75a5751804ad2c5ae548",
+    "plain_bytes": 67743948,
+    "compressed_bytes": 20187724
+  }
+}

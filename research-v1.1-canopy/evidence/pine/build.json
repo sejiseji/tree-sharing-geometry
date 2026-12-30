@@ -1,0 +1,1642 @@
+{
+  "species": "pine",
+  "height": 10.14097,
+  "wood_triangles": 60368,
+  "leaves": 5600,
+  "groups": 80,
+  "tip_leaves": 560,
+  "variants": {
+    "Base": {
+      "triangles": {
+        "Full": 784000,
+        "Far": 78400,
+        "Solid": 17010,
+        "Cut": 6400,
+        "CoreOnly": 0,
+        "CoreMix": 78400
+      },
+      "opaque_cores": 0,
+      "opaque_replaced": 0,
+      "porous_shells": 80,
+      "porous_replaced": 4385,
+      "groups": [
+        {
+          "group": 0,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4792751736111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 1,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5416666666666666,
+          "porous_replaced": 56
+        },
+        {
+          "group": 2,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4916449652777778,
+          "porous_replaced": 55
+        },
+        {
+          "group": 3,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3450520833333333,
+          "porous_replaced": 55
+        },
+        {
+          "group": 4,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3259548611111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 5,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3780381944444444,
+          "porous_replaced": 56
+        },
+        {
+          "group": 6,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4564887152777778,
+          "porous_replaced": 55
+        },
+        {
+          "group": 7,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5137803819444444,
+          "porous_replaced": 54
+        },
+        {
+          "group": 8,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2799479166666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 9,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3569878472222222,
+          "porous_replaced": 56
+        },
+        {
+          "group": 10,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2881944444444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 11,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2969835069444444,
+          "porous_replaced": 54
+        },
+        {
+          "group": 12,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4679904513888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 13,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3751085069444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 14,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3718532986111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 15,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3692491319444444,
+          "porous_replaced": 56
+        },
+        {
+          "group": 16,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3259548611111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 17,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3611111111111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 18,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4559461805555556,
+          "porous_replaced": 55
+        },
+        {
+          "group": 19,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3934461805555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 20,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3293185763888889,
+          "porous_replaced": 56
+        },
+        {
+          "group": 21,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.60546875,
+          "porous_replaced": 53
+        },
+        {
+          "group": 22,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3428819444444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 23,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3792317708333333,
+          "porous_replaced": 55
+        },
+        {
+          "group": 24,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2939453125,
+          "porous_replaced": 53
+        },
+        {
+          "group": 25,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.6001519097222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 26,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3544921875,
+          "porous_replaced": 54
+        },
+        {
+          "group": 27,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5130208333333334,
+          "porous_replaced": 56
+        },
+        {
+          "group": 28,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4010416666666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 29,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4144965277777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 30,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3291015625,
+          "porous_replaced": 55
+        },
+        {
+          "group": 31,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2932942708333333,
+          "porous_replaced": 56
+        },
+        {
+          "group": 32,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4844835069444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 33,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3821614583333333,
+          "porous_replaced": 53
+        },
+        {
+          "group": 34,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5448133680555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 35,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3610026041666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 36,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4261067708333333,
+          "porous_replaced": 55
+        },
+        {
+          "group": 37,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5478515625,
+          "porous_replaced": 54
+        },
+        {
+          "group": 38,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5239800347222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 39,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3828125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 40,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4353298611111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 41,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5536024305555556,
+          "porous_replaced": 55
+        },
+        {
+          "group": 42,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3159722222222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 43,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3553602430555556,
+          "porous_replaced": 56
+        },
+        {
+          "group": 44,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3650173611111111,
+          "porous_replaced": 56
+        },
+        {
+          "group": 45,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4076605902777778,
+          "porous_replaced": 55
+        },
+        {
+          "group": 46,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3480902777777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 47,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4212239583333333,
+          "porous_replaced": 54
+        },
+        {
+          "group": 48,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3988715277777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 49,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3753255208333333,
+          "porous_replaced": 56
+        },
+        {
+          "group": 50,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3282335069444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 51,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4728732638888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 52,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2928602430555556,
+          "porous_replaced": 55
+        },
+        {
+          "group": 53,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3893229166666667,
+          "porous_replaced": 56
+        },
+        {
+          "group": 54,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4099392361111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 55,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3804253472222222,
+          "porous_replaced": 54
+        },
+        {
+          "group": 56,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4688585069444444,
+          "porous_replaced": 55
+        },
+        {
+          "group": 57,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4925130208333333,
+          "porous_replaced": 54
+        },
+        {
+          "group": 58,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4689670138888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 59,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3356119791666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 60,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.5634765625,
+          "porous_replaced": 54
+        },
+        {
+          "group": 61,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4982638888888889,
+          "porous_replaced": 56
+        },
+        {
+          "group": 62,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3192274305555556,
+          "porous_replaced": 56
+        },
+        {
+          "group": 63,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2814670138888889,
+          "porous_replaced": 55
+        },
+        {
+          "group": 64,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4559461805555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 65,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3294270833333333,
+          "porous_replaced": 56
+        },
+        {
+          "group": 66,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3756510416666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 67,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3579644097222222,
+          "porous_replaced": 56
+        },
+        {
+          "group": 68,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.494140625,
+          "porous_replaced": 55
+        },
+        {
+          "group": 69,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.447265625,
+          "porous_replaced": 54
+        },
+        {
+          "group": 70,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4422743055555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 71,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4434678819444444,
+          "porous_replaced": 54
+        },
+        {
+          "group": 72,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3271484375,
+          "porous_replaced": 55
+        },
+        {
+          "group": 73,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4375,
+          "porous_replaced": 55
+        },
+        {
+          "group": 74,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4453125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 75,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3986545138888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 76,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3680555555555556,
+          "porous_replaced": 55
+        },
+        {
+          "group": 77,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3323567708333333,
+          "porous_replaced": 56
+        },
+        {
+          "group": 78,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3426649305555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 79,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2107204861111111,
+          "porous_replaced": 56
+        }
+      ]
+    },
+    "Auth": {
+      "triangles": {
+        "Full": 784000,
+        "Far": 78400,
+        "Solid": 17794,
+        "Cut": 6400,
+        "CoreOnly": 0,
+        "CoreMix": 78400
+      },
+      "opaque_cores": 0,
+      "opaque_replaced": 0,
+      "porous_shells": 80,
+      "porous_replaced": 4329,
+      "groups": [
+        {
+          "group": 0,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3284505208333333,
+          "porous_replaced": 54
+        },
+        {
+          "group": 1,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2727864583333333,
+          "porous_replaced": 54
+        },
+        {
+          "group": 2,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2711588541666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 3,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2692057291666667,
+          "porous_replaced": 53
+        },
+        {
+          "group": 4,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.19270833333333334,
+          "porous_replaced": 55
+        },
+        {
+          "group": 5,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.22721354166666666,
+          "porous_replaced": 56
+        },
+        {
+          "group": 6,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2655164930555556,
+          "porous_replaced": 55
+        },
+        {
+          "group": 7,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2658420138888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 8,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.1765407986111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 9,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2314453125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 10,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.23274739583333334,
+          "porous_replaced": 54
+        },
+        {
+          "group": 11,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.22645399305555555,
+          "porous_replaced": 52
+        },
+        {
+          "group": 12,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3651258680555556,
+          "porous_replaced": 53
+        },
+        {
+          "group": 13,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2578125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 14,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2175564236111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 15,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.23209635416666666,
+          "porous_replaced": 55
+        },
+        {
+          "group": 16,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2199435763888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 17,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2553168402777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 18,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3397352430555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 19,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3009982638888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 20,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.17805989583333334,
+          "porous_replaced": 55
+        },
+        {
+          "group": 21,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.37890625,
+          "porous_replaced": 53
+        },
+        {
+          "group": 22,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.20865885416666666,
+          "porous_replaced": 54
+        },
+        {
+          "group": 23,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.23046875,
+          "porous_replaced": 55
+        },
+        {
+          "group": 24,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.22037760416666666,
+          "porous_replaced": 53
+        },
+        {
+          "group": 25,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3570963541666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 26,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3594835069444444,
+          "porous_replaced": 53
+        },
+        {
+          "group": 27,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2994791666666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 28,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.26953125,
+          "porous_replaced": 55
+        },
+        {
+          "group": 29,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2927517361111111,
+          "porous_replaced": 53
+        },
+        {
+          "group": 30,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2224392361111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 31,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2162543402777778,
+          "porous_replaced": 55
+        },
+        {
+          "group": 32,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2705078125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 33,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3199869791666667,
+          "porous_replaced": 53
+        },
+        {
+          "group": 34,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2746310763888889,
+          "porous_replaced": 54
+        },
+        {
+          "group": 35,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3192274305555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 36,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3178168402777778,
+          "porous_replaced": 55
+        },
+        {
+          "group": 37,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3408203125,
+          "porous_replaced": 54
+        },
+        {
+          "group": 38,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2972005208333333,
+          "porous_replaced": 53
+        },
+        {
+          "group": 39,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.20638020833333334,
+          "porous_replaced": 54
+        },
+        {
+          "group": 40,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2593315972222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 41,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3179253472222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 42,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.17469618055555555,
+          "porous_replaced": 54
+        },
+        {
+          "group": 43,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.20985243055555555,
+          "porous_replaced": 55
+        },
+        {
+          "group": 44,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2535807291666667,
+          "porous_replaced": 54
+        },
+        {
+          "group": 45,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.353515625,
+          "porous_replaced": 55
+        },
+        {
+          "group": 46,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3667534722222222,
+          "porous_replaced": 54
+        },
+        {
+          "group": 47,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2544487847222222,
+          "porous_replaced": 53
+        },
+        {
+          "group": 48,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3074001736111111,
+          "porous_replaced": 53
+        },
+        {
+          "group": 49,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2138671875,
+          "porous_replaced": 55
+        },
+        {
+          "group": 50,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2541232638888889,
+          "porous_replaced": 55
+        },
+        {
+          "group": 51,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2183159722222222,
+          "porous_replaced": 54
+        },
+        {
+          "group": 52,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2314453125,
+          "porous_replaced": 55
+        },
+        {
+          "group": 53,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2594401041666667,
+          "porous_replaced": 55
+        },
+        {
+          "group": 54,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2791883680555556,
+          "porous_replaced": 54
+        },
+        {
+          "group": 55,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2824435763888889,
+          "porous_replaced": 53
+        },
+        {
+          "group": 56,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.4110243055555556,
+          "porous_replaced": 53
+        },
+        {
+          "group": 57,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2392578125,
+          "porous_replaced": 53
+        },
+        {
+          "group": 58,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3897569444444444,
+          "porous_replaced": 53
+        },
+        {
+          "group": 59,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2556423611111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 60,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3672960069444444,
+          "porous_replaced": 54
+        },
+        {
+          "group": 61,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2705078125,
+          "porous_replaced": 55
+        },
+        {
+          "group": 62,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.1884765625,
+          "porous_replaced": 55
+        },
+        {
+          "group": 63,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.20182291666666666,
+          "porous_replaced": 55
+        },
+        {
+          "group": 64,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2560763888888889,
+          "porous_replaced": 53
+        },
+        {
+          "group": 65,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2333984375,
+          "porous_replaced": 53
+        },
+        {
+          "group": 66,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2515190972222222,
+          "porous_replaced": 55
+        },
+        {
+          "group": 67,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.22352430555555555,
+          "porous_replaced": 54
+        },
+        {
+          "group": 68,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2507595486111111,
+          "porous_replaced": 54
+        },
+        {
+          "group": 69,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3754340277777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 70,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3477647569444444,
+          "porous_replaced": 53
+        },
+        {
+          "group": 71,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.3158637152777778,
+          "porous_replaced": 53
+        },
+        {
+          "group": 72,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2126736111111111,
+          "porous_replaced": 55
+        },
+        {
+          "group": 73,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2336154513888889,
+          "porous_replaced": 55
+        },
+        {
+          "group": 74,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.23350694444444445,
+          "porous_replaced": 54
+        },
+        {
+          "group": 75,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2719184027777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 76,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2523871527777778,
+          "porous_replaced": 54
+        },
+        {
+          "group": 77,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.19498697916666666,
+          "porous_replaced": 55
+        },
+        {
+          "group": 78,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.2588975694444444,
+          "porous_replaced": 54
+        },
+        {
+          "group": 79,
+          "leaves": 70,
+          "opaque_core": false,
+          "core_dropped": 0,
+          "core_support_best": 0.0,
+          "porous": true,
+          "alpha_coverage": 0.16124131944444445,
+          "porous_replaced": 54
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1210 @@
+{
+  "camphor": {
+    "full_detail_comparison_28m": {
+      "iou": 0.8305163663453927,
+      "sky_lost": 0.04627139364303178,
+      "leaf_opened": 0.10649701948604919,
+      "largest_new_occlusion_px": 0
+    },
+    "static": {
+      "28:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.9210298782842282,
+        "sky_lost_mean": 0.015103229564603471,
+        "sky_lost_max": 0.016429319039614323,
+        "leaf_opened_mean": 0.05631643326403909,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7859218073410882,
+        "sky_lost_mean": 0.10183446298250777,
+        "sky_lost_max": 0.11922357194963366,
+        "leaf_opened_mean": 0.08427666528187472,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.7841920305792106,
+        "sky_lost_mean": 0.10519146932583197,
+        "sky_lost_max": 0.12283929081163374,
+        "leaf_opened_mean": 0.08198854752185818,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.919979745786084,
+        "sky_lost_mean": 0.014085705464662986,
+        "sky_lost_max": 0.016338223257570988,
+        "leaf_opened_mean": 0.05784326282614039,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7962185010365462,
+        "sky_lost_mean": 0.09934358958749717,
+        "sky_lost_max": 0.1157841717559655,
+        "leaf_opened_mean": 0.06866313041827243,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.7931540191112892,
+        "sky_lost_mean": 0.10403318368242011,
+        "sky_lost_max": 0.12170244915947868,
+        "leaf_opened_mean": 0.06591482499504102,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.9169182897271316,
+        "sky_lost_mean": 0.013832502308919538,
+        "sky_lost_max": 0.01651899684637333,
+        "leaf_opened_mean": 0.05892492800679975,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.780357183302752,
+        "sky_lost_mean": 0.08670547714900535,
+        "sky_lost_max": 0.09646581691772885,
+        "leaf_opened_mean": 0.09079685529790255,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.7794927881226602,
+        "sky_lost_mean": 0.08917715210429043,
+        "sky_lost_max": 0.09805909617612978,
+        "leaf_opened_mean": 0.08813734324876765,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.920508655431822,
+        "sky_lost_mean": 0.012149935983424558,
+        "sky_lost_max": 0.0147725610647945,
+        "leaf_opened_mean": 0.05704109236760518,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7912799023901359,
+        "sky_lost_mean": 0.08515128767314173,
+        "sky_lost_max": 0.09257159058690105,
+        "leaf_opened_mean": 0.0734843418660426,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.7888482216595264,
+        "sky_lost_mean": 0.0890156009362651,
+        "sky_lost_max": 0.09696626027785654,
+        "leaf_opened_mean": 0.07022186079285953,
+        "max_connected_false_sky_px": 0
+      }
+    },
+    "motion": {
+      "FarAuth": {
+        "n": 40,
+        "iou_mean": 0.9274086069606924,
+        "sky_lost_mean": 0.012188696611445487,
+        "sky_lost_max": 0.013406371630387775,
+        "leaf_opened_mean": 0.0532975069969712,
+        "max_connected_false_sky_px": 9
+      },
+      "MixedAuth": {
+        "n": 40,
+        "iou_mean": 0.8111643383194096,
+        "sky_lost_mean": 0.08542927824598052,
+        "sky_lost_max": 0.08848205276055932,
+        "leaf_opened_mean": 0.07053167095280274,
+        "max_connected_false_sky_px": 201
+      },
+      "PatchAuth": {
+        "n": 40,
+        "iou_mean": 0.8090075786024954,
+        "sky_lost_mean": 0.08932586013977876,
+        "sky_lost_max": 0.0924435211633342,
+        "leaf_opened_mean": 0.06762271216176903,
+        "max_connected_false_sky_px": 204
+      }
+    },
+    "gpu_ms": {
+      "FarBase:False": [
+        1.66600000858307,
+        2.09800004959106
+      ],
+      "MixedBase:False": [
+        1.32400000095367,
+        1.4190000295639
+      ],
+      "PatchBase:False": [
+        1.3289999961853,
+        1.34099996089935
+      ],
+      "FarAuth:False": [
+        1.36800003051758,
+        1.46300005912781
+      ],
+      "MixedAuth:False": [
+        1.61600005626678,
+        1.90699994564056
+      ],
+      "PatchAuth:False": [
+        1.33800005912781,
+        1.35399997234344
+      ],
+      "BlendAuth:False": [
+        1.29200005531311,
+        2.53900003433228
+      ],
+      "FarBase:True": [
+        2.87700009346008,
+        4.01800012588501
+      ],
+      "MixedBase:True": [
+        2.69600009918213,
+        4.05399990081787
+      ],
+      "PatchBase:True": [
+        2.81599998474121,
+        2.8529999256134
+      ],
+      "FarAuth:True": [
+        2.54800009727478,
+        3.26399993896484
+      ],
+      "MixedAuth:True": [
+        2.4449999332428,
+        2.49000000953674
+      ],
+      "PatchAuth:True": [
+        2.51200008392334,
+        2.56200003623962
+      ],
+      "BlendAuth:True": [
+        2.375,
+        3.2590000629425
+      ]
+    },
+    "initial_gpu_ms": {
+      "FullBase:False": [
+        2.21700000762939,
+        2.85199999809265
+      ],
+      "FarBase:False": [
+        1.35599994659424,
+        1.58000004291534
+      ],
+      "MixedBase:False": [
+        1.29299998283386,
+        1.86899995803833
+      ],
+      "FullAuth:False": [
+        2.31100010871887,
+        4.54899978637695
+      ],
+      "FarAuth:False": [
+        1.30799996852875,
+        1.58399999141693
+      ],
+      "CoreMixAuth:False": [
+        1.30200004577637,
+        1.33299994468689
+      ],
+      "MixedAuth:False": [
+        1.56400001049042,
+        1.63300001621246
+      ],
+      "BlendAuth:False": [
+        1.69900000095367,
+        2.14499998092651
+      ],
+      "FullBase:True": [
+        4.28000020980835,
+        4.28599977493286
+      ],
+      "FarBase:True": [
+        2.59500002861023,
+        3.06299996376038
+      ],
+      "MixedBase:True": [
+        2.44899988174438,
+        3.40700006484985
+      ],
+      "FullAuth:True": [
+        4.23999977111816,
+        4.38199996948242
+      ],
+      "FarAuth:True": [
+        2.53800010681152,
+        2.61800003051758
+      ],
+      "CoreMixAuth:True": [
+        2.62800002098083,
+        3.06900000572205
+      ],
+      "MixedAuth:True": [
+        2.43199992179871,
+        4.35099983215332
+      ],
+      "BlendAuth:True": [
+        2.3659999370575,
+        2.70099997520447
+      ]
+    },
+    "triangles": {
+      "Base": {
+        "Full": 161857,
+        "Far": 19042,
+        "Solid": 5510,
+        "Cut": 4480,
+        "CoreOnly": 0,
+        "CoreMix": 19042,
+        "patch": 12706
+      },
+      "Auth": {
+        "Full": 161857,
+        "Far": 19042,
+        "Solid": 5162,
+        "Cut": 4480,
+        "CoreOnly": 0,
+        "CoreMix": 19042,
+        "patch": 13150
+      }
+    },
+    "patch": {
+      "Base": {
+        "opaque_patches": 1035,
+        "cutout_patches": 3107,
+        "discarded_patches": 938,
+        "groups_with_opaque": 53,
+        "atlas_opaque_area": 8.1899999999999,
+        "atlas_retained_area": 48.895000000003215,
+        "opaque_triangles": 2069,
+        "cutout_triangles": 5127
+      },
+      "Auth": {
+        "opaque_patches": 1504,
+        "cutout_patches": 3080,
+        "discarded_patches": 832,
+        "groups_with_opaque": 56,
+        "atlas_opaque_area": 13.205000000000132,
+        "atlas_retained_area": 49.80000000000344,
+        "opaque_triangles": 3004,
+        "cutout_triangles": 4984
+      }
+    },
+    "cores": {
+      "Base": 0,
+      "Auth": 0
+    }
+  },
+  "pine": {
+    "full_detail_comparison_28m": {
+      "iou": 0.6380901431055236,
+      "sky_lost": 0.02376791331702202,
+      "leaf_opened": 0.23700623700623702,
+      "largest_new_occlusion_px": 0
+    },
+    "static": {
+      "28:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.7040675112920088,
+        "sky_lost_mean": 0.016796607553833217,
+        "sky_lost_max": 0.018504579099234725,
+        "leaf_opened_mean": 0.20277039876882727,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.6095643014741333,
+        "sky_lost_mean": 0.029791908520593435,
+        "sky_lost_max": 0.03519006398193451,
+        "leaf_opened_mean": 0.24774744041340627,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.6073840633803466,
+        "sky_lost_mean": 0.030265594076168804,
+        "sky_lost_max": 0.035712792205076734,
+        "leaf_opened_mean": 0.2482001351132379,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.6982423139426635,
+        "sky_lost_mean": 0.015495548445470157,
+        "sky_lost_max": 0.01730845243296095,
+        "leaf_opened_mean": 0.21215133106655004,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.5328808638471577,
+        "sky_lost_mean": 0.02815826938594686,
+        "sky_lost_max": 0.03203727974370176,
+        "leaf_opened_mean": 0.34299380451292366,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.5309073976010978,
+        "sky_lost_mean": 0.028742917428194154,
+        "sky_lost_max": 0.0326821860242568,
+        "leaf_opened_mean": 0.3428934907993813,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.6953385623945988,
+        "sky_lost_mean": 0.01631767875262918,
+        "sky_lost_max": 0.0193929173693086,
+        "leaf_opened_mean": 0.20707566790375917,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.5744780399566185,
+        "sky_lost_mean": 0.02545621677742421,
+        "sky_lost_max": 0.02951298362707269,
+        "leaf_opened_mean": 0.2996739187700479,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.5728594029558706,
+        "sky_lost_mean": 0.026010211576863878,
+        "sky_lost_max": 0.030242986755657526,
+        "leaf_opened_mean": 0.2989189867793261,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.6971125768117262,
+        "sky_lost_mean": 0.013848258473014706,
+        "sky_lost_max": 0.017007155449548894,
+        "leaf_opened_mean": 0.2155593377711282,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.4783528809133279,
+        "sky_lost_mean": 0.02127454282560436,
+        "sky_lost_max": 0.02447371150057036,
+        "leaf_opened_mean": 0.429621973871174,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.47855434472566577,
+        "sky_lost_mean": 0.0221279822262669,
+        "sky_lost_max": 0.02519962667219745,
+        "leaf_opened_mean": 0.4256290836994787,
+        "max_connected_false_sky_px": 0
+      }
+    },
+    "motion": {
+      "FarAuth": {
+        "n": 40,
+        "iou_mean": 0.7003006710717308,
+        "sky_lost_mean": 0.01498257974369691,
+        "sky_lost_max": 0.016034090498717995,
+        "leaf_opened_mean": 0.2080089736297795,
+        "max_connected_false_sky_px": 9
+      },
+      "MixedAuth": {
+        "n": 40,
+        "iou_mean": 0.5382499049995931,
+        "sky_lost_mean": 0.028089612685486254,
+        "sky_lost_max": 0.029167412712623096,
+        "leaf_opened_mean": 0.3296200008698752,
+        "max_connected_false_sky_px": 51
+      },
+      "PatchAuth": {
+        "n": 40,
+        "iou_mean": 0.5360259993310588,
+        "sky_lost_mean": 0.028568916465191142,
+        "sky_lost_max": 0.029615040286481646,
+        "leaf_opened_mean": 0.33013809234289865,
+        "max_connected_false_sky_px": 49
+      }
+    },
+    "gpu_ms": {
+      "FarBase:False": [
+        1.58899998664856,
+        1.92299997806549
+      ],
+      "MixedBase:False": [
+        0.833000004291534,
+        0.890999972820282
+      ],
+      "PatchBase:False": [
+        0.861000001430511,
+        0.953999996185303
+      ],
+      "FarAuth:False": [
+        1.44700002670288,
+        2.27300000190735
+      ],
+      "MixedAuth:False": [
+        0.869000017642975,
+        1.92400002479553
+      ],
+      "PatchAuth:False": [
+        0.827000021934509,
+        0.857999980449677
+      ],
+      "BlendAuth:False": [
+        0.810999989509583,
+        0.855000019073486
+      ],
+      "FarBase:True": [
+        3.25,
+        5.99100017547607
+      ],
+      "MixedBase:True": [
+        2.37400007247925,
+        2.98000001907349
+      ],
+      "PatchBase:True": [
+        1.86899995803833,
+        3.09899997711182
+      ],
+      "FarAuth:True": [
+        2.78800010681152,
+        3.04699993133545
+      ],
+      "MixedAuth:True": [
+        1.84899997711182,
+        2.53399991989136
+      ],
+      "PatchAuth:True": [
+        2.01300001144409,
+        2.41700005531311
+      ],
+      "BlendAuth:True": [
+        1.85399997234344,
+        2.0460000038147
+      ]
+    },
+    "initial_gpu_ms": {
+      "FullBase:False": [
+        6.01999998092651,
+        6.02099990844727
+      ],
+      "FarBase:False": [
+        1.25800001621246,
+        5.72499990463257
+      ],
+      "MixedBase:False": [
+        0.829999983310699,
+        1.1139999628067
+      ],
+      "FullAuth:False": [
+        5.9980001449585,
+        6.00899982452393
+      ],
+      "FarAuth:False": [
+        1.25499999523163,
+        1.40799999237061
+      ],
+      "CoreMixAuth:False": [
+        1.27300000190735,
+        1.36699998378754
+      ],
+      "MixedAuth:False": [
+        0.894999980926514,
+        1.03100001811981
+      ],
+      "BlendAuth:False": [
+        1.65799999237061,
+        2.12100005149841
+      ],
+      "FullBase:True": [
+        11.5559997558594,
+        11.9700002670288
+      ],
+      "FarBase:True": [
+        2.5699999332428,
+        2.57100009918213
+      ],
+      "MixedBase:True": [
+        1.53799998760223,
+        2.15400004386902
+      ],
+      "FullAuth:True": [
+        11.3219995498657,
+        12.048999786377
+      ],
+      "FarAuth:True": [
+        2.45700001716614,
+        2.49600005149841
+      ],
+      "CoreMixAuth:True": [
+        2.84299993515015,
+        4.13000011444092
+      ],
+      "MixedAuth:True": [
+        2.24200010299683,
+        4.65100002288818
+      ],
+      "BlendAuth:True": [
+        1.57700002193451,
+        1.77400004863739
+      ]
+    },
+    "triangles": {
+      "Base": {
+        "Full": 784000,
+        "Far": 78400,
+        "Solid": 17010,
+        "Cut": 6400,
+        "CoreOnly": 0,
+        "CoreMix": 78400,
+        "patch": 26093
+      },
+      "Auth": {
+        "Full": 784000,
+        "Far": 78400,
+        "Solid": 17794,
+        "Cut": 6400,
+        "CoreOnly": 0,
+        "CoreMix": 78400,
+        "patch": 26032
+      }
+    },
+    "patch": {
+      "Base": {
+        "opaque_patches": 751,
+        "cutout_patches": 4465,
+        "discarded_patches": 1400,
+        "groups_with_opaque": 67,
+        "atlas_opaque_area": 5.1049999999999365,
+        "atlas_retained_area": 68.96500000000442,
+        "opaque_triangles": 1477,
+        "cutout_triangles": 7606
+      },
+      "Auth": {
+        "opaque_patches": 406,
+        "cutout_patches": 4110,
+        "discarded_patches": 2364,
+        "groups_with_opaque": 72,
+        "atlas_opaque_area": 2.5849999999999795,
+        "atlas_retained_area": 57.90500000000494,
+        "opaque_triangles": 803,
+        "cutout_triangles": 7435
+      }
+    },
+    "cores": {
+      "Base": 0,
+      "Auth": 0
+    }
+  },
+  "ginkgo": {
+    "full_detail_comparison_28m": {
+      "iou": 0.5399300887335305,
+      "sky_lost": 0.03385346605685589,
+      "leaf_opened": 0.39907227293131825,
+      "largest_new_occlusion_px": 0
+    },
+    "static": {
+      "28:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.966567991843792,
+        "sky_lost_mean": 0.005859968436257413,
+        "sky_lost_max": 0.006299883418527486,
+        "leaf_opened_mean": 0.013025386672474293,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7150348266231084,
+        "sky_lost_mean": 0.07902843058388981,
+        "sky_lost_max": 0.08804143126177025,
+        "leaf_opened_mean": 0.08173793436419101,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.7091816414655158,
+        "sky_lost_mean": 0.08247182729504039,
+        "sky_lost_max": 0.09180790960451977,
+        "leaf_opened_mean": 0.08043058391776192,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.9673502754183999,
+        "sky_lost_mean": 0.0037605820711236336,
+        "sky_lost_max": 0.004066566566566567,
+        "leaf_opened_mean": 0.013400724624762978,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7639661683638684,
+        "sky_lost_mean": 0.03777328864765462,
+        "sky_lost_max": 0.04517017017017017,
+        "leaf_opened_mean": 0.08397111876519253,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.7565149506505181,
+        "sky_lost_mean": 0.0400560780105561,
+        "sky_lost_max": 0.04771438104771438,
+        "leaf_opened_mean": 0.08376018759672593,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.9652825670008891,
+        "sky_lost_mean": 0.005032731660461624,
+        "sky_lost_max": 0.005748806391893208,
+        "leaf_opened_mean": 0.014891302999868112,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7099906797536839,
+        "sky_lost_mean": 0.07359021014751836,
+        "sky_lost_max": 0.07859567246499788,
+        "leaf_opened_mean": 0.07719647287612279,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.7030520374547328,
+        "sky_lost_mean": 0.07645303550158271,
+        "sky_lost_max": 0.08283835383962665,
+        "leaf_opened_mean": 0.07805030583195811,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.9655115075600578,
+        "sky_lost_mean": 0.0033134412989275024,
+        "sky_lost_max": 0.0037359900373599006,
+        "leaf_opened_mean": 0.015424078980886026,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.7564457086626826,
+        "sky_lost_mean": 0.034296144006710605,
+        "sky_lost_max": 0.03754901960784314,
+        "leaf_opened_mean": 0.0891039948223616,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.7505598882920094,
+        "sky_lost_mean": 0.036227118644177235,
+        "sky_lost_max": 0.039705882352941174,
+        "leaf_opened_mean": 0.08759092659939725,
+        "max_connected_false_sky_px": 0
+      }
+    },
+    "motion": {
+      "FarAuth": {
+        "n": 40,
+        "iou_mean": 0.9685535499167518,
+        "sky_lost_mean": 0.0038476819714480985,
+        "sky_lost_max": 0.004464285714285714,
+        "leaf_opened_mean": 0.012590067159998863,
+        "max_connected_false_sky_px": 3
+      },
+      "MixedAuth": {
+        "n": 40,
+        "iou_mean": 0.7486652325299901,
+        "sky_lost_mean": 0.04366540299908987,
+        "sky_lost_max": 0.045489006823351025,
+        "leaf_opened_mean": 0.08593984362787,
+        "max_connected_false_sky_px": 68
+      },
+      "PatchAuth": {
+        "n": 40,
+        "iou_mean": 0.7408684439846296,
+        "sky_lost_mean": 0.046365601368432215,
+        "sky_lost_max": 0.048250810978807714,
+        "leaf_opened_mean": 0.08533247446736944,
+        "max_connected_false_sky_px": 73
+      }
+    },
+    "gpu_ms": {
+      "FarBase:False": [
+        0.939999997615814,
+        3.53299999237061
+      ],
+      "MixedBase:False": [
+        0.699999988079071,
+        0.745000004768372
+      ],
+      "PatchBase:False": [
+        0.703999996185303,
+        0.794000029563904
+      ],
+      "FarAuth:False": [
+        0.893999993801117,
+        1.0349999666214
+      ],
+      "MixedAuth:False": [
+        0.745999991893768,
+        1.0460000038147
+      ],
+      "PatchAuth:False": [
+        0.787999987602234,
+        0.787999987602234
+      ],
+      "BlendAuth:False": [
+        0.637000024318695,
+        0.662999987602234
+      ],
+      "FarBase:True": [
+        1.96599996089935,
+        2.15799999237061
+      ],
+      "MixedBase:True": [
+        1.21000003814697,
+        1.28100001811981
+      ],
+      "PatchBase:True": [
+        1.5,
+        4.94099998474121
+      ],
+      "FarAuth:True": [
+        4.22100019454956,
+        5.55900001525879
+      ],
+      "MixedAuth:True": [
+        1.14999997615814,
+        2.48900008201599
+      ],
+      "PatchAuth:True": [
+        1.21300005912781,
+        1.26699995994568
+      ],
+      "BlendAuth:True": [
+        1.07200002670288,
+        1.26999998092651
+      ]
+    },
+    "initial_gpu_ms": {
+      "FullBase:False": [
+        1.317999958992,
+        1.5809999704361
+      ],
+      "FarBase:False": [
+        0.973999977111816,
+        2.01300001144409
+      ],
+      "MixedBase:False": [
+        0.689000010490417,
+        0.734000027179718
+      ],
+      "FullAuth:False": [
+        1.15400004386902,
+        4.70800018310547
+      ],
+      "FarAuth:False": [
+        0.972000002861023,
+        1.00800001621246
+      ],
+      "CoreMixAuth:False": [
+        1.22300004959106,
+        1.7960000038147
+      ],
+      "MixedAuth:False": [
+        0.861999988555908,
+        1.50199997425079
+      ],
+      "BlendAuth:False": [
+        0.635999977588654,
+        0.750999987125397
+      ],
+      "FullBase:True": [
+        2.34200000762939,
+        2.60400009155273
+      ],
+      "FarBase:True": [
+        1.87399995326996,
+        2.59299993515015
+      ],
+      "MixedBase:True": [
+        1.375,
+        1.49699997901917
+      ],
+      "FullAuth:True": [
+        2.23600006103516,
+        2.24000000953674
+      ],
+      "FarAuth:True": [
+        1.76300001144409,
+        1.82700002193451
+      ],
+      "CoreMixAuth:True": [
+        1.86199998855591,
+        2.02699995040894
+      ],
+      "MixedAuth:True": [
+        1.19000005722046,
+        1.29900002479553
+      ],
+      "BlendAuth:True": [
+        1.05799996852875,
+        1.63100004196167
+      ]
+    },
+    "triangles": {
+      "Base": {
+        "Full": 85820,
+        "Far": 61300,
+        "Solid": 17840,
+        "Cut": 5040,
+        "CoreOnly": 0,
+        "CoreMix": 61300,
+        "patch": 28720
+      },
+      "Auth": {
+        "Full": 85820,
+        "Far": 61300,
+        "Solid": 17180,
+        "Cut": 4880,
+        "CoreOnly": 0,
+        "CoreMix": 61300,
+        "patch": 27761
+      }
+    },
+    "patch": {
+      "Base": {
+        "opaque_patches": 2627,
+        "cutout_patches": 3729,
+        "discarded_patches": 391,
+        "groups_with_opaque": 63,
+        "atlas_opaque_area": 21.27999999999987,
+        "atlas_retained_area": 60.65500000000713,
+        "opaque_triangles": 5207,
+        "cutout_triangles": 5673
+      },
+      "Auth": {
+        "opaque_patches": 2626,
+        "cutout_patches": 3562,
+        "discarded_patches": 1077,
+        "groups_with_opaque": 61,
+        "atlas_opaque_area": 21.58999999999982,
+        "atlas_retained_area": 51.79000000000509,
+        "opaque_triangles": 5197,
+        "cutout_triangles": 5384
+      }
+    },
+    "cores": {
+      "Base": 0,
+      "Auth": 0
+    }
+  },
+  "cedar": {
+    "full_detail_comparison_28m": {
+      "iou": 0.9119686599423631,
+      "sky_lost": 0.04942570317445962,
+      "leaf_opened": 0.040824058726024154,
+      "largest_new_occlusion_px": 0
+    },
+    "static": {
+      "28:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.9007103021800216,
+        "sky_lost_mean": 0.04207630865595844,
+        "sky_lost_max": 0.04436103825630822,
+        "leaf_opened_mean": 0.05117158699062977,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.889133732911758,
+        "sky_lost_mean": 0.04686113496951788,
+        "sky_lost_max": 0.05229827807030027,
+        "leaf_opened_mean": 0.0576335790810556,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.8890154072799473,
+        "sky_lost_mean": 0.047727301191818894,
+        "sky_lost_max": 0.05297424220862388,
+        "leaf_opened_mean": 0.05678826717840113,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.8997737589733132,
+        "sky_lost_mean": 0.041325452311856664,
+        "sky_lost_max": 0.0441509027603288,
+        "leaf_opened_mean": 0.05240792801983382,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.8822018806406907,
+        "sky_lost_mean": 0.04506169133784754,
+        "sky_lost_max": 0.050217165009512184,
+        "leaf_opened_mean": 0.06655144425253011,
+        "max_connected_false_sky_px": 0
+      },
+      "28:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.8820827488526094,
+        "sky_lost_mean": 0.04666486479886595,
+        "sky_lost_max": 0.051581176639506086,
+        "leaf_opened_mean": 0.06485006166164166,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Far": {
+        "n": 6,
+        "iou_mean": 0.9003059286822434,
+        "sky_lost_mean": 0.03640925089227195,
+        "sky_lost_max": 0.04014748054076198,
+        "leaf_opened_mean": 0.050900449801066776,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Mixed": {
+        "n": 6,
+        "iou_mean": 0.8897944908502112,
+        "sky_lost_mean": 0.04005291176046823,
+        "sky_lost_max": 0.04163713678242381,
+        "leaf_opened_mean": 0.05690230181899362,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Base:Patch": {
+        "n": 6,
+        "iou_mean": 0.8904121688615946,
+        "sky_lost_mean": 0.040633526032411146,
+        "sky_lost_max": 0.0423458540042523,
+        "leaf_opened_mean": 0.055469800884323746,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Far": {
+        "n": 6,
+        "iou_mean": 0.9021669158085376,
+        "sky_lost_mean": 0.03563973725390242,
+        "sky_lost_max": 0.04034749034749035,
+        "leaf_opened_mean": 0.04991974099983878,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Mixed": {
+        "n": 6,
+        "iou_mean": 0.8845177747936019,
+        "sky_lost_mean": 0.038421698775114116,
+        "sky_lost_max": 0.041501322751322754,
+        "leaf_opened_mean": 0.06470471012958799,
+        "max_connected_false_sky_px": 0
+      },
+      "65:Auth:Patch": {
+        "n": 6,
+        "iou_mean": 0.8852891560125823,
+        "sky_lost_mean": 0.03928665308130545,
+        "sky_lost_max": 0.04249338624338624,
+        "leaf_opened_mean": 0.0627456871232815,
+        "max_connected_false_sky_px": 0
+      }
+    },
+    "motion": {
+      "FarAuth": {
+        "n": 40,
+        "iou_mean": 0.9112451652618285,
+        "sky_lost_mean": 0.040080184446812446,
+        "sky_lost_max": 0.043614672502614554,
+        "leaf_opened_mean": 0.04709161212191036,
+        "max_connected_false_sky_px": 11
+      },
+      "MixedAuth": {
+        "n": 40,
+        "iou_mean": 0.8938682686407929,
+        "sky_lost_mean": 0.0417709147698508,
+        "sky_lost_max": 0.044892900027113915,
+        "leaf_opened_mean": 0.06353704591927496,
+        "max_connected_false_sky_px": 23
+      },
+      "PatchAuth": {
+        "n": 40,
+        "iou_mean": 0.8939402430801369,
+        "sky_lost_mean": 0.04315423035817504,
+        "sky_lost_max": 0.046519735058294924,
+        "leaf_opened_mean": 0.062051240951810714,
+        "max_connected_false_sky_px": 27
+      }
+    },
+    "gpu_ms": {
+      "FarBase:False": [
+        2.25699996948242,
+        2.45799994468689
+      ],
+      "MixedBase:False": [
+        1.33500003814697,
+        1.70200002193451
+      ],
+      "PatchBase:False": [
+        1.94500005245209,
+        2.39400005340576
+      ],
+      "FarAuth:False": [
+        2.22099995613098,
+        2.35500001907349
+      ],
+      "MixedAuth:False": [
+        1.44700002670288,
+        1.4889999628067
+      ],
+      "PatchAuth:False": [
+        1.28600001335144,
+        1.2940000295639
+      ],
+      "BlendAuth:False": [
+        1.12199997901917,
+        1.27499997615814
+      ],
+      "FarBase:True": [
+        4.27500009536743,
+        4.42500019073486
+      ],
+      "MixedBase:True": [
+        2.34999990463257,
+        3.49699997901917
+      ],
+      "PatchBase:True": [
+        2.39400005340576,
+        4.35200023651123
+      ],
+      "FarAuth:True": [
+        3.9779999256134,
+        4.26800012588501
+      ],
+      "MixedAuth:True": [
+        2.20099997520447,
+        4.99900007247925
+      ],
+      "PatchAuth:True": [
+        2.43400001525879,
+        2.46799993515015
+      ],
+      "BlendAuth:True": [
+        2.14800000190735,
+        2.70900011062622
+      ]
+    },
+    "initial_gpu_ms": {
+      "FullBase:False": [
+        5.57200002670288,
+        10.1049995422363
+      ],
+      "FarBase:False": [
+        2.24499988555908,
+        4.44999980926514
+      ],
+      "MixedBase:False": [
+        1.26300001144409,
+        3.71799993515015
+      ],
+      "FullAuth:False": [
+        5.56199979782104,
+        9.9060001373291
+      ],
+      "FarAuth:False": [
+        2.19099998474121,
+        3.80599999427795
+      ],
+      "CoreMixAuth:False": [
+        2.29399991035461,
+        4.90199995040894
+      ],
+      "MixedAuth:False": [
+        1.29499995708466,
+        1.42599999904633
+      ],
+      "BlendAuth:False": [
+        1.12399995326996,
+        1.57599997520447
+      ],
+      "FullBase:True": [
+        10.2209997177124,
+        10.7779998779297
+      ],
+      "FarBase:True": [
+        3.75699996948242,
+        4.49499988555908
+      ],
+      "MixedBase:True": [
+        2.33999991416931,
+        2.3529999256134
+      ],
+      "FullAuth:True": [
+        10.5,
+        10.6850004196167
+      ],
+      "FarAuth:True": [
+        3.61700010299683,
+        3.82800006866455
+      ],
+      "CoreMixAuth:True": [
+        3.88599991798401,
+        4.29899978637695
+      ],
+      "MixedAuth:True": [
+        2.66100001335144,
+        4.71999979019165
+      ],
+      "BlendAuth:True": [
+        3.31200003623962,
+        4.61800003051758
+      ]
+    },
+    "triangles": {
+      "Base": {
+        "Full": 579488,
+        "Far": 144872,
+        "Solid": 60480,
+        "Cut": 4480,
+        "CoreOnly": 0,
+        "CoreMix": 144872,
+        "patch": 69277
+      },
+      "Auth": {
+        "Full": 579488,
+        "Far": 144872,
+        "Solid": 53872,
+        "Cut": 4720,
+        "CoreOnly": 0,
+        "CoreMix": 144872,
+        "patch": 63455
+      }
+    },
+    "patch": {
+      "Base": {
+        "opaque_patches": 1857,
+        "cutout_patches": 3312,
+        "discarded_patches": 292,
+        "groups_with_opaque": 56,
+        "atlas_opaque_area": 14.040000000000369,
+        "atlas_retained_area": 54.405000000004776,
+        "opaque_triangles": 3666,
+        "cutout_triangles": 5131
+      },
+      "Auth": {
+        "opaque_patches": 1967,
+        "cutout_patches": 3669,
+        "discarded_patches": 629,
+        "groups_with_opaque": 59,
+        "atlas_opaque_area": 13.19500000000041,
+        "atlas_retained_area": 54.32500000000501,
+        "opaque_triangles": 3897,
+        "cutout_triangles": 5686
+      }
+    },
+    "cores": {
+      "Base": 0,
+      "Auth": 0
+    }
+  }
+}

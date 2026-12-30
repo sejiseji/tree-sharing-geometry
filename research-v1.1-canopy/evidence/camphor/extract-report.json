@@ -1,0 +1,11 @@
+{
+  "leaves": 9521,
+  "groups": 56,
+  "tips": 2021,
+  "moved": 6991,
+  "max_move_m": 0.10999221526743055,
+  "mean_move_m": 0.06595460036023511,
+  "max_source_anchor_error": 8.583275809286276e-07,
+  "wood_hash": "56c88266e7e915249e9536bcd8e85a5604c6f2c3dccd625258f56924714b8f08",
+  "leaves_hash": "b93e529199dc9053fe15f7bb4ee00062211b2e174fea6973e9818b5b19297983"
+}

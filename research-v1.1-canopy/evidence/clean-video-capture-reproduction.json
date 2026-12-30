@@ -1,0 +1,26 @@
+{
+  "camphor": {
+    "frames": 480,
+    "byte_exact": 480,
+    "pixel_different_frames": 0,
+    "max_rgb_error": 0
+  },
+  "pine": {
+    "frames": 480,
+    "byte_exact": 480,
+    "pixel_different_frames": 0,
+    "max_rgb_error": 0
+  },
+  "ginkgo": {
+    "frames": 480,
+    "byte_exact": 480,
+    "pixel_different_frames": 0,
+    "max_rgb_error": 0
+  },
+  "cedar": {
+    "frames": 480,
+    "byte_exact": 480,
+    "pixel_different_frames": 0,
+    "max_rgb_error": 0
+  }
+}

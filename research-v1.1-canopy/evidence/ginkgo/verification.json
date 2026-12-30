@@ -1,0 +1,23 @@
+{
+  "leaves": 6130,
+  "tip_unchanged": 890,
+  "relocated": 5240,
+  "groups": 65,
+  "max_translation_roundoff_m": 1.9073486328125e-06,
+  "wood_verts": 13976,
+  "wood_faces": 12131,
+  "leaves_full_triangles": 85820,
+  "leaves_lod_triangles": 61300,
+  "base_density": {
+    "occupied_voxels": 2415,
+    "leaves_per_occupied_mean": 2.538302277432712,
+    "dense_8plus_voxels": 46,
+    "max_leaves": 13
+  },
+  "authored_density": {
+    "occupied_voxels": 1539,
+    "leaves_per_occupied_mean": 3.9831059129304744,
+    "dense_8plus_voxels": 251,
+    "max_leaves": 28
+  }
+}
