@@ -1,0 +1,1514 @@
+[
+  {
+    "file": "frame_0000.png",
+    "tick": 0,
+    "phase": "growth",
+    "repeat": 8,
+    "hash": "fac134a485331fd6e080aef0aef0e40b35b37b2835b0a074f34b4edfb2e4f0d3",
+    "audit": {
+      "visible": 1,
+      "changed_payloads": 7611,
+      "max_socket_gap_m": 0,
+      "sockets": 0,
+      "exact_external_seams": 0,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 32,
+      "faces": 18
+    }
+  },
+  {
+    "file": "frame_0001.png",
+    "tick": 4,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "e785afe7aa063978a361da2a3756c041253e1baf4b889c3ffb5c2907d3cb346c",
+    "audit": {
+      "visible": 10,
+      "changed_payloads": 10,
+      "max_socket_gap_m": 1.6410601168694277e-08,
+      "sockets": 9,
+      "exact_external_seams": 1,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 439,
+      "faces": 355
+    }
+  },
+  {
+    "file": "frame_0002.png",
+    "tick": 8,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "8e13ec1b3588d04f644bbcdc0904fb3229601f46255914a1d3774e3bb33fe8b5",
+    "audit": {
+      "visible": 19,
+      "changed_payloads": 15,
+      "max_socket_gap_m": 1.6410601168694277e-08,
+      "sockets": 18,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 879,
+      "faces": 729
+    }
+  },
+  {
+    "file": "frame_0003.png",
+    "tick": 12,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "417d90b6c01badbcbe9b7bd5fb10d24c7f2192cbb499f27f86a895260f990a63",
+    "audit": {
+      "visible": 31,
+      "changed_payloads": 27,
+      "max_socket_gap_m": 1.194752838571212e-07,
+      "sockets": 30,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 1745,
+      "faces": 1499
+    }
+  },
+  {
+    "file": "frame_0004.png",
+    "tick": 16,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "ca5c3ad43291b06dbbbfcb002ee57fb6cc7f16423823b5588ca33bb0dca63ac0",
+    "audit": {
+      "visible": 60,
+      "changed_payloads": 62,
+      "max_socket_gap_m": 2.128118313004433e-07,
+      "sockets": 59,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 3247,
+      "faces": 2820
+    }
+  },
+  {
+    "file": "frame_0005.png",
+    "tick": 20,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "ff6120a23e629ada77e6e08e659e90aac66d5d229822925280028e051163f857",
+    "audit": {
+      "visible": 82,
+      "changed_payloads": 86,
+      "max_socket_gap_m": 2.128118313004433e-07,
+      "sockets": 81,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 4542,
+      "faces": 3985
+    }
+  },
+  {
+    "file": "frame_0006.png",
+    "tick": 24,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "77f26d9a653aa8c60010467619632489d9c0ba4281a6909df6b2065d7b07bdd3",
+    "audit": {
+      "visible": 113,
+      "changed_payloads": 57,
+      "max_socket_gap_m": 2.182134242598512e-07,
+      "sockets": 112,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 5581,
+      "faces": 4886
+    }
+  },
+  {
+    "file": "frame_0007.png",
+    "tick": 28,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "96d3044ed58d378b87849015937bfb2d9b646042135d4ef368c50d6696c67a6a",
+    "audit": {
+      "visible": 227,
+      "changed_payloads": 177,
+      "max_socket_gap_m": 3.814706364113813e-07,
+      "sockets": 226,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 8412,
+      "faces": 7179
+    }
+  },
+  {
+    "file": "frame_0008.png",
+    "tick": 32,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "db83eb55d01d7ff2d28c9ea5ba46c8edb2abcfd335f21d504e2ca573118bcccc",
+    "audit": {
+      "visible": 522,
+      "changed_payloads": 456,
+      "max_socket_gap_m": 4.768436509406382e-07,
+      "sockets": 521,
+      "exact_external_seams": 9,
+      "radial_q": [
+        650,
+        650,
+        650
+      ],
+      "vertices": 14974,
+      "faces": 12224
+    }
+  },
+  {
+    "file": "frame_0009.png",
+    "tick": 36,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "61d2f4eb17d83d0dbbb95a973c81650caa752bd1c600930ff1124c04a1e28815",
+    "audit": {
+      "visible": 961,
+      "changed_payloads": 2067,
+      "max_socket_gap_m": 4.774421340976682e-07,
+      "sockets": 960,
+      "exact_external_seams": 9,
+      "radial_q": [
+        656,
+        656,
+        656
+      ],
+      "vertices": 25383,
+      "faces": 20305
+    }
+  },
+  {
+    "file": "frame_0010.png",
+    "tick": 40,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "21b79d6743553654802fef108eb5551e42f91f1b0b7ae56a64f358d616482d1c",
+    "audit": {
+      "visible": 1372,
+      "changed_payloads": 2248,
+      "max_socket_gap_m": 7.688999183186329e-07,
+      "sockets": 1371,
+      "exact_external_seams": 9,
+      "radial_q": [
+        681,
+        681,
+        681
+      ],
+      "vertices": 35162,
+      "faces": 27821
+    }
+  },
+  {
+    "file": "frame_0011.png",
+    "tick": 44,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "523e36fed7c13615d9401d5595e3cd1521b3ef736a3fb689e1acde6910b342f2",
+    "audit": {
+      "visible": 1770,
+      "changed_payloads": 2432,
+      "max_socket_gap_m": 7.630558602759648e-07,
+      "sockets": 1769,
+      "exact_external_seams": 9,
+      "radial_q": [
+        706,
+        706,
+        706
+      ],
+      "vertices": 44800,
+      "faces": 35252
+    }
+  },
+  {
+    "file": "frame_0012.png",
+    "tick": 48,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "0ab9224895ce5ca16f472b80d7eb83e0e6ed66b06222adc169ffd4b6c3733f1e",
+    "audit": {
+      "visible": 2170,
+      "changed_payloads": 2485,
+      "max_socket_gap_m": 6.685296814370266e-07,
+      "sockets": 2169,
+      "exact_external_seams": 9,
+      "radial_q": [
+        731,
+        731,
+        731
+      ],
+      "vertices": 54253,
+      "faces": 42482
+    }
+  },
+  {
+    "file": "frame_0013.png",
+    "tick": 52,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "cb5f4eb7a156c0a3a26c9a270526457037a31158d0b81db9f250ad03ad78633e",
+    "audit": {
+      "visible": 2529,
+      "changed_payloads": 2532,
+      "max_socket_gap_m": 7.633118919571797e-07,
+      "sockets": 2528,
+      "exact_external_seams": 9,
+      "radial_q": [
+        755,
+        755,
+        755
+      ],
+      "vertices": 63030,
+      "faces": 49245
+    }
+  },
+  {
+    "file": "frame_0014.png",
+    "tick": 56,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "11df72108fd18697d713bf11bb48c95b4bf70ce4cd68b5483f52799947827d37",
+    "audit": {
+      "visible": 2882,
+      "changed_payloads": 2501,
+      "max_socket_gap_m": 8.584724376112037e-07,
+      "sockets": 2881,
+      "exact_external_seams": 9,
+      "radial_q": [
+        780,
+        780,
+        780
+      ],
+      "vertices": 71893,
+      "faces": 56139
+    }
+  },
+  {
+    "file": "frame_0015.png",
+    "tick": 60,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "ddefd412c6f7874a0b898a37ba9ecb2f71c9ad30d8d019afe247bb7382986d8f",
+    "audit": {
+      "visible": 3257,
+      "changed_payloads": 2442,
+      "max_socket_gap_m": 8.584724376112037e-07,
+      "sockets": 3256,
+      "exact_external_seams": 9,
+      "radial_q": [
+        805,
+        805,
+        805
+      ],
+      "vertices": 81771,
+      "faces": 63987
+    }
+  },
+  {
+    "file": "frame_0016.png",
+    "tick": 64,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "eac89bbdffb9faaa4ccf4a872b29729868c41fb0866be831598243a7f1cebbd6",
+    "audit": {
+      "visible": 3695,
+      "changed_payloads": 2574,
+      "max_socket_gap_m": 8.591343285672792e-07,
+      "sockets": 3694,
+      "exact_external_seams": 9,
+      "radial_q": [
+        830,
+        830,
+        830
+      ],
+      "vertices": 91923,
+      "faces": 71643
+    }
+  },
+  {
+    "file": "frame_0017.png",
+    "tick": 68,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "48399675fcc8c70f2977e1f262c5cf6f6d5d9bdc10a87e58bf61cd538686891b",
+    "audit": {
+      "visible": 4041,
+      "changed_payloads": 2608,
+      "max_socket_gap_m": 8.592377029724293e-07,
+      "sockets": 4040,
+      "exact_external_seams": 9,
+      "radial_q": [
+        855,
+        855,
+        855
+      ],
+      "vertices": 100112,
+      "faces": 77877
+    }
+  },
+  {
+    "file": "frame_0018.png",
+    "tick": 72,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "a6ac46b9167194c8cfc8876db21a75c373e2e8265fbe1dfccefbe0ef5789d7de",
+    "audit": {
+      "visible": 4390,
+      "changed_payloads": 2645,
+      "max_socket_gap_m": 9.55163270176776e-07,
+      "sockets": 4389,
+      "exact_external_seams": 9,
+      "radial_q": [
+        880,
+        880,
+        880
+      ],
+      "vertices": 108283,
+      "faces": 84088
+    }
+  },
+  {
+    "file": "frame_0019.png",
+    "tick": 76,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "b00a9c8d0e58fba661e8b4a5c370503c3ad9b1799c5a8ef339b9164408540e8c",
+    "audit": {
+      "visible": 4821,
+      "changed_payloads": 2832,
+      "max_socket_gap_m": 9.549400751135312e-07,
+      "sockets": 4820,
+      "exact_external_seams": 9,
+      "radial_q": [
+        905,
+        905,
+        905
+      ],
+      "vertices": 116912,
+      "faces": 90210
+    }
+  },
+  {
+    "file": "frame_0020.png",
+    "tick": 80,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "8d3738b79102d4dce11c45582ea32230f185d2df7f4c4a18b8b44bca21d7b6a0",
+    "audit": {
+      "visible": 5116,
+      "changed_payloads": 2805,
+      "max_socket_gap_m": 1.0493126429164127e-06,
+      "sockets": 5115,
+      "exact_external_seams": 9,
+      "radial_q": [
+        930,
+        930,
+        930
+      ],
+      "vertices": 123325,
+      "faces": 94938
+    }
+  },
+  {
+    "file": "frame_0021.png",
+    "tick": 84,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "ef220a1f339d678276b1b3ab2f77c99870b9188787754d35c78d89b2a05970ef",
+    "audit": {
+      "visible": 5419,
+      "changed_payloads": 2811,
+      "max_socket_gap_m": 1.049803462350575e-06,
+      "sockets": 5418,
+      "exact_external_seams": 9,
+      "radial_q": [
+        955,
+        955,
+        955
+      ],
+      "vertices": 129647,
+      "faces": 99522
+    }
+  },
+  {
+    "file": "frame_0022.png",
+    "tick": 88,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "d6f41a5e2713ddce7acdfeef99e15857f59db2b74d33d98c86fc33fedbf76cce",
+    "audit": {
+      "visible": 5714,
+      "changed_payloads": 2806,
+      "max_socket_gap_m": 9.549400751135312e-07,
+      "sockets": 5713,
+      "exact_external_seams": 9,
+      "radial_q": [
+        980,
+        980,
+        980
+      ],
+      "vertices": 135446,
+      "faces": 103605
+    }
+  },
+  {
+    "file": "frame_0023.png",
+    "tick": 92,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "37fbe596c3e0ae4bd461f67ac92ab87ea506c831bec13ed603a7a0e516872d1a",
+    "audit": {
+      "visible": 6062,
+      "changed_payloads": 2703,
+      "max_socket_gap_m": 1.0493126429189352e-06,
+      "sockets": 6061,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1005,
+        1005,
+        1005
+      ],
+      "vertices": 142225,
+      "faces": 108341
+    }
+  },
+  {
+    "file": "frame_0024.png",
+    "tick": 96,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "822cf2d815599b1d7a62ada8942c76c21de416ec73136547bc151cddefb83c4f",
+    "audit": {
+      "visible": 6320,
+      "changed_payloads": 2648,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6319,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 147661,
+      "faces": 112259
+    }
+  },
+  {
+    "file": "frame_0025.png",
+    "tick": 100,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "b5c44522c9c0e703277c29cf4a69b7f0b917fad1e8c08ce1ae881293ef81daeb",
+    "audit": {
+      "visible": 6587,
+      "changed_payloads": 1056,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6586,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 152948,
+      "faces": 115953
+    }
+  },
+  {
+    "file": "frame_0026.png",
+    "tick": 104,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "ba845247248d9a41ecc47acc2a0d9ecda52c288aef361829e3f30c4edd729310",
+    "audit": {
+      "visible": 6766,
+      "changed_payloads": 769,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6765,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 156682,
+      "faces": 118613
+    }
+  },
+  {
+    "file": "frame_0027.png",
+    "tick": 108,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "bcb595a428609870568cb08f50baee684272c168929cc611363409258a6d0f85",
+    "audit": {
+      "visible": 6812,
+      "changed_payloads": 295,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6811,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 157808,
+      "faces": 119463
+    }
+  },
+  {
+    "file": "frame_0028.png",
+    "tick": 112,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "a64193b442907e2c9b0527a5dd6d1c7530dac6ca50b7ba2bf43c318010fa16a3",
+    "audit": {
+      "visible": 6813,
+      "changed_payloads": 58,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6812,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158016,
+      "faces": 119665
+    }
+  },
+  {
+    "file": "frame_0029.png",
+    "tick": 116,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "442047a624d49c357e79395bdb5970255a09d03e53602f2a63698be3b8ead2f6",
+    "audit": {
+      "visible": 6819,
+      "changed_payloads": 27,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6818,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158320,
+      "faces": 119933
+    }
+  },
+  {
+    "file": "frame_0030.png",
+    "tick": 120,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "08d0ca3800eeff5442d52515c9f28744d46ace2c73ccfbeda8c67dd696526d8b",
+    "audit": {
+      "visible": 6821,
+      "changed_payloads": 22,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6820,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158592,
+      "faces": 120193
+    }
+  },
+  {
+    "file": "frame_0031.png",
+    "tick": 124,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "747f0104f2d9e1e9a3406f30d3261e09cec88fd7f4afde43e07227dd2896d41f",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 14,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158872,
+      "faces": 120461
+    }
+  },
+  {
+    "file": "frame_0032.png",
+    "tick": 128,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "83e9b3a588a8b92e8c9956d9a50844b69b55a73ae48140d15be05cc87d6ecb3c",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 5,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0033.png",
+    "tick": 132,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "7be8960d3a271465be8a77a84911d2bb98f41b99011a08fa0624861023e55030",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0034.png",
+    "tick": 136,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "139daddfc3c1b92551476726b16cde194fbe0a15012e0db238809e38ed285017",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0035.png",
+    "tick": 140,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "5a35f608c4d42d1499069388c27a14d43c1e0d579d56fae40f79668ca240504e",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0036.png",
+    "tick": 144,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "0485fea48b59fc80f1a4bd77b2de6ad0b5080d8d5f6e445cc5514e154853bec5",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0037.png",
+    "tick": 148,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "89dfc791c8768dbdb8cf8d1f694c638a3c3bd2daeea2067f4d402f20add69a41",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0038.png",
+    "tick": 152,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "e055892a5a1b4a3472ad26213bd84b7c3c49d79fb99670c86ebe94de18148966",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0039.png",
+    "tick": 156,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "0571b9381b4cf8bd3f6d411990f549584430b94505799ccf2f6a7c0591ed7d84",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0040.png",
+    "tick": 160,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "03a04de19594e2ad3528f296f9087a1a0511391fa007300ff4188eaa45358d06",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0041.png",
+    "tick": 164,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "311f964c5e003c9f6422590781a2cd54cb33062d148817018f32d51b1cea118d",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0042.png",
+    "tick": 168,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "7b6a3d4cf41fece32c90cb9fcdc0064f2a646b8f2f380e17e3c45cfeb85b5afe",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0043.png",
+    "tick": 172,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "bbbc42992516d430ee9f3600c5eaf64e04e71219cda5cb4bb87e5e0bae6c64fb",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0044.png",
+    "tick": 176,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "3f2d156567658901b49fe01ab75fc1ad10a73ac640e509055b0bab8737577159",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0045.png",
+    "tick": 180,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "cade4e8ecefe572c664adb7ddaa8b115c6863c81bd9c7f5355610a1a942d2cc3",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0046.png",
+    "tick": 184,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "6ecc8f9120441b1b09a3969eb68cfd8b4dc9f0eed110598ef99b6c51a7594365",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0047.png",
+    "tick": 188,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "d4067814de8e95522c0def241c8db3ce915e62644fe6bd7d2aa0b527029079c3",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0048.png",
+    "tick": 192,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "d201ca7b7a753001d0ce6f5485798a559da9458a22e4a211f7bb71b4f6ccbe49",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0049.png",
+    "tick": 196,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "d201ca7b7a753001d0ce6f5485798a559da9458a22e4a211f7bb71b4f6ccbe49",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0050.png",
+    "tick": 200,
+    "phase": "growth",
+    "repeat": 4,
+    "hash": "d201ca7b7a753001d0ce6f5485798a559da9458a22e4a211f7bb71b4f6ccbe49",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0051.png",
+    "tick": 204,
+    "phase": "growth",
+    "repeat": 24,
+    "hash": "d201ca7b7a753001d0ce6f5485798a559da9458a22e4a211f7bb71b4f6ccbe49",
+    "audit": {
+      "visible": 6823,
+      "changed_payloads": 0,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6822,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158960,
+      "faces": 120549
+    }
+  },
+  {
+    "file": "frame_0052.png",
+    "tick": 205,
+    "phase": "prune",
+    "repeat": 24,
+    "hash": "bf313fcd699827131452fa2a5dcd69b536417d084fbb721ba56dce2290e4b4f0",
+    "audit": {
+      "visible": 6301,
+      "changed_payloads": 522,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6300,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148479,
+      "faces": 112979
+    }
+  },
+  {
+    "file": "frame_0053.png",
+    "tick": 206,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "c1ce3ddeb7161c0725ab2246b778860d1a3720bee462b45fdcc35345ebc10a78",
+    "audit": {
+      "visible": 6301,
+      "changed_payloads": 1,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6300,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148479,
+      "faces": 112979
+    }
+  },
+  {
+    "file": "frame_0054.png",
+    "tick": 207,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "fe3379ab316501de75dbde87088067d82e35266b8b9bd9375af3d720d5543066",
+    "audit": {
+      "visible": 6302,
+      "changed_payloads": 1,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6301,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148501,
+      "faces": 112992
+    }
+  },
+  {
+    "file": "frame_0055.png",
+    "tick": 208,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "f2f2a6b2bd9e68b9ed0a77e12e7f4241f1c211e9e158fbbc7631944870f92bd4",
+    "audit": {
+      "visible": 6302,
+      "changed_payloads": 1,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6301,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148512,
+      "faces": 113003
+    }
+  },
+  {
+    "file": "frame_0056.png",
+    "tick": 212,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "b0f66efff13ed1d6816e25e500cb1368a431381c0b87b66ba20ba02343e7626b",
+    "audit": {
+      "visible": 6303,
+      "changed_payloads": 2,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6302,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148572,
+      "faces": 113057
+    }
+  },
+  {
+    "file": "frame_0057.png",
+    "tick": 216,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "6c19390c59f96596373d09a45caa9a6ea22b4f8b7893818532ad8ccfd9595292",
+    "audit": {
+      "visible": 6306,
+      "changed_payloads": 6,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6305,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 148708,
+      "faces": 113177
+    }
+  },
+  {
+    "file": "frame_0058.png",
+    "tick": 220,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "555ac7fbc4b69c50286c5587bb712b29d7cd254d0f1bf762c4053b3176ca31d4",
+    "audit": {
+      "visible": 6318,
+      "changed_payloads": 23,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6317,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 149065,
+      "faces": 113484
+    }
+  },
+  {
+    "file": "frame_0059.png",
+    "tick": 224,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "30a7a36db9c6b5649b75c766f66ae55f9c7c490b89eb9a428ea8060451b918de",
+    "audit": {
+      "visible": 6356,
+      "changed_payloads": 68,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6355,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 149977,
+      "faces": 114244
+    }
+  },
+  {
+    "file": "frame_0060.png",
+    "tick": 228,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "94141f26f72998f6e830cf2480484f367916c9c05f05439f8d0786f73bd400eb",
+    "audit": {
+      "visible": 6458,
+      "changed_payloads": 158,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6457,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 152133,
+      "faces": 115916
+    }
+  },
+  {
+    "file": "frame_0061.png",
+    "tick": 232,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "ccef630e1afef9b590200ceb7ab0dbf6dca97fc6b93049bfcfebea96d03c7762",
+    "audit": {
+      "visible": 6600,
+      "changed_payloads": 280,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6599,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 155095,
+      "faces": 118134
+    }
+  },
+  {
+    "file": "frame_0062.png",
+    "tick": 236,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "6bb330a49c6703de39cb8ac6471b9dfe5ade47adbc57652602aaa2366012b133",
+    "audit": {
+      "visible": 6762,
+      "changed_payloads": 378,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6761,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 158376,
+      "faces": 120479
+    }
+  },
+  {
+    "file": "frame_0063.png",
+    "tick": 240,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "91f896899bd0c9d11018e119489062a8e302bf0dc9bb4a3a286fa65e8d4fac9b",
+    "audit": {
+      "visible": 6886,
+      "changed_payloads": 414,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6885,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 160856,
+      "faces": 122218
+    }
+  },
+  {
+    "file": "frame_0064.png",
+    "tick": 244,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "93d327acaac4193561fd238d2f002113bb9267849e9b610a58638e4cf75f8baf",
+    "audit": {
+      "visible": 6955,
+      "changed_payloads": 331,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 6954,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 162176,
+      "faces": 123127
+    }
+  },
+  {
+    "file": "frame_0065.png",
+    "tick": 248,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "75bf6f541f29d04f9be69b027232460b19bf9f3a21893e356962451ca0e78fb5",
+    "audit": {
+      "visible": 7001,
+      "changed_payloads": 221,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7000,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 163061,
+      "faces": 123736
+    }
+  },
+  {
+    "file": "frame_0066.png",
+    "tick": 252,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "a2f42954644e408eec6a34cf4979c3ebac61f94018719aa0ed56aa7ca7a7400e",
+    "audit": {
+      "visible": 7034,
+      "changed_payloads": 157,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7033,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 163671,
+      "faces": 124148
+    }
+  },
+  {
+    "file": "frame_0067.png",
+    "tick": 256,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "1e6992addd9f04b82b4144a861b4d68a42a5e046c204d8e8d047177391c390c2",
+    "audit": {
+      "visible": 7063,
+      "changed_payloads": 131,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7062,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 164206,
+      "faces": 124509
+    }
+  },
+  {
+    "file": "frame_0068.png",
+    "tick": 260,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "757bf003d2a6001ba85cc6be9eb4a25c71afd31e5ee5ddd92a6000232b9f6f01",
+    "audit": {
+      "visible": 7076,
+      "changed_payloads": 100,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7075,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 164456,
+      "faces": 124681
+    }
+  },
+  {
+    "file": "frame_0069.png",
+    "tick": 264,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "21000962d7be13963a666c94b97dbd9efd87c386e9a54f6fb95e69cafefc133a",
+    "audit": {
+      "visible": 7085,
+      "changed_payloads": 61,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7084,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 164611,
+      "faces": 124782
+    }
+  },
+  {
+    "file": "frame_0070.png",
+    "tick": 268,
+    "phase": "regrowth",
+    "repeat": 4,
+    "hash": "7f802c8b264bf0249488d27a1833c684399284fdb07c5ad9a4cb67618fe7ca8c",
+    "audit": {
+      "visible": 7088,
+      "changed_payloads": 38,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7087,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 164666,
+      "faces": 124819
+    }
+  },
+  {
+    "file": "frame_0071.png",
+    "tick": 272,
+    "phase": "regrowth",
+    "repeat": 45,
+    "hash": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+    "audit": {
+      "visible": 7089,
+      "changed_payloads": 11,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 7088,
+      "exact_external_seams": 9,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 164681,
+      "faces": 124828
+    }
+  }
+]

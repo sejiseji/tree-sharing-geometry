@@ -12,3 +12,5 @@ th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line);white-
 th{background:#eaf0eb;vertical-align:bottom}
 figure.card a{display:block}
 @media(max-width:700px){.watch-grid{grid-template-columns:1fr;gap:10px}.watch-player{max-width:370px}.watch-details{padding:0}.watch-choices button{font-size:.92rem}}
+
+.growth-player video{aspect-ratio:5/6}

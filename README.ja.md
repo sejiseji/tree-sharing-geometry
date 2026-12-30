@@ -2,6 +2,12 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+[![成長・剪定・再成長の実3D早送り](docs/media/v1.6-coupled-growth/growth-pruning-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/#coupled-growth)
+
+**v1.6研究版：生育・環境フィードバック連成** — 根の乾燥が冠と幹根の肥大まで波及し、剪定後に別の枝が育つ有限モデル。253,600成長許可の独立照合、Lean 15補題、Godot固定観測検査。 [12.4秒の動画・比較図を見る](https://sejiseji.github.io/tree-sharing-geometry/#coupled-growth) · [定義と検証・再現](research-v1.6-coupled-growth/README.ja.md)
+
+
+
 [![4樹種の風による揺れの実Godot比較：上段は全形状、下段は混合パッチ](docs/media/watch/readme-motion.gif)](https://sejiseji.github.io/tree-sharing-geometry/#watch)
 
 *楠・松・銀杏・杉の実動画を並べた2.4秒ループ。上段：全形状、下段：不透明＋切り抜きパッチ。同じ局所風位相・固定視点の比較です。LODの自動切替実演ではありません。*

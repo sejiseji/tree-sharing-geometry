@@ -1,0 +1,142 @@
+{
+  "stress-96": {
+    "sha256": "25ceb48e2205b2fa5f91599cd0ce9115a2cc7cf7c24b5b12043b572a3f866a76",
+    "triangles": {
+      "T0_Wood": 92122,
+      "T0_Root": 47396,
+      "T0_Near": 90219,
+      "T0_Mid": 47763,
+      "T0_Far": 10614,
+      "T1_Wood": 14778,
+      "T1_Root": 6188,
+      "T1_Near": 4199,
+      "T1_Mid": 2223,
+      "T1_Far": 494,
+      "T2_Wood": 80398,
+      "T2_Root": 64392,
+      "T2_Near": 62611,
+      "T2_Mid": 33147,
+      "T2_Far": 7366
+    },
+    "geometry_revision": "053a3ebe1185377fbe115549f94add743b94e98f7ad6c46f06ed5ba58add691c",
+    "audit": {
+      "visible": 12504,
+      "changed_payloads": 25939,
+      "max_socket_gap_m": 7.638934630057711e-07,
+      "sockets": 12501,
+      "exact_external_seams": 27,
+      "radial_q": [
+        1024,
+        650,
+        1024
+      ],
+      "vertices": 297726,
+      "faces": 228460
+    }
+  },
+  "stress-205": {
+    "sha256": "cc0e0785e20826e9612abc1e657a916b831fb63862175ecb0c0378e006da51de",
+    "triangles": {
+      "T0_Wood": 142122,
+      "T0_Root": 62796,
+      "T0_Near": 189516,
+      "T0_Mid": 100332,
+      "T0_Far": 22296,
+      "T1_Wood": 81244,
+      "T1_Root": 62720,
+      "T1_Near": 83555,
+      "T1_Mid": 44235,
+      "T1_Far": 9830,
+      "T2_Wood": 80398,
+      "T2_Root": 67068,
+      "T2_Near": 62611,
+      "T2_Mid": 33147,
+      "T2_Far": 7366
+    },
+    "geometry_revision": "bf313fcd699827131452fa2a5dcd69b536417d084fbb721ba56dce2290e4b4f0",
+    "audit": {
+      "visible": 24629,
+      "changed_payloads": 14869,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 24626,
+      "exact_external_seams": 27,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 554130,
+      "faces": 415116
+    }
+  },
+  "stress-235": {
+    "sha256": "f993283c758d3ea74219bfc99353b2a92f0791ba7b212a0921200d4bc5fb4425",
+    "triangles": {
+      "T0_Wood": 142122,
+      "T0_Root": 62796,
+      "T0_Near": 189516,
+      "T0_Mid": 100332,
+      "T0_Far": 22296,
+      "T1_Wood": 81526,
+      "T1_Root": 62720,
+      "T1_Near": 83555,
+      "T1_Mid": 44235,
+      "T1_Far": 9830,
+      "T2_Wood": 80398,
+      "T2_Root": 67068,
+      "T2_Near": 62611,
+      "T2_Mid": 33147,
+      "T2_Far": 7366
+    },
+    "geometry_revision": "3a7f6778c319d74008af336addb48ea5167569d8f93cf775bad02be6bd07a0dd",
+    "audit": {
+      "visible": 24632,
+      "changed_payloads": 3,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 24629,
+      "exact_external_seams": 27,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 554277,
+      "faces": 415242
+    }
+  },
+  "stress-317": {
+    "sha256": "4ee45eb13cbd37b941c1278409878a63d9f44f0360a5c50ddee5e910e383fc53",
+    "triangles": {
+      "T0_Wood": 142122,
+      "T0_Root": 62796,
+      "T0_Near": 189516,
+      "T0_Mid": 100332,
+      "T0_Far": 22296,
+      "T1_Wood": 93674,
+      "T1_Root": 62720,
+      "T1_Near": 94554,
+      "T1_Mid": 50058,
+      "T1_Far": 11124,
+      "T2_Wood": 80398,
+      "T2_Root": 67068,
+      "T2_Near": 62611,
+      "T2_Mid": 33147,
+      "T2_Far": 7366
+    },
+    "geometry_revision": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+    "audit": {
+      "visible": 25417,
+      "changed_payloads": 788,
+      "max_socket_gap_m": 9.538233163780587e-07,
+      "sockets": 25414,
+      "exact_external_seams": 27,
+      "radial_q": [
+        1024,
+        1024,
+        1024
+      ],
+      "vertices": 570332,
+      "faces": 426965
+    }
+  }
+}

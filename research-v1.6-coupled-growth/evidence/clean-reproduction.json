@@ -1,0 +1,13 @@
+{
+  "byte_identical": {
+    "normal.json": "d0ccc3aa686d02f937c5ac506b18d357eae7b7d72ced6179a8a34680ca4cebe9",
+    "stress.json": "5eb289a44fe4b3b7d90e8859f0bbbb5394cf9e4c8f03b018840194cb09d90887",
+    "extended-catalog.json": "0b64551538c8f854d3265c7065784b27f31ea4cc67d91be9cd7259c5243c8e64",
+    "independent.json": "52bcc6e40a6fd57c503be76b0f2d1ec5baa71dcf44d2f32ff9f7341a44a78e04",
+    "counterexamples.json": "2c7ff7b81cd35a2fd1c7bda9d08197547d7927e949f8a7989d0577796af9144c"
+  },
+  "prune_verification_equal": true,
+  "source_models": 3,
+  "lean_arithmetic_lemmas": 15,
+  "note": "Clean run recreated prune and finite histories; native GPU and rendered images are from separately checked main run."
+}

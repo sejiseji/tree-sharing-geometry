@@ -1,0 +1,12 @@
+{
+  "accepted": 8,
+  "forest_mode": 1,
+  "negative": [
+    "phase",
+    "fov",
+    "pose",
+    "individual pose",
+    "stale revision"
+  ],
+  "rejected": 4
+}

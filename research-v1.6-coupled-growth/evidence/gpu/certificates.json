@@ -1,0 +1,101 @@
+{
+  "stress-96-d80": {
+    "mode": 2,
+    "revision": "053a3ebe1185377fbe115549f94add743b94e98f7ad6c46f06ed5ba58add691c",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "25ceb48e2205b2fa5f91599cd0ce9115a2cc7cf7c24b5b12043b572a3f866a76"
+  },
+  "stress-96-d160": {
+    "mode": 2,
+    "revision": "053a3ebe1185377fbe115549f94add743b94e98f7ad6c46f06ed5ba58add691c",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "25ceb48e2205b2fa5f91599cd0ce9115a2cc7cf7c24b5b12043b572a3f866a76"
+  },
+  "stress-205-d80": {
+    "mode": 2,
+    "revision": "bf313fcd699827131452fa2a5dcd69b536417d084fbb721ba56dce2290e4b4f0",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "cc0e0785e20826e9612abc1e657a916b831fb63862175ecb0c0378e006da51de"
+  },
+  "stress-205-d160": {
+    "mode": 2,
+    "revision": "bf313fcd699827131452fa2a5dcd69b536417d084fbb721ba56dce2290e4b4f0",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "cc0e0785e20826e9612abc1e657a916b831fb63862175ecb0c0378e006da51de"
+  },
+  "stress-235-d80": {
+    "mode": 2,
+    "revision": "3a7f6778c319d74008af336addb48ea5167569d8f93cf775bad02be6bd07a0dd",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "f993283c758d3ea74219bfc99353b2a92f0791ba7b212a0921200d4bc5fb4425"
+  },
+  "stress-235-d160": {
+    "mode": 2,
+    "revision": "3a7f6778c319d74008af336addb48ea5167569d8f93cf775bad02be6bd07a0dd",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "f993283c758d3ea74219bfc99353b2a92f0791ba7b212a0921200d4bc5fb4425"
+  },
+  "stress-317-d80": {
+    "mode": 2,
+    "revision": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "4ee45eb13cbd37b941c1278409878a63d9f44f0360a5c50ddee5e910e383fc53"
+  },
+  "stress-317-d160": {
+    "mode": 2,
+    "revision": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "4ee45eb13cbd37b941c1278409878a63d9f44f0360a5c50ddee5e910e383fc53"
+  },
+  "forest": {
+    "mode": 1,
+    "revision": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+    "phase": 1.25,
+    "fov": 45.0,
+    "viewport": [
+      900,
+      600
+    ],
+    "asset": "4ee45eb13cbd37b941c1278409878a63d9f44f0360a5c50ddee5e910e383fc53"
+  }
+}

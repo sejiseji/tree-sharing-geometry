@@ -1,0 +1,65 @@
+[
+  {
+    "seed": 137,
+    "base_height_m": 7.25,
+    "spread": 1.25,
+    "scaffolds": 11,
+    "laterals": 5,
+    "leaf_density": 1.12,
+    "leaf_size": 1.12,
+    "stem": 1.48,
+    "bias": 0.12,
+    "az": 0,
+    "lower": 1.2,
+    "upper": 0.89,
+    "rise": 0.64,
+    "id": 0,
+    "origin": [
+      -4.6,
+      -0.3,
+      0
+    ]
+  },
+  {
+    "seed": 521,
+    "base_height_m": 10.9,
+    "spread": 0.71,
+    "scaffolds": 9,
+    "laterals": 4,
+    "leaf_density": 0.88,
+    "leaf_size": 0.76,
+    "stem": 0.72,
+    "bias": 0.08,
+    "az": 1.2,
+    "lower": 0.67,
+    "upper": 1.02,
+    "rise": 1.32,
+    "id": 1,
+    "origin": [
+      0,
+      0.4,
+      0
+    ]
+  },
+  {
+    "seed": 291,
+    "base_height_m": 8.35,
+    "spread": 1.02,
+    "scaffolds": 7,
+    "laterals": 4,
+    "leaf_density": 0.66,
+    "leaf_size": 1.06,
+    "stem": 1.03,
+    "bias": 0.68,
+    "az": 0,
+    "lower": 0.88,
+    "upper": 1.12,
+    "rise": 0.89,
+    "id": 2,
+    "origin": [
+      4.7,
+      -0.4,
+      0
+    ]
+  }
+]

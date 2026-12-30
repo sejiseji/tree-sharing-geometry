@@ -1,0 +1,44 @@
+{
+  "initial_actual": {
+    "uptake": [
+      1,
+      1,
+      1
+    ],
+    "photo_limit": [
+      0,
+      0,
+      0
+    ]
+  },
+  "initial_frozen_mature_counterfactual": {
+    "uptake": [
+      18,
+      18,
+      18
+    ],
+    "photo_limit": [
+      5,
+      5,
+      5
+    ]
+  },
+  "cut_field_changed": true,
+  "cuts_change_light_allocation": true,
+  "future_branch_transfer_fixture": {
+    "cut_before_arrival": [
+      0,
+      2
+    ],
+    "arrival_before_cut": [
+      2,
+      0
+    ],
+    "same_index_new_generation": [
+      0,
+      2
+    ],
+    "duplicate_rejected": true,
+    "scope": "fixture only; live runtime has role-level transfers"
+  }
+}

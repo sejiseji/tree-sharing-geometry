@@ -1,0 +1,14 @@
+config_version=5
+[application]
+config/name="Tree Sharing Geometry - Research Lab"
+run/main_scene="res://Lab.tscn"
+[display]
+window/size/viewport_width=900
+window/size/viewport_height=600
+window/size/window_width_override=900
+window/size/window_height_override=600
+window/vsync/vsync_mode=0
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+environment/defaults/default_clear_color=Color(0.83,0.81,0.76,1)

@@ -1,0 +1,41 @@
+{
+  "cut": 205,
+  "base_organs": 25151,
+  "removed": 522,
+  "new": 788,
+  "role_names": [
+    "root",
+    "trunk",
+    "crown"
+  ],
+  "scenarios": {
+    "normal": {
+      "first": 192,
+      "finished": 272,
+      "scans": 476978,
+      "cache": [
+        49968,
+        9913
+      ],
+      "elapsed": 3.09291895898059,
+      "direct_scans": 6858894,
+      "direct_sec": 4.141183833125979,
+      "grants": 126800,
+      "radial_paid": 180
+    },
+    "stress": {
+      "first": 195,
+      "finished": 317,
+      "scans": 500287,
+      "cache": [
+        58698,
+        10154
+      ],
+      "elapsed": 3.554888832848519,
+      "direct_scans": 8002659,
+      "direct_sec": 4.8514392911456525,
+      "grants": 126800,
+      "radial_paid": 180
+    }
+  }
+}

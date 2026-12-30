@@ -1,0 +1,18 @@
+{
+  "normal": {
+    "ticks": 272,
+    "ordered_grants": 126800,
+    "new_grants": 3807,
+    "no_leaf_photo_zero_rows": 69,
+    "max_retained_water": 24,
+    "resource_balances_checked": 1632
+  },
+  "stress": {
+    "ticks": 317,
+    "ordered_grants": 126800,
+    "new_grants": 3807,
+    "no_leaf_photo_zero_rows": 69,
+    "max_retained_water": 24,
+    "resource_balances_checked": 1902
+  }
+}

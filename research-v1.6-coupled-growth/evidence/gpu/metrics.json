@@ -1,0 +1,138 @@
+{
+  "benchmark": [
+    {
+      "gpu_median_ms": 4.08799982070923,
+      "gpu_p95_ms": 4.37099981307983,
+      "mode": 0,
+      "render_cpu_median_ms": 0.0869999974966049,
+      "triangles": 2651502,
+      "wall_median_ms": 16.727
+    },
+    {
+      "gpu_median_ms": 1.46099996566772,
+      "gpu_p95_ms": 3.12899994850159,
+      "mode": 1,
+      "render_cpu_median_ms": 0.128000006079674,
+      "triangles": 1998926,
+      "wall_median_ms": 16.692
+    },
+    {
+      "gpu_median_ms": 1.20299994945526,
+      "gpu_p95_ms": 2.19600009918213,
+      "mode": 2,
+      "render_cpu_median_ms": 0.0719999969005585,
+      "triangles": 1427922,
+      "wall_median_ms": 16.704
+    },
+    {
+      "gpu_median_ms": 1.9889999628067,
+      "gpu_p95_ms": 2.27600002288818,
+      "mode": 2,
+      "render_cpu_median_ms": 0.0309999994933605,
+      "triangles": 1427922,
+      "wall_median_ms": 2.93
+    },
+    {
+      "gpu_median_ms": 1.17499995231628,
+      "gpu_p95_ms": 1.28299999237061,
+      "mode": 1,
+      "render_cpu_median_ms": 0.0769999995827675,
+      "triangles": 1998926,
+      "wall_median_ms": 2.894
+    },
+    {
+      "gpu_median_ms": 1.62800002098083,
+      "gpu_p95_ms": 2.45199990272522,
+      "mode": 0,
+      "render_cpu_median_ms": 0.155000001192093,
+      "triangles": 2651502,
+      "wall_median_ms": 16.7
+    }
+  ],
+  "forest_count": 12,
+  "revision_guard": true,
+  "scope": "fixed views, phase 1.25, freshly generated meshes; no free-view guarantee",
+  "stages": [
+    {
+      "captures": [
+        "stress-96-d24-m0",
+        "stress-96-d24-m1",
+        "stress-96-d24-m2",
+        "stress-96-d80-m0",
+        "stress-96-d80-m1",
+        "stress-96-d80-m2",
+        "stress-96-d160-m0",
+        "stress-96-d160-m1",
+        "stress-96-d160-m2"
+      ],
+      "positions": [
+        "(-4.6, 0.0, 0.3)",
+        "(0.0, 0.0, -0.4)",
+        "(4.7, 0.0, 0.4)"
+      ],
+      "revision": "053a3ebe1185377fbe115549f94add743b94e98f7ad6c46f06ed5ba58add691c",
+      "stage": "stress-96"
+    },
+    {
+      "captures": [
+        "stress-205-d24-m0",
+        "stress-205-d24-m1",
+        "stress-205-d24-m2",
+        "stress-205-d80-m0",
+        "stress-205-d80-m1",
+        "stress-205-d80-m2",
+        "stress-205-d160-m0",
+        "stress-205-d160-m1",
+        "stress-205-d160-m2"
+      ],
+      "positions": [
+        "(-4.6, 0.0, 0.3)",
+        "(0.0, 0.0, -0.4)",
+        "(4.7, 0.0, 0.4)"
+      ],
+      "revision": "bf313fcd699827131452fa2a5dcd69b536417d084fbb721ba56dce2290e4b4f0",
+      "stage": "stress-205"
+    },
+    {
+      "captures": [
+        "stress-235-d24-m0",
+        "stress-235-d24-m1",
+        "stress-235-d24-m2",
+        "stress-235-d80-m0",
+        "stress-235-d80-m1",
+        "stress-235-d80-m2",
+        "stress-235-d160-m0",
+        "stress-235-d160-m1",
+        "stress-235-d160-m2"
+      ],
+      "positions": [
+        "(-4.6, 0.0, 0.3)",
+        "(0.0, 0.0, -0.4)",
+        "(4.7, 0.0, 0.4)"
+      ],
+      "revision": "3a7f6778c319d74008af336addb48ea5167569d8f93cf775bad02be6bd07a0dd",
+      "stage": "stress-235"
+    },
+    {
+      "captures": [
+        "stress-317-d24-m0",
+        "stress-317-d24-m1",
+        "stress-317-d24-m2",
+        "stress-317-d80-m0",
+        "stress-317-d80-m1",
+        "stress-317-d80-m2",
+        "stress-317-d160-m0",
+        "stress-317-d160-m1",
+        "stress-317-d160-m2"
+      ],
+      "positions": [
+        "(-4.6, 0.0, 0.3)",
+        "(0.0, 0.0, -0.4)",
+        "(4.7, 0.0, 0.4)"
+      ],
+      "revision": "714f632d5f2863c3b2e4ba670423f892497c961671dedf252dca14773762ad56",
+      "stage": "stress-317"
+    }
+  ],
+  "wind_phase": 1.25
+}

@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,20 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="coupled-growth"><h2>{t('v1.6 成長、剪定、再成長','v1.6 Growth, pruning and regrowth')}</h2>
+<div class="watch-grid"><figure class="card watch-player growth-player">
+<video id="growth-video" controls playsinline muted autoplay loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="{t('成長と剪定再成長の実3D動画','Actual 3D growth and pruning timelapse')}">
+<source src="media/v1.6-coupled-growth/TSG-growth-prune-regrowth.mp4" type="video/mp4">{t('動画は下のリンクからも再生できます。','The MP4 may also be opened directly.')}</video>
+<figcaption>{t('12.4秒・無音・72枚の実描画。成長→新しい枝の再成長。','12.4 s, silent, 72 actual renders. Growth, pruning, new branch growth.')}</figcaption></figure>
+<div class="watch-details"><p><strong>{t('根の乾燥が枝葉と幹根の肥大へ波及し、剪定した枝の代わりに新しい枝が育つ。','Root drought affects crown and radial growth; new branches replace pruned structures.')}</strong></p>
+<p>{t('中央の木の96ステップ時冠段階：通常26,422／乾燥1,831。剪定後の成熟は通常272／再乾燥・遮光317ステップ。','Middle tree at tick 96: 26,422 normal vs 1,831 drought crown stages. Regrowth completes at ticks 272 vs 317.')}</p>
+<p>{t('253,600成長許可の独立照合・3,534資源収支検査・Lean15補題・Godot固定観測と改訂拒否を検証。','253,600 independently checked grants, 3,534 resource balances, 15 Lean lemmas and Godot fixed-view revision checks.')}</p>
+<p class="note">{t('抽象成長段階と整数トークンによる有限造形モデル。植物の実測や自由視点の作画品質保証ではありません。','Finite geometry model using abstract stages and integer tokens, not plant measurements or a free-view quality guarantee.')}</p>
+<p>{github('research-v1.6-coupled-growth/README'+suffix+'.md',t('v1.6 定義・検証・再現','v1.6 definition, evidence and reproduction'))} · {link('media/v1.6-coupled-growth/TSG-growth-prune-regrowth.mp4',t('MP4を直接開く（約2MB）','Open MP4 directly (~2 MB)'))}</p></div></div>
+<div class="grid">
+{figure('media/v1.6-coupled-growth/coupled-growth-'+L+'.jpg',t('乾燥の影響が幹・枝・葉へ伝わる','Root drought affects crown and radial growth'),t('同じ96ステップの実描画。','Actual renders at the same tick 96.'))}
+{figure('media/v1.6-coupled-growth/coupled-pruning-'+L+'.jpg',t('剪定から異なる形の再成長へ','Pruning and growth of a new branch'),t('保持した器官の形状・接続は維持。','Retained organ geometry and attachments preserved.'))}
+</div></section>
 <section id="continuous-view"><h2>{t('v1.5 連続視点と森林の支持予算','v1.5 Continuous-view and forest support budgets')}</h2>
 {figure('media/v1.5-continuous-view/forest-budget-'+L+'.png',t('杉4本の合併支持と実差画素','Union support and actual changed pixels for four cedars'),t('保守支持の画素集合を合併し画面予算を検査する。','Conservatively union projected pixel support and check the screen budget.'))}
 <p><strong>{t('単木256比較＋森林24比較。支持外のRGB差0画素。','256 single-tree + 24 forest comparisons; zero changed RGB pixels outside certified support.')}</strong></p>
@@ -110,6 +124,7 @@ for ja in [True,False]:
  link(G+'/tree/v1.3-research',t('v1.3研究固定版','Fixed v1.3 research release')),
  link(G+'/tree/v1.4-research',t('v1.4研究固定版','Fixed v1.4 research release')),
  link(G+'/tree/v1.5-research',t('v1.5研究固定版','Fixed v1.5 research release')),
+ link(G+'/tree/v1.6-research',t('v1.6研究固定版','Fixed v1.6 research release')),
  github('research-v1.3-complex-phase/README'+suffix+'.md',t('v1.3 複素位相研究','v1.3 complex-phase study')),
  github('research-v1.2-observation/README'+suffix+'.md',t('v1.2 四段階観測研究','v1.2 four-stage observation study')),
  github('REPRODUCTION.md',t('本体の再現手順','Core reproduction')),

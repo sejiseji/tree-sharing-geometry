@@ -67,3 +67,6 @@ These are research candidates outside the v1.0 tag; the stable IDs and original 
 
 ## v1.5 research / 連続視点支持予算契約
 [TSG-V01-C (CVSB, candidate)](research-v1.5-continuous-view/README.ja.md): conservative projected supports for bounded camera cells and union budgets; primary local opaque/cutout profile only, invalidation on changed geometry and view, direct fallback. 有界カメラセルの保守支持、複数木の画素集合合併、契約外は直接法。
+
+## v1.6 research / 生育・環境フィードバック連成
+[TSG-E04（研究候補） / Coupled growth and environmental feedback](research-v1.6-coupled-growth/README.ja.md): feedback of current root/leaf demands into E02 role-level resource transport, paid prefix/radial growth and generation-separated pruning/regrowth; stage-specific, fixed-observation rendering with direct fallback. 役割単位の抽象輸送、実段階需要、別払い肥大、新ID、固定観測の契約。既存E01/E02/U03/U04/U05を接続した有限候補。

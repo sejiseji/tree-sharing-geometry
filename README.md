@@ -2,6 +2,12 @@
 
 **Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
 
+[![Actual 3D growth, pruning and regrowth timelapse](docs/media/v1.6-coupled-growth/growth-pruning-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#coupled-growth)
+
+**v1.6 research — Coupled growth and environmental feedback:** an abstract finite model where root drought affects crown and radial development, and a new branch grows after pruning. 253,600 independently replayed grants, 15 Lean lemmas, fixed-observation Godot checks. [Watch the 12.4 s video and figures](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#coupled-growth) · [Definition, checks and reproduction](research-v1.6-coupled-growth/README.md)
+
+
+
 [![Animated Godot comparison of four tree species: full geometry (top), hybrid patch rendering (bottom)](docs/media/watch/readme-motion.gif)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#watch)
 
 *Actual Godot footage, rearranged into a 2.4-second loop: camphor, pine, ginkgo and Japanese cedar. Top: full geometry; bottom: opaque + cutout patches. Same local wind phase, fixed view. This is a comparison of representations, not an automatic LOD transition.*
