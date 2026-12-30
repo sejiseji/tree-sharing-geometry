@@ -1,0 +1,61 @@
+{
+  "source_faces": 336743,
+  "leaf_organs": 20661,
+  "keys": 256,
+  "vertices_render": 1335973,
+  "triangles": 662487,
+  "fixed_geometry_hash": "de2f8acee412d5ad7c90d6c0b395b5f83a5216ecb10028c6a526c2fb5c517802",
+  "glb_hash": "ca0e88291dbd479bb1c6c55dbeb00d88936ab8f102bef8d582bdd4dafbe31e80",
+  "counts": {
+    "broad/trunk": 578,
+    "open/trunk": 578,
+    "lean/trunk": 578,
+    "broad/root_flare": 232,
+    "open/root_flare": 232,
+    "lean/root_flare": 232,
+    "broad/branch": 68058,
+    "open/branch": 42170,
+    "lean/branch": 38136,
+    "broad/leaf": 102393,
+    "open/leaf": 49752,
+    "lean/leaf": 33804
+  },
+  "region_counts": {
+    "8": 37715,
+    "4": 7736,
+    "9": 86782,
+    "16": 526,
+    "12": 3150,
+    "17": 18863,
+    "13": 13953,
+    "18": 40883,
+    "20": 9928,
+    "21": 35290,
+    "22": 10381,
+    "5": 35416,
+    "10": 126,
+    "14": 18310,
+    "15": 150,
+    "19": 392,
+    "25": 15965,
+    "26": 1177
+  },
+  "bounds": [
+    [
+      -13.460746765136719,
+      -0.15230794250965118,
+      -5.346377849578857
+    ],
+    [
+      12.88023567199707,
+      12.439517974853516,
+      5.932790279388428
+    ]
+  ],
+  "inputs_sha256": {
+    "root_flare.tsgo": "9f1a36c554b3f4dcae26b5aeaaeab5f58c27882521f286f9ebcbeb4ecbc23dc2",
+    "branch.tsgo": "4b61ee1c048e2308804f32a2a7073936dcc7ed26de6cadee33550989585db358",
+    "trunk.tsgo": "af5e6cb19389d0e8ffd90ba56148b66e77c59937748135de6dcaa40201395e54",
+    "leaf.tsgo": "99d5c45d90dc19f55aa37f9192d120a82b1aef02ed271982fbb256f8b071449f"
+  }
+}

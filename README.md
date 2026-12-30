@@ -2,6 +2,10 @@
 
 **Shared tree structures, individual growth, and view-dependent rendering for games and visual media.**
 
+<a href="https://sejiseji.github.io/tree-sharing-geometry/index.en.html#tcss"><img src="docs/media/tcss-v0.1/summer.png" width="49%" alt="Summer render"> <img src="docs/media/tcss-v0.1/late.png" width="49%" alt="Late autumn render"></a>
+
+**TCSS v0.1 — Tree Color State Sharing (connection to ATG)** — Fixed individual geometry, 336,743 faces reconstructed from 256 color-response classes. 45,123,562 exact direct comparisons. GPU performance versus a conventional shader remains untested. [Definition, evidence and reproduction](research-tcss-v0.1/README.md) · [Six actual renders](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#tcss)
+
 [![Actual Godot renders of 48 trees](docs/media/v1.9-adaptive-forest/adaptive-forest-en.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#adaptive-forest)
 
 **v1.9 research — Resource-Adaptive Rendering Selection (RARS)** — 29,412 measured test frames and 123 image comparisons within the 5% screen-support budget. Distant 48-tree buffer memory: 64.9 to 21.8 MiB, while process RSS rose from 662.9 to 806.7 MiB. The policy also selects direct rendering depending on speed and memory objectives. [Definition, measurements and reproduction](research-v1.9-adaptive-forest/README.md) · [Visual overview](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#adaptive-forest)

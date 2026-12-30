@@ -1,0 +1,2 @@
+exact_reproduction [('game/forest.glb', True), ('game/golden.rgba', True), ('game/individual.rgba', True), ('game/early.rgba', True), ('game/shade.rgba', True), ('game/summer.rgba', True), ('game/late.rgba', True), ('results/facekeys.bin', True), ('results/faceclasses.bin', True), ('results/pointpos.bin', True), ('results/geometry.json', True)]
+render_png_hashes [('summer.png', False), ('individual.png', True), ('shade.png', True), ('golden.png', True), ('early.png', True), ('late.png', True)]

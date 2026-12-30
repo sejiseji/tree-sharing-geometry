@@ -2,6 +2,10 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+<a href="https://sejiseji.github.io/tree-sharing-geometry/#tcss"><img src="docs/media/tcss-v0.1/summer.png" width="49%" alt="夏の実描画"> <img src="docs/media/tcss-v0.1/late.png" width="49%" alt="晩秋の実描画"></a>
+
+**TCSS v0.1：樹形色状態共有（色共有幾何との接続）** — 個体の形状を固定し、336,743面を256色応答クラスで復元。45,123,562面状態の直接比較が完全一致。通常シェーダーとのGPU性能差は未検証。 [定義・検証・再現](research-tcss-v0.1/README.ja.md) · [6状態の実描画](https://sejiseji.github.io/tree-sharing-geometry/#tcss)
+
 [![48本の近景・遠景の実Godot描画](docs/media/v1.9-adaptive-forest/adaptive-forest-ja.png)](https://sejiseji.github.io/tree-sharing-geometry/#adaptive-forest)
 
 **v1.9研究版：資源適応型描画選択（RARS）** — 29,412計測フレーム・123実画像比較、画面支持5%以内。48本の遠景でGodot報告バッファ64.9→21.8MiB。一方、プロセス全体のRSSは662.9→806.7MiBに増加。速度・メモリ目的に応じて直接法も選択。 [定義・実測・再現](research-v1.9-adaptive-forest/README.ja.md) · [解説ページ](https://sejiseji.github.io/tree-sharing-geometry/#adaptive-forest)

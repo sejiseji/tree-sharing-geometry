@@ -4,8 +4,22 @@
 <meta name="description" content="有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="watch.css">
 <link rel="icon" href="favicon.svg"><link rel="alternate" hreflang="en" href="index.en.html"></head>
 <body><header><div class="top"><a href="https://github.com/sejiseji/tree-sharing-geometry">TSG · GitHub</a><a href="index.en.html">English</a></div>
-<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#adaptive-forest">v1.9 資源適応型描画選択</a><a href="#dynamic-observation">v1.8 動的観測支持契約</a><a href="#forest-growth">v1.7 森林生育</a><a href="#coupled-growth">v1.6 成長・剪定</a><a href="#continuous-view">v1.5 連続視点</a><a href="#environment-adaptation">v1.4 環境適応</a><a href="#individuals">個体差・環境</a><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
+<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#tcss">TCSS 樹形×色</a><a href="#adaptive-forest">v1.9 資源適応型描画選択</a><a href="#dynamic-observation">v1.8 動的観測支持契約</a><a href="#forest-growth">v1.7 森林生育</a><a href="#coupled-growth">v1.6 成長・剪定</a><a href="#continuous-view">v1.5 連続視点</a><a href="#environment-adaptation">v1.4 環境適応</a><a href="#individuals">個体差・環境</a><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
 <main>
+<section id="tcss"><h2>TCSS v0.1 樹形色状態共有</h2>
+<div class="grid">
+<figure class="card"><h3>夏</h3><a href="media/tcss-v0.1/summer.png" aria-label="夏"><img src="media/tcss-v0.1/summer.png" loading="lazy" alt="夏"></a><figcaption>3個体の形状・視点・照明を固定。</figcaption></figure>
+<figure class="card"><h3>晩秋</h3><a href="media/tcss-v0.1/late.png" aria-label="晩秋"><img src="media/tcss-v0.1/late.png" loading="lazy" alt="晩秋"></a><figcaption>色状態のみ変更。</figcaption></figure>
+</div>
+<p><strong>336,743面・256応答クラス。45,123,562面状態の直接比較が完全一致。Lean14定理・Rust4テスト・独立Python照合。</strong></p>
+<div class="grid">
+<figure class="card"><h3>紅葉途中</h3><a href="media/tcss-v0.1/early.png" aria-label="紅葉途中"><img src="media/tcss-v0.1/early.png" loading="lazy" alt="紅葉途中"></a><figcaption>個体ごとに異なる紅葉応答。</figcaption></figure>
+<figure class="card"><h3>共通光色</h3><a href="media/tcss-v0.1/golden.png" aria-label="共通光色"><img src="media/tcss-v0.1/golden.png" loading="lazy" alt="共通光色"></a><figcaption>共有する光色の入力を変更。</figcaption></figure>
+<figure class="card"><h3>局所遮光</h3><a href="media/tcss-v0.1/shade.png" aria-label="局所遮光"><img src="media/tcss-v0.1/shade.png" loading="lazy" alt="局所遮光"></a><figcaption>24クラス、13,953面に局所影響。</figcaption></figure>
+<figure class="card"><h3>中央木だけの偏差</h3><a href="media/tcss-v0.1/individual.png" aria-label="中央木だけの偏差"><img src="media/tcss-v0.1/individual.png" loading="lazy" alt="中央木だけの偏差"></a><figcaption>60クラス、49,752葉面に影響。</figcaption></figure>
+</div>
+<p class="note">見た目は通常のシェーダーでも再現可能。本研究は応答同値と支持差分の契約。GPU速度・植物生理・学術的新規性は未検証。</p>
+<p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-tcss-v0.1/README.ja.md">TCSS 定義・検証・再現</a> · <a href="https://github.com/sejiseji/color-sharing-geometry">色共有幾何</a></p></section>
 <section id="adaptive-forest"><h2>v1.9 資源適応型描画選択（RARS）</h2>
 <figure class="card"><a href="media/v1.9-adaptive-forest/adaptive-forest-ja.png"><img src="media/v1.9-adaptive-forest/adaptive-forest-ja.png" width="1600" height="1040" alt="48本の近景・遠景の実Godot描画" fetchpriority="high"></a><figcaption>48本の近景・遠景の実Godot描画</figcaption></figure>
 <p><strong>29,412計測フレーム・123実画像比較、画面支持5%以内。48本の遠景でGodot報告バッファ64.9→21.8MiB。一方、プロセス全体のRSSは662.9→806.7MiBに増加。速度・メモリ目的に応じて直接法も選択。</strong></p>

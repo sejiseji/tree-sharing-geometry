@@ -1,0 +1,9 @@
+summer: dirty keys 169, touched faces 185949, changed faces 185949, exact
+early: dirty keys 0, touched faces 0, changed faces 0, exact
+late: dirty keys 169, touched faces 185949, changed faces 185949, exact
+golden: dirty keys 256, touched faces 336743, changed faces 336743, exact
+shade: dirty keys 24, touched faces 13953, changed faces 13953, exact
+individual: dirty keys 60, touched faces 49752, changed faces 49752, exact
+scenarios=134, face-state comparisons=45123562
+faces=336743 keys=256 target_region=13 region_faces=13953 tree_leaf_mask=011
+median_ms direct_faces=1.193459 palette_only=0.001041 grouped_expand=0.078208 local_patch=0.000292

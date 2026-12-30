@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('adaptive-forest',t('v1.9 資源適応型描画選択','v1.9 adaptive rendering')),('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('tcss',t('TCSS 樹形×色','TCSS tree × color')),('adaptive-forest',t('v1.9 資源適応型描画選択','v1.9 adaptive rendering')),('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,20 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="tcss"><h2>{t('TCSS v0.1 樹形色状態共有','TCSS v0.1 Tree Color State Sharing')}</h2>
+<div class="grid">
+{figure('media/tcss-v0.1/summer.png',t('夏','Summer'),t('3個体の形状・視点・照明を固定。','Three distinct individuals; fixed geometry, view and lighting.'))}
+{figure('media/tcss-v0.1/late.png',t('晩秋','Late autumn'),t('色状態のみ変更。','Only the color state changes.'))}
+</div>
+<p><strong>{t('336,743面・256応答クラス。45,123,562面状態の直接比較が完全一致。Lean14定理・Rust4テスト・独立Python照合。','336,743 faces; 256 response classes; 45,123,562 exact direct comparisons. 14 Lean theorems, 4 Rust tests, independent Python verification.')}</strong></p>
+<div class="grid">
+{figure('media/tcss-v0.1/early.png',t('紅葉途中','Early autumn'),t('個体ごとに異なる紅葉応答。','Individual phenology responses.'))}
+{figure('media/tcss-v0.1/golden.png',t('共通光色','Common light tint'),t('共有する光色の入力を変更。','Change the shared light-color input.'))}
+{figure('media/tcss-v0.1/shade.png',t('局所遮光','Regional shade'),t('24クラス、13,953面に局所影響。','24 classes and 13,953 affected faces.'))}
+{figure('media/tcss-v0.1/individual.png',t('中央木だけの偏差','Middle-tree response'),t('60クラス、49,752葉面に影響。','60 classes and 49,752 affected leaf faces.'))}
+</div>
+<p class="note">{t('見た目は通常のシェーダーでも再現可能。本研究は応答同値と支持差分の契約。GPU速度・植物生理・学術的新規性は未検証。','A conventional shader can reproduce the appearance. TCSS defines response equivalence and local support updates; GPU speed, plant physiology and scholarly novelty are unverified.')}</p>
+<p>{github('research-tcss-v0.1/README'+suffix+'.md',t('TCSS 定義・検証・再現','TCSS definition, evidence and reproduction'))} · {link('https://github.com/sejiseji/color-sharing-geometry',t('色共有幾何','Color Sharing Geometry'))}</p></section>
 <section id="adaptive-forest"><h2>{t('v1.9 資源適応型描画選択（RARS）','v1.9 Resource-Adaptive Rendering Selection (RARS)')}</h2>
 <figure class="card"><a href="media/v1.9-adaptive-forest/adaptive-forest-{L}.png"><img src="media/v1.9-adaptive-forest/adaptive-forest-{L}.png" width="1600" height="1040" alt="{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}" fetchpriority="high"></a><figcaption>{t('48本の近景・遠景の実Godot描画','Actual Godot renders of 48 trees')}</figcaption></figure>
 <p><strong>{t('29,412計測フレーム・123実画像比較、画面支持5%以内。48本の遠景でGodot報告バッファ64.9→21.8MiB。一方、プロセス全体のRSSは662.9→806.7MiBに増加。速度・メモリ目的に応じて直接法も選択。','29,412 measured test frames and 123 image comparisons within the 5% screen-support budget. Distant 48-tree buffer memory: 64.9 to 21.8 MiB, while process RSS rose from 662.9 to 806.7 MiB. The policy also selects direct rendering depending on speed and memory objectives.')}</strong></p>

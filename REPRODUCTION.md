@@ -42,3 +42,6 @@ Run Lean Dynamic.lean and Python verify.py stress scale-48 against the compresse
 ## v1.9 Resource-Adaptive Rendering Selection (RARS) / 資源適応型描画選択（RARS）
 
 Run Lean Adaptive.lean, Python numeric.py and Python verify.py results final wide short. Unpack calibration JSON in a disposable copy before native replay. Timing varies. [Research evidence](research-v1.9-adaptive-forest/README.md) / [日本語](research-v1.9-adaptive-forest/README.ja.md)。
+
+## TCSS v0.1 Tree Color State Sharing / 樹形色状態共有
+Run `sh reproduce.sh` from `research-tcss-v0.1` with Python 3, Rust and Lean 4.19.0; optional Godot 4.8 Metal render. [Research and detailed instructions](research-tcss-v0.1/README.md) / [日本語](research-tcss-v0.1/README.ja.md)。
