@@ -10,6 +10,10 @@
 
 **G07：ゲーム活用からの展開研究** — 初期枝と新枝の肥大、共同資源・空間解決、反復剪定を共通時計へ統合。3合成樹形×資源2条件×剪定時刻2条件の288時刻で直接・共有・逆列挙の全履歴一致。十分な資源の6条件で再剪定と再成長が成立し、有限資源では24時刻内に未成立。独立360時刻、Lean14補題＋5例。2D整数模式モデルであり、実植物・3D衝突・実時間高速化・ゲームへの新方式統合は未検証。 [図と結果](https://sejiseji.github.io/tree-sharing-geometry/#g07) · [定義・再現](research-g07-frozen-growth/README.ja.md)
 
+[![G08 既存3個体の実描画](docs/media/g08/G08-ThreeTrees.png)](https://sejiseji.github.io/tree-sharing-geometry/#g08)
+
+**G08：実3D樹形の接続・肥大・反復剪定** — 旧枝3,462本は元の断面中心接続を保持し、新芽は親の表面頂点を再計算して移送。12条件・288時刻一致、独立857表面接続、4,300新リング、47,112支払、6再剪定と再成長。Blender接続読戻し最大0.481µm、Lean10補題。地下根・旧枝伸長・連続衝突・生物学較正は対象外。 [実描画動画と比較](https://sejiseji.github.io/tree-sharing-geometry/#g08) · [定義・再現](research-g08-real-anchors/README.ja.md)
+
 <a href="https://sejiseji.github.io/tree-sharing-geometry/#tcss"><img src="docs/media/tcss-v0.1/summer.png" width="49%" alt="夏の実描画"> <img src="docs/media/tcss-v0.1/late.png" width="49%" alt="晩秋の実描画"></a>
 
 **TCSS v0.1：樹形色状態共有（色共有幾何との接続）** — 個体の形状を固定し、336,743面を256色応答クラスで復元。45,123,562面状態の直接比較が完全一致。通常シェーダーとのGPU性能差は未検証。 [定義・検証・再現](research-tcss-v0.1/README.ja.md) · [6状態の実描画](https://sejiseji.github.io/tree-sharing-geometry/#tcss)

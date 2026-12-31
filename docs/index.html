@@ -4,7 +4,7 @@
 <meta name="description" content="有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="watch.css">
 <link rel="icon" href="favicon.svg"><link rel="alternate" hreflang="en" href="index.en.html"></head>
 <body><header><div class="top"><a href="https://github.com/sejiseji/tree-sharing-geometry">TSG · GitHub</a><a href="index.en.html">English</a></div>
-<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#whole-growth">群拡張・全木成長</a><a href="#g07">G07 ゲーム活用からの展開</a><a href="#tcss">TCSS 樹形×色</a><a href="#adaptive-forest">v1.9 資源適応型描画選択</a><a href="#dynamic-observation">v1.8 動的観測支持契約</a><a href="#forest-growth">v1.7 森林生育</a><a href="#coupled-growth">v1.6 成長・剪定</a><a href="#continuous-view">v1.5 連続視点</a><a href="#environment-adaptation">v1.4 環境適応</a><a href="#individuals">個体差・環境</a><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
+<h1>樹形共有幾何</h1><p class="subtitle">有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。</p><nav aria-label="ページ内移動"><a href="#whole-growth">群拡張・全木成長</a><a href="#g07">G07 ゲーム活用からの展開</a><a href="#g08">G08 実三次元接続</a><a href="#tcss">TCSS 樹形×色</a><a href="#adaptive-forest">v1.9 資源適応型描画選択</a><a href="#dynamic-observation">v1.8 動的観測支持契約</a><a href="#forest-growth">v1.7 森林生育</a><a href="#coupled-growth">v1.6 成長・剪定</a><a href="#continuous-view">v1.5 連続視点</a><a href="#environment-adaptation">v1.4 環境適応</a><a href="#individuals">個体差・環境</a><a href="#complex-phase">v1.3 複素位相</a><a href="#four-stage">v1.2 自動切替</a><a href="#watch">比較動画</a><a href="#overview">定義体系</a><a href="#guides">仕組み</a><a href="#canopy">4樹種比較</a><a href="#research">研究・再現</a></nav></header>
 <main>
 <section id="whole-growth"><h2>全木の成長と剪定：群拡張から共通成長時計へ</h2>
 <p>同じ広葉樹の異なる3個体で、剪定側と残存側の実際の親→子の連鎖を30世代まで追跡。各個体の形状差と成長履歴を維持します。</p>
@@ -36,6 +36,14 @@
 <p>凍結提案→安定優先順位で水・炭素・空間・生存枠を共同解決→確定→接続移送。独立リプレイ360時刻・1,636提案・965支払・126出生・2,869接続・21剪定。Lean14補題＋5例。</p>
 <p class="note">2D整数の合成樹形。生物学的較正、連続3D衝突、実時間高速化、ゲームへの実装統合は未検証。有限資源で永久に再剪定できないという主張ではありません。</p>
 <p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-g07-frozen-growth/README.ja.md">G07 定義・検証・再現</a> · <a href="https://sejiseji.github.io/BranchGarden/">BranchGarden</a></p></section>
+<section id="g08"><h2>G08：実三次元樹形の接続・肥大・反復剪定</h2>
+<p>G06の実3樹形にG07の凍結提案を適用。既存の中心接続型と新芽の表面接続型を区別し、親の肥大後の表面座標を子孫へ伝播します。</p>
+<figure class="card"><video controls playsinline muted loop preload="metadata" width="720" height="680" poster="media/g08/G08-AnchorCloseup.png"><source src="media/g08/G08-Recut.mp4" type="video/mp4"></video><figcaption>幅広型の24実レンダー、11.77秒、接続診断のため周囲枝葉を非表示。</figcaption></figure>
+<figure class="card"><h3>原形・EASY・有限資源</h3><a href="media/g08/G08-ThreeTrees.png" aria-label="原形・EASY・有限資源"><img src="media/g08/G08-ThreeTrees.png" loading="lazy" alt="原形・EASY・有限資源"></a><figcaption>元3個体、同一個体の固定カメラ。</figcaption></figure>
+<figure class="card"><h3>表面接続接写</h3><a href="media/g08/G08-AnchorCloseup.png" aria-label="表面接続接写"><img src="media/g08/G08-AnchorCloseup.png" loading="lazy" alt="表面接続接写"></a><figcaption>十分な資源で再剪定と脇芽出生。有限資源では24時刻内閾値未達。</figcaption></figure>
+<p><strong>288時刻の直接・共有・逆列挙一致。独立180,768提案・47,112付与・857表面接続・4,300新リング・6再剪定。Blender実メッシュ基底誤差最大0.481µm、Lean10補題＋3例。</strong></p>
+<p class="note">有限のサンプルリング契約。旧枝伸長、地下根連成、連続3D衝突、植物生理、実時間性能、ゲーム統合は本研究の検証範囲外。旧剪定痕の丸点は診断マーカー。</p>
+<p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-g08-real-anchors/README.ja.md">G08 定義・検証・再現</a></p></section>
 <section id="tcss"><h2>TCSS v0.1 樹形色状態共有</h2>
 <div class="grid">
 <figure class="card"><h3>夏</h3><a href="media/tcss-v0.1/summer.png" aria-label="夏"><img src="media/tcss-v0.1/summer.png" loading="lazy" alt="夏"></a><figcaption>3個体の形状・視点・照明を固定。</figcaption></figure>

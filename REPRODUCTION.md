@@ -48,3 +48,6 @@ Run `sh reproduce.sh` from `research-tcss-v0.1` with Python 3, Rust and Lean 4.1
 
 ## G07 frozen growth / 凍結提案・共同解決・反復剪定
 In a separate working copy of [research-g07-frozen-growth](research-g07-frozen-growth/README.md), run `python3 model.py`, `python3 verify.py`, optionally `lean G07.lean` (Lean 4.19) and `swift render.swift` (macOS AppKit). [日本語](research-g07-frozen-growth/README.ja.md).
+
+## G08 real anchors
+Run model.py, verify.py, Lean G08.lean, Blender render.py, Panels.swift and Video.swift in an isolated copy. [日本語](research-g08-real-anchors/README.ja.md) / [English](research-g08-real-anchors/README.md).

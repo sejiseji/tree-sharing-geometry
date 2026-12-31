@@ -53,3 +53,6 @@ The G01–G05 studies are separate finite research examples. G02's old cut-socke
 
 ## G07 game-informed finite research / ゲーム活用からの有限研究
 Synthetic 2D integer geometry and abstract cells; not continuous 3D collision, calibrated biology, optimal resource allocation, runtime speedup, or BranchGarden integration. Recutting depends on parent support, surviving buds, resource supply and capacity. The finite-budget 24-tick result is not a permanent impossibility. [Details](research-g07-frozen-growth/README.md) / [日本語](research-g07-frozen-growth/README.ja.md).
+
+## G08 sampled 3D attachment contract
+Existing source geometry with finite radial scaling; not continuous collision, biomechanics, calibrated plant growth, underground coupling or verified runtime gain. [Details](research-g08-real-anchors/README.md) / [日本語](research-g08-real-anchors/README.ja.md).

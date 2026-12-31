@@ -1,0 +1,34 @@
+VideoCheck.swift:4:30: warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+ 2 | import AVFoundation
+ 3 | let asset=AVURLAsset(url:URL(fileURLWithPath:"G08-Recut.mp4"))
+ 4 | let d=CMTimeGetSeconds(asset.duration)
+   |                              `- warning: 'duration' was deprecated in macOS 13.0: Use load(.duration) instead [#DeprecatedDeclaration]
+ 5 | precondition(abs(d-11.766667)<0.06)
+ 6 | precondition(asset.tracks(withMediaType:.video).count==1 && asset.tracks(withMediaType:.audio).isEmpty)
+
+VideoCheck.swift:6:20: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+ 4 | let d=CMTimeGetSeconds(asset.duration)
+ 5 | precondition(abs(d-11.766667)<0.06)
+ 6 | precondition(asset.tracks(withMediaType:.video).count==1 && asset.tracks(withMediaType:.audio).isEmpty)
+   |                    `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+ 7 | let g=AVAssetImageGenerator(asset:asset)
+ 8 | for t in [0.1,4.8,6.2,8.2,11.2]{
+
+VideoCheck.swift:6:67: warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+ 4 | let d=CMTimeGetSeconds(asset.duration)
+ 5 | precondition(abs(d-11.766667)<0.06)
+ 6 | precondition(asset.tracks(withMediaType:.video).count==1 && asset.tracks(withMediaType:.audio).isEmpty)
+   |                                                                   `- warning: 'tracks(withMediaType:)' was deprecated in macOS 13.0: Use loadTracks(withMediaType:) instead [#DeprecatedDeclaration]
+ 7 | let g=AVAssetImageGenerator(asset:asset)
+ 8 | for t in [0.1,4.8,6.2,8.2,11.2]{
+
+VideoCheck.swift:9:15: warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+ 7 | let g=AVAssetImageGenerator(asset:asset)
+ 8 | for t in [0.1,4.8,6.2,8.2,11.2]{
+ 9 |  let im=try g.copyCGImage(at:CMTime(seconds:t,preferredTimescale:600),actualTime:nil);precondition(im.width==720&&im.height==680)
+   |               `- warning: 'copyCGImage(at:actualTime:)' was deprecated in macOS 15.0: Use generateCGImageAsynchronouslyForTime:completionHandler: instead [#DeprecatedDeclaration]
+10 | }
+11 | print("DECODE PASS",d,"720×680, silent, 5 time samples")
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+DECODE PASS 11.766666666666667 720×680, silent, 5 time samples

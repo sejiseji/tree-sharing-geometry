@@ -1,0 +1,17 @@
+{
+  "ticks": 288,
+  "proposals": 180768,
+  "grants": 47112,
+  "old_support": 306816,
+  "old_ring_centroids": 30151,
+  "surface_anchors": 857,
+  "new_ring_checks": 4300,
+  "births": 50,
+  "recuts": 6,
+  "re_growth": 6,
+  "max_surface_error_m": 4.449557262054371e-16,
+  "max_embedded_error_m": 7.013901994375946e-07,
+  "max_ring_center_error_m": 1.7763568394002505e-15,
+  "max_anchor_motion_m": 0.008712012787735233,
+  "case_ticks": 288
+}
