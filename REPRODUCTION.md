@@ -45,3 +45,6 @@ Run Lean Adaptive.lean, Python numeric.py and Python verify.py results final wid
 
 ## TCSS v0.1 Tree Color State Sharing / 樹形色状態共有
 Run `sh reproduce.sh` from `research-tcss-v0.1` with Python 3, Rust and Lean 4.19.0; optional Godot 4.8 Metal render. [Research and detailed instructions](research-tcss-v0.1/README.md) / [日本語](research-tcss-v0.1/README.ja.md)。
+
+## G07 frozen growth / 凍結提案・共同解決・反復剪定
+In a separate working copy of [research-g07-frozen-growth](research-g07-frozen-growth/README.md), run `python3 model.py`, `python3 verify.py`, optionally `lean G07.lean` (Lean 4.19) and `swift render.swift` (macOS AppKit). [日本語](research-g07-frozen-growth/README.ja.md).

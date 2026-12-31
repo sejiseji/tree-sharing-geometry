@@ -1,0 +1,252 @@
+{
+  "scope": "synthetic finite integer slots and reservation cells",
+  "matched_ticks": 288,
+  "summary": {
+    "form1-easy-cut1": {
+      "recut": 9,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        139,
+        147
+      ],
+      "cache": [
+        47,
+        195
+      ]
+    },
+    "form1-easy-cut5": {
+      "recut": 13,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        146,
+        152
+      ],
+      "cache": [
+        54,
+        182
+      ]
+    },
+    "form1-finite-cut1": {
+      "recut": null,
+      "first": 7,
+      "births": 7,
+      "live": 11,
+      "total": [
+        61,
+        76
+      ],
+      "cache": [
+        42,
+        143
+      ]
+    },
+    "form1-finite-cut5": {
+      "recut": null,
+      "first": 7,
+      "births": 6,
+      "live": 10,
+      "total": [
+        62,
+        76
+      ],
+      "cache": [
+        44,
+        136
+      ]
+    },
+    "form2-easy-cut1": {
+      "recut": 9,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        137,
+        146
+      ],
+      "cache": [
+        47,
+        195
+      ]
+    },
+    "form2-easy-cut5": {
+      "recut": 13,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        144,
+        151
+      ],
+      "cache": [
+        55,
+        181
+      ]
+    },
+    "form2-finite-cut1": {
+      "recut": null,
+      "first": 7,
+      "births": 7,
+      "live": 11,
+      "total": [
+        61,
+        76
+      ],
+      "cache": [
+        42,
+        144
+      ]
+    },
+    "form2-finite-cut5": {
+      "recut": null,
+      "first": 7,
+      "births": 6,
+      "live": 10,
+      "total": [
+        62,
+        76
+      ],
+      "cache": [
+        43,
+        137
+      ]
+    },
+    "form3-easy-cut1": {
+      "recut": 9,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        135,
+        145
+      ],
+      "cache": [
+        47,
+        195
+      ]
+    },
+    "form3-easy-cut5": {
+      "recut": 13,
+      "first": 7,
+      "births": 11,
+      "live": 14,
+      "total": [
+        142,
+        150
+      ],
+      "cache": [
+        55,
+        181
+      ]
+    },
+    "form3-finite-cut1": {
+      "recut": null,
+      "first": 7,
+      "births": 7,
+      "live": 11,
+      "total": [
+        61,
+        76
+      ],
+      "cache": [
+        43,
+        143
+      ]
+    },
+    "form3-finite-cut5": {
+      "recut": null,
+      "first": 7,
+      "births": 6,
+      "live": 10,
+      "total": [
+        62,
+        76
+      ],
+      "cache": [
+        45,
+        135
+      ]
+    },
+    "no-bud": {
+      "recut": null,
+      "first": null,
+      "births": 10,
+      "live": 14,
+      "total": [
+        118,
+        127
+      ]
+    },
+    "thin-parent": {
+      "recut": null,
+      "first": 7,
+      "births": 10,
+      "live": 14,
+      "total": [
+        134,
+        141
+      ]
+    },
+    "cap-release": {
+      "recut": null,
+      "first": null,
+      "births": 1,
+      "live": 5,
+      "total": [
+        35,
+        33
+      ]
+    }
+  },
+  "competition": {
+    "joint": [
+      [
+        100,
+        "S"
+      ],
+      [
+        101,
+        "b"
+      ]
+    ],
+    "joint_reverse": [
+      [
+        100,
+        "S"
+      ],
+      [
+        101,
+        "b"
+      ]
+    ],
+    "ordered": [
+      [
+        100,
+        "S"
+      ],
+      [
+        101,
+        "b"
+      ]
+    ],
+    "ordered_reverse": [
+      [
+        101,
+        "S"
+      ],
+      [
+        100,
+        "a"
+      ]
+    ],
+    "disjoint_shared_budget": [
+      [
+        100,
+        "a"
+      ]
+    ]
+  }
+}

@@ -97,3 +97,5 @@ C01 color-state separation, C02 response equivalence over all legal states, C03 
 - TSG-G05: concurrent regrowth and retained-crown growth under one EASY resource pool.
 - Common whole-tree growth clock: proposed cross-contract revision; direct/cache toy checks, not full integration.
 - TSG-G06: bounded thirty-generation parent–child growth on three distinct forms; 30 refers to actual lineage depth, not years; no general biological calibration.
+
+- TSG-G07: frozen proposals, joint resource/slot resolution, common radial growth and conditional recurrent pruning. [Definition](research-g07-frozen-growth/README.md) / [日本語](research-g07-frozen-growth/README.ja.md).

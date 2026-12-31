@@ -6,6 +6,10 @@
 
 **Group extension, pruning and a common whole-tree growth clock (research)** — 25,628 organs across three individuals, 23,125 discrete cut positions, four descendant generations and concurrent regrowth/crown growth in separate studies. G05: 85 attachments and 680 grant checks. G06: 30 actual parent-to-child generations in both lineages across three individuals. Biological calibration and full integration remain unverified. [Videos and results](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#whole-growth) · [Definitions and reproduction](research-g01-g06-whole-growth/README.md)
 
+[![G07 finite-model comparison at equal scale](docs/media/g07/comparison.png)](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#g07)
+
+**G07: research informed by game application** — Integrates initial and new branch radial growth, joint resource/space resolution and repeated pruning in a common clock. Three synthetic shapes × two resource regimes × two cut timings: 288 ticks exactly agree across direct, shared and reverse-enumeration models. Six EASY trials permit recutting and regrowth; finite resources do not reach recutting within 24 ticks. Independent replay of 360 ticks; Lean 14 lemmas and 5 examples. A 2D integer model, not calibrated biology, continuous 3D collision, runtime acceleration or game integration. [Figure and results](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#g07) · [Definition and reproduction](research-g07-frozen-growth/README.md)
+
 <a href="https://sejiseji.github.io/tree-sharing-geometry/index.en.html#tcss"><img src="docs/media/tcss-v0.1/summer.png" width="49%" alt="Summer render"> <img src="docs/media/tcss-v0.1/late.png" width="49%" alt="Late autumn render"></a>
 
 **TCSS v0.1 — Tree Color State Sharing (connection to ATG)** — Fixed individual geometry, 336,743 faces reconstructed from 256 color-response classes. 45,123,562 exact direct comparisons. GPU performance versus a conventional shader remains untested. [Definition, evidence and reproduction](research-tcss-v0.1/README.md) · [Six actual renders](https://sejiseji.github.io/tree-sharing-geometry/index.en.html#tcss)

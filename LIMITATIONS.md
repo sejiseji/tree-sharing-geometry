@@ -50,3 +50,6 @@ No overall memory reduction, general speedup or FPS guarantee. Error safety is i
 ## Group extension and concurrent growth / 群拡張・並行成長
 
 The G01–G05 studies are separate finite research examples. G02's old cut-socket rule is historical and superseded by G03. G03 has discrete sampled cuts; G04/G05 staged branch development; the common clock is a proposed integration contract with a synthetic example. No calibrated natural growth time, all-species validation, repeated continuous-cut guarantee, closed-curve collision guarantee, or fully coupled root/trunk/crown integration. / 既存の固定タグを変更せず、各候補の検証範囲を区別する。
+
+## G07 game-informed finite research / ゲーム活用からの有限研究
+Synthetic 2D integer geometry and abstract cells; not continuous 3D collision, calibrated biology, optimal resource allocation, runtime speedup, or BranchGarden integration. Recutting depends on parent support, surviving buds, resource supply and capacity. The finite-budget 24-tick result is not a permanent impossibility. [Details](research-g07-frozen-growth/README.md) / [日本語](research-g07-frozen-growth/README.ja.md).
