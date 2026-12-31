@@ -1,0 +1,4 @@
+direct-repeat: 1385600 pixels, changed 102856, >20 component 0, max 3, MAE component 0.030714973056197074
+shared-forest: 1385600 pixels, changed 113783, >20 component 0, max 12, MAE component 0.03947700153964588
+shared-forest-2mm: 1385600 pixels, changed 175194, >20 component 18, max 35, MAE component 0.10899754618937645
+shared-forest-4mm: 1385600 pixels, changed 241082, >20 component 396, max 52, MAE component 0.2520879041570439

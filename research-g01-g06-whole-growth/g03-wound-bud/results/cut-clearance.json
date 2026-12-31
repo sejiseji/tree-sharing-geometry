@@ -1,0 +1,8 @@
+{
+  "graph_ports": 14721,
+  "has_vertex_at_least_12cm_from_cut_center": 8766,
+  "none_at_least_12cm_from_cut_center": 5955,
+  "cuts_with_at_least_one_passing_port": 7708,
+  "min_positive_max_vertex_distance_m": 0.020516666400502936,
+  "scope": "distance to cut-face centroid only; not physical clearance of entire wound face"
+}

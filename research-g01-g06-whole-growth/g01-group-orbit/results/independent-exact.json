@@ -1,0 +1,27 @@
+{
+  "trunk": {
+    "organs": 3,
+    "duplicate_necessary_keys": 0,
+    "noncollinear_first_triangles": 3
+  },
+  "branch": {
+    "organs": 3462,
+    "duplicate_necessary_keys": 0,
+    "noncollinear_first_triangles": 3462
+  },
+  "leaf": {
+    "organs": 20661,
+    "duplicate_necessary_keys": 0,
+    "noncollinear_first_triangles": 20661
+  },
+  "root_flare": {
+    "organs": 24,
+    "duplicate_necessary_keys": 0,
+    "noncollinear_first_triangles": 24
+  },
+  "root_underground": {
+    "organs": 1478,
+    "duplicate_necessary_keys": 0,
+    "noncollinear_first_triangles": 1478
+  }
+}

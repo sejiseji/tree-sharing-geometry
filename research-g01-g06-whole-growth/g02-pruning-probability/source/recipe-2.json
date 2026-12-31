@@ -1,0 +1,15 @@
+{
+  "seed": 291,
+  "base_height_m": 8.35,
+  "spread": 1.02,
+  "scaffolds": 7,
+  "laterals": 4,
+  "leaf_density": 0.66,
+  "leaf_size": 1.06,
+  "stem": 1.03,
+  "bias": 0.68,
+  "az": 0,
+  "lower": 0.88,
+  "upper": 1.12,
+  "rise": 0.89
+}

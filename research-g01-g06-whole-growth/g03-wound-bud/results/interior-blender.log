@@ -1,0 +1,171 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Fra:1 Mem:110.45M (Peak 124.53M) | Time:00:01.34 | Rendering 1 / 64 samples
+Fra:1 Mem:100.26M (Peak 124.53M) | Time:00:01.72 | Rendering 25 / 64 samples
+Fra:1 Mem:100.26M (Peak 124.53M) | Time:00:01.99 | Rendering 50 / 64 samples
+Fra:1 Mem:100.32M (Peak 124.53M) | Time:00:02.14 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-before.png'
+Time: 00:02.25 (Saving: 00:00.09)
+
+Fra:1 Mem:87.03M (Peak 87.03M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:87.03M (Peak 87.03M) | Time:00:00.34 | Rendering 25 / 64 samples
+Fra:1 Mem:87.09M (Peak 87.09M) | Time:00:00.66 | Rendering 50 / 64 samples
+Fra:1 Mem:87.03M (Peak 87.09M) | Time:00:00.84 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-pruned.png'
+Time: 00:00.91 (Saving: 00:00.06)
+
+Fra:1 Mem:87.35M (Peak 93.18M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:87.35M (Peak 93.18M) | Time:00:00.33 | Rendering 25 / 64 samples
+Fra:1 Mem:87.41M (Peak 93.18M) | Time:00:00.63 | Rendering 50 / 64 samples
+Fra:1 Mem:87.35M (Peak 93.18M) | Time:00:00.81 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-bud.png'
+Time: 00:00.89 (Saving: 00:00.06)
+
+Fra:1 Mem:87.91M (Peak 93.73M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:87.91M (Peak 93.73M) | Time:00:00.31 | Rendering 25 / 64 samples
+Fra:1 Mem:87.97M (Peak 93.73M) | Time:00:00.61 | Rendering 50 / 64 samples
+Fra:1 Mem:87.91M (Peak 93.73M) | Time:00:00.78 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-regrown.png'
+Time: 00:00.85 (Saving: 00:00.05)
+
+Fra:1 Mem:67.49M (Peak 67.49M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.50M (Peak 67.50M) | Time:00:00.18 | Rendering 25 / 64 samples
+Fra:1 Mem:67.56M (Peak 67.56M) | Time:00:00.35 | Rendering 50 / 64 samples
+Fra:1 Mem:67.50M (Peak 67.56M) | Time:00:00.44 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-diagnostic-before.png'
+Time: 00:00.50 (Saving: 00:00.05)
+
+Fra:1 Mem:67.43M (Peak 67.43M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.43M (Peak 67.43M) | Time:00:00.19 | Rendering 25 / 64 samples
+Fra:1 Mem:67.50M (Peak 67.50M) | Time:00:00.36 | Rendering 50 / 64 samples
+Fra:1 Mem:67.43M (Peak 67.50M) | Time:00:00.46 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-diagnostic-pruned.png'
+Time: 00:00.52 (Saving: 00:00.04)
+
+Fra:1 Mem:67.73M (Peak 67.73M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.73M (Peak 67.73M) | Time:00:00.19 | Rendering 25 / 64 samples
+Fra:1 Mem:67.80M (Peak 67.80M) | Time:00:00.35 | Rendering 50 / 64 samples
+Fra:1 Mem:67.73M (Peak 67.80M) | Time:00:00.45 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-diagnostic-bud.png'
+Time: 00:00.50 (Saving: 00:00.04)
+
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.19 | Rendering 25 / 64 samples
+Fra:1 Mem:68.33M (Peak 68.33M) | Time:00:00.36 | Rendering 50 / 64 samples
+Fra:1 Mem:68.27M (Peak 68.33M) | Time:00:00.46 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-trunk-diagnostic-regrown.png'
+Time: 00:00.51 (Saving: 00:00.05)
+
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:00.40 | Rendering 25 / 64 samples
+Fra:1 Mem:110.67M (Peak 124.72M) | Time:00:00.78 | Rendering 50 / 64 samples
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:01.01 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-before.png'
+Time: 00:01.10 (Saving: 00:00.06)
+
+Fra:1 Mem:109.93M (Peak 123.45M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:109.93M (Peak 123.45M) | Time:00:00.41 | Rendering 25 / 64 samples
+Fra:1 Mem:110.00M (Peak 123.45M) | Time:00:00.82 | Rendering 50 / 64 samples
+Fra:1 Mem:109.93M (Peak 123.45M) | Time:00:01.05 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-pruned.png'
+Time: 00:01.10 (Saving: 00:00.04)
+
+Fra:1 Mem:110.24M (Peak 123.78M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:110.24M (Peak 123.78M) | Time:00:00.44 | Rendering 25 / 64 samples
+Fra:1 Mem:110.30M (Peak 123.78M) | Time:00:00.86 | Rendering 50 / 64 samples
+Fra:1 Mem:110.24M (Peak 123.78M) | Time:00:01.08 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-bud.png'
+Time: 00:01.14 (Saving: 00:00.04)
+
+Fra:1 Mem:110.79M (Peak 124.32M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:110.79M (Peak 124.32M) | Time:00:00.39 | Rendering 25 / 64 samples
+Fra:1 Mem:110.86M (Peak 124.32M) | Time:00:00.79 | Rendering 50 / 64 samples
+Fra:1 Mem:110.79M (Peak 124.32M) | Time:00:01.03 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-regrown.png'
+Time: 00:01.11 (Saving: 00:00.06)
+
+Fra:1 Mem:67.40M (Peak 67.40M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.40M (Peak 67.40M) | Time:00:00.21 | Rendering 25 / 64 samples
+Fra:1 Mem:67.47M (Peak 67.47M) | Time:00:00.40 | Rendering 50 / 64 samples
+Fra:1 Mem:67.40M (Peak 67.47M) | Time:00:00.51 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-diagnostic-before.png'
+Time: 00:00.58 (Saving: 00:00.06)
+
+Fra:1 Mem:67.39M (Peak 67.39M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.39M (Peak 67.39M) | Time:00:00.21 | Rendering 25 / 64 samples
+Fra:1 Mem:67.45M (Peak 67.45M) | Time:00:00.41 | Rendering 50 / 64 samples
+Fra:1 Mem:67.39M (Peak 67.45M) | Time:00:00.52 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-diagnostic-pruned.png'
+Time: 00:00.59 (Saving: 00:00.05)
+
+Fra:1 Mem:67.69M (Peak 67.69M) | Time:00:00.02 | Rendering 1 / 64 samples
+Fra:1 Mem:67.69M (Peak 67.69M) | Time:00:00.22 | Rendering 25 / 64 samples
+Fra:1 Mem:67.75M (Peak 67.75M) | Time:00:00.41 | Rendering 50 / 64 samples
+Fra:1 Mem:67.69M (Peak 67.75M) | Time:00:00.53 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-diagnostic-bud.png'
+Time: 00:00.60 (Saving: 00:00.05)
+
+Fra:1 Mem:68.22M (Peak 68.22M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:68.22M (Peak 68.22M) | Time:00:00.22 | Rendering 25 / 64 samples
+Fra:1 Mem:68.29M (Peak 68.29M) | Time:00:00.41 | Rendering 50 / 64 samples
+Fra:1 Mem:68.22M (Peak 68.29M) | Time:00:00.53 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-primary-diagnostic-regrown.png'
+Time: 00:00.59 (Saving: 00:00.05)
+
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:00.40 | Rendering 25 / 64 samples
+Fra:1 Mem:110.67M (Peak 124.72M) | Time:00:00.79 | Rendering 50 / 64 samples
+Fra:1 Mem:110.61M (Peak 124.72M) | Time:00:01.00 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-before.png'
+Time: 00:01.06 (Saving: 00:00.05)
+
+Fra:1 Mem:110.90M (Peak 124.74M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:110.90M (Peak 124.74M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:110.96M (Peak 124.74M) | Time:00:00.70 | Rendering 50 / 64 samples
+Fra:1 Mem:110.90M (Peak 124.74M) | Time:00:00.90 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-pruned.png'
+Time: 00:00.98 (Saving: 00:00.06)
+
+Fra:1 Mem:111.20M (Peak 125.07M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:111.20M (Peak 125.07M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:111.27M (Peak 125.07M) | Time:00:00.72 | Rendering 50 / 64 samples
+Fra:1 Mem:111.20M (Peak 125.07M) | Time:00:00.91 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-bud.png'
+Time: 00:00.99 (Saving: 00:00.06)
+
+Fra:1 Mem:111.76M (Peak 125.62M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:111.76M (Peak 125.62M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:111.82M (Peak 125.62M) | Time:00:00.72 | Rendering 50 / 64 samples
+Fra:1 Mem:111.76M (Peak 125.62M) | Time:00:00.92 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-regrown.png'
+Time: 00:00.99 (Saving: 00:00.06)
+
+Fra:1 Mem:67.39M (Peak 67.39M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.39M (Peak 67.39M) | Time:00:00.20 | Rendering 25 / 64 samples
+Fra:1 Mem:67.45M (Peak 67.45M) | Time:00:00.39 | Rendering 50 / 64 samples
+Fra:1 Mem:67.39M (Peak 67.45M) | Time:00:00.50 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-diagnostic-before.png'
+Time: 00:00.57 (Saving: 00:00.05)
+
+Fra:1 Mem:67.38M (Peak 67.38M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.38M (Peak 67.38M) | Time:00:00.21 | Rendering 25 / 64 samples
+Fra:1 Mem:67.44M (Peak 67.44M) | Time:00:00.40 | Rendering 50 / 64 samples
+Fra:1 Mem:67.38M (Peak 67.44M) | Time:00:00.52 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-diagnostic-pruned.png'
+Time: 00:00.59 (Saving: 00:00.05)
+
+Fra:1 Mem:67.68M (Peak 67.68M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:67.68M (Peak 67.68M) | Time:00:00.20 | Rendering 25 / 64 samples
+Fra:1 Mem:67.74M (Peak 67.74M) | Time:00:00.37 | Rendering 50 / 64 samples
+Fra:1 Mem:67.68M (Peak 67.74M) | Time:00:00.48 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-diagnostic-bud.png'
+Time: 00:00.55 (Saving: 00:00.05)
+
+Fra:1 Mem:68.21M (Peak 68.21M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:68.21M (Peak 68.21M) | Time:00:00.21 | Rendering 25 / 64 samples
+Fra:1 Mem:68.27M (Peak 68.27M) | Time:00:00.41 | Rendering 50 / 64 samples
+Fra:1 Mem:68.21M (Peak 68.27M) | Time:00:00.53 | Rendering 64 / 64 samples
+Saved: '<study>/results/interior-lateral-diagnostic-regrown.png'
+Time: 00:00.60 (Saving: 00:00.05)
+
+
+Blender quit

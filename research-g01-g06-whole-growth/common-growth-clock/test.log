@@ -1,0 +1,201 @@
+{
+  "scope": "synthetic finite four active buds, not actual plant or FPS benchmark",
+  "summaries": {
+    "prune=False,easy=False,shade=False": {
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checks": 62,
+      "pure_evaluations": 4,
+      "pure_reuses": 58
+    },
+    "prune=False,easy=False,shade=True": {
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checks": 62,
+      "pure_evaluations": 4,
+      "pure_reuses": 58
+    },
+    "prune=False,easy=True,shade=False": {
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checks": 32,
+      "pure_evaluations": 4,
+      "pure_reuses": 28
+    },
+    "prune=False,easy=True,shade=True": {
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checks": 32,
+      "pure_evaluations": 4,
+      "pure_reuses": 28
+    },
+    "prune=True,easy=False,shade=False": {
+      "completed": {
+        "b": 9,
+        "c": 12,
+        "r": 14
+      },
+      "checks": 36,
+      "pure_evaluations": 5,
+      "pure_reuses": 31
+    },
+    "prune=True,easy=False,shade=True": {
+      "completed": {
+        "c": 9,
+        "b": 12,
+        "r": 14
+      },
+      "checks": 36,
+      "pure_evaluations": 7,
+      "pure_reuses": 29
+    },
+    "prune=True,easy=True,shade=False": {
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checks": 28,
+      "pure_evaluations": 5,
+      "pure_reuses": 23
+    },
+    "prune=True,easy=True,shade=True": {
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checks": 28,
+      "pure_evaluations": 7,
+      "pure_reuses": 21
+    }
+  },
+  "survivor_B": {
+    "prune=False,easy=False": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8
+    ],
+    "prune=False,easy=True": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "prune=True,easy=False": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "prune=True,easy=True": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "survivor_B_light_easy": {
+    "False": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "True": [
+      4,
+      4,
+      6,
+      4,
+      4,
+      4,
+      4,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

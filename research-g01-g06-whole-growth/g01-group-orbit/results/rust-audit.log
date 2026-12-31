@@ -1,0 +1,4 @@
+6 malformed/corrupt records refused (mode, truncated, trailing, ref, port, reflection).
+Independent Rust PASS: 15870 exact quaternion positions; 309915 reconstructed vertices, 2203 accepted records; max displacement 0.000999783359 m; max row orthogonality error 0.000000093402; raw positions 3718980 bytes; actual encoded 3510539 bytes
+2mm independent: 11317 accepted records, error 0.001999975424m, orthogonality 0.000000093402, encoded 2562683 bytes
+4mm independent: 18646 accepted records, error 0.003998793496m, orthogonality 0.000000093601, encoded 1800467 bytes

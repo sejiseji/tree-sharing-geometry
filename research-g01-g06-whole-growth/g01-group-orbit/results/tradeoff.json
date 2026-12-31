@@ -1,0 +1,81 @@
+{
+  "sweep": [
+    {
+      "leaves": 20661,
+      "representatives": 20652,
+      "accepted": 9,
+      "cross_tree": 4,
+      "max_vertex_error_m": 0.00023833359753508312,
+      "candidate_comparisons": 638,
+      "position_bytes_direct": 3718980,
+      "position_bytes_proxy_encoded": 3738715,
+      "original_payload_retained": true,
+      "not_measured_vram": true,
+      "tolerance_mm": 0.25,
+      "position_reduction_percent": -0.5306562552097605,
+      "prefer_direct": true
+    },
+    {
+      "leaves": 20661,
+      "representatives": 20479,
+      "accepted": 182,
+      "cross_tree": 106,
+      "max_vertex_error_m": 0.0004988979587770087,
+      "candidate_comparisons": 5041,
+      "position_bytes_direct": 3718980,
+      "position_bytes_proxy_encoded": 3720723,
+      "original_payload_retained": true,
+      "not_measured_vram": true,
+      "tolerance_mm": 0.5,
+      "position_reduction_percent": -0.0468676895277742,
+      "prefer_direct": true
+    },
+    {
+      "leaves": 20661,
+      "representatives": 18458,
+      "accepted": 2203,
+      "cross_tree": 1178,
+      "max_vertex_error_m": 0.00099978335928589,
+      "candidate_comparisons": 36199,
+      "position_bytes_direct": 3718980,
+      "position_bytes_proxy_encoded": 3510539,
+      "original_payload_retained": true,
+      "not_measured_vram": true,
+      "tolerance_mm": 1.0,
+      "position_reduction_percent": 5.604789485288975,
+      "prefer_direct": false
+    },
+    {
+      "leaves": 20661,
+      "representatives": 9344,
+      "accepted": 11317,
+      "cross_tree": 5620,
+      "max_vertex_error_m": 0.0019999754240580835,
+      "candidate_comparisons": 150368,
+      "position_bytes_direct": 3718980,
+      "position_bytes_proxy_encoded": 2562683,
+      "original_payload_retained": true,
+      "not_measured_vram": true,
+      "tolerance_mm": 2.0,
+      "position_reduction_percent": 31.09177785306724,
+      "prefer_direct": false
+    },
+    {
+      "leaves": 20661,
+      "representatives": 2015,
+      "accepted": 18646,
+      "cross_tree": 8146,
+      "max_vertex_error_m": 0.003998793496169839,
+      "candidate_comparisons": 238719,
+      "position_bytes_direct": 3718980,
+      "position_bytes_proxy_encoded": 1800467,
+      "original_payload_retained": true,
+      "not_measured_vram": true,
+      "tolerance_mm": 4.0,
+      "position_reduction_percent": 51.587074950658504,
+      "prefer_direct": false
+    }
+  ],
+  "raw_zlib": 3349849,
+  "proxy_zlib": 3170705
+}

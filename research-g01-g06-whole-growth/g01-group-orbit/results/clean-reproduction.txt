@@ -1,0 +1,1 @@
+Clean numeric reproduction PASS: three encoded binaries and numerical reports byte identical; Lean and independent Rust rerun.

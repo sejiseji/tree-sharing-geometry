@@ -1,0 +1,7 @@
+trunk {'organs': 3, 'individual_counts': {'broad': 1, 'open': 1, 'lean': 1}, 'vertices': 1776, 'exact_matches': 0, 'cross_tree_matches': 0, 'matched_vertices': 0, 'rank_refused': 0, 'representatives': 3}
+branch {'organs': 3462, 'individual_counts': {'broad': 1591, 'open': 981, 'lean': 890}, 'vertices': 159963, 'exact_matches': 0, 'cross_tree_matches': 0, 'matched_vertices': 0, 'rank_refused': 0, 'representatives': 3462}
+leaf {'organs': 20661, 'individual_counts': {'broad': 11377, 'open': 5528, 'lean': 3756}, 'vertices': 309915, 'exact_matches': 0, 'cross_tree_matches': 0, 'matched_vertices': 0, 'rank_refused': 0, 'representatives': 20661}
+Approx leaf {'leaves': 20661, 'representatives': 18458, 'accepted': 2203, 'cross_tree': 1178, 'max_vertex_error_m': 0.00099978335928589, 'candidate_comparisons': 36199, 'position_bytes_direct': 3718980, 'position_bytes_proxy_encoded': 3510539, 'original_payload_retained': True, 'not_measured_vram': True}
+root_flare {'organs': 24, 'individual_counts': {'broad': 8, 'open': 8, 'lean': 8}, 'vertices': 864, 'exact_matches': 0, 'cross_tree_matches': 0, 'matched_vertices': 0, 'rank_refused': 0, 'representatives': 24}
+root_underground {'organs': 1478, 'individual_counts': {'broad': 481, 'open': 480, 'lean': 517}, 'vertices': 99248, 'exact_matches': 0, 'cross_tree_matches': 0, 'matched_vertices': 0, 'rank_refused': 0, 'representatives': 1478}
+PASS 4.049297792000289 seconds

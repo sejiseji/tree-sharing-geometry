@@ -84,3 +84,16 @@ TSG-V05 / RARS: measured setup/render costs, predicted camera-cell transitions, 
 
 ## TCSS v0.1 Tree Color State Sharing / 樹形色状態共有
 C01 color-state separation, C02 response equivalence over all legal states, C03 support-local updates. A fixed-geometry TSG×ATG extension, not a replacement for shaders. [Research](research-tcss-v0.1/README.md) / [日本語](research-tcss-v0.1/README.ja.md)。
+
+
+## Group extension and common growth clock / 群拡張・全木共通成長時計（研究）
+
+[Research overview](research-g01-g06-whole-growth/README.md) / [日本語](research-g01-g06-whole-growth/README.ja.md)
+
+- TSG-G01 GOS: geometric SO(3)/SE(3) orbit sharing, not individual growth-state equivalence.
+- TSG-G02: stochastic direction selection; historical cut-port reuse is superseded by G03.
+- TSG-G03: closed wound exclusion and eligible surviving nearby bud.
+- TSG-G04: discrete generations, prior parent maturity.
+- TSG-G05: concurrent regrowth and retained-crown growth under one EASY resource pool.
+- Common whole-tree growth clock: proposed cross-contract revision; direct/cache toy checks, not full integration.
+- TSG-G06: bounded thirty-generation parent–child growth on three distinct forms; 30 refers to actual lineage depth, not years; no general biological calibration.

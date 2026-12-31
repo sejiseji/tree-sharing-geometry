@@ -16,7 +16,7 @@ for ja in [True,False]:
  title=t('樹形共有幾何','Tree Sharing Geometry')
  alternate=t('index.en.html','index.html');langtext=t('English','日本語')
  proj=t('有限の樹形を共有し、個体ごとの成長・環境・視点に応じた描画を分ける。','Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.')
- nav=[('tcss',t('TCSS 樹形×色','TCSS tree × color')),('adaptive-forest',t('v1.9 資源適応型描画選択','v1.9 adaptive rendering')),('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
+ nav=[('whole-growth',t('群拡張・全木成長','Group & whole-tree growth')),('tcss',t('TCSS 樹形×色','TCSS tree × color')),('adaptive-forest',t('v1.9 資源適応型描画選択','v1.9 adaptive rendering')),('dynamic-observation',t('v1.8 動的観測支持契約','v1.8 dynamic observation')),('forest-growth',t('v1.7 森林生育','v1.7 forest growth')),('coupled-growth',t('v1.6 成長・剪定','v1.6 growth and pruning')),('continuous-view',t('v1.5 連続視点','v1.5 continuous view')),('environment-adaptation',t('v1.4 環境適応','v1.4 environment adaptation')),('individuals',t('個体差・環境','Individuals and environment')),('complex-phase',t('v1.3 複素位相','v1.3 complex phase')),('four-stage',t('v1.2 自動切替','v1.2 adaptive')),('watch',t('比較動画','Video')),('overview',t('定義体系','Definition map')),('guides',t('仕組み','Guides')),('canopy',t('4樹種比較','Four species')),('research',t('研究・再現','Research'))]
  navhtml=''.join(link('#'+id,label) for id,label in nav)
  buttons=''.join(f'<button type="button" data-watch-lang="{a}" aria-pressed="{str(a==L).lower()}">{b}</button>' for a,b in [('ja','日本語'),('en','English'),('clean',t('字幕なし','No captions'))])
  originals=' / '.join(link(RAW+'/research-v1.1-canopy/media/video/TSG-canopy-comparison-'+a+'.mp4',b) for a,b in [('ja','日本語 12.2 MB'),('en','English 12.3 MB'),('clean',t('字幕なし 11.5 MB','No captions 11.5 MB'))])
@@ -29,6 +29,29 @@ for ja in [True,False]:
 <body><header><div class="top"><a href="{G}">TSG · GitHub</a>{link(alternate,langtext)}</div>
 <h1>{title}</h1><p class="subtitle">{proj}</p><nav aria-label="{t('ページ内移動','Page contents')}">{navhtml}</nav></header>
 <main>
+<section id="whole-growth"><h2>{t('全木の成長と剪定：群拡張から共通成長時計へ','Whole-tree growth and pruning: from groups to a common clock')}</h2>
+<p>{t('同じ広葉樹の異なる3個体で、剪定側と残存側の実際の親→子の連鎖を30世代まで追跡。各個体の形状差と成長履歴を維持します。','Thirty parent-to-child generations in both regrowth and retained lineages, across three distinct broadleaf individuals.')}</p>
+<figure class="card"><img src="media/whole-growth/long-growth-preview.gif" width="810" height="235" alt="{t('3個体の長期成長の実描画ループ','Actual growth preview of three trees')}"><figcaption>{t('左から幅広型・疎開型・傾斜型。8世代時点を抜粋した軽量ループ。','Broad, open and lean forms, left to right. Eight sampled generation states in a lightweight loop.')}</figcaption></figure>
+<div class="grid long-growth-grid">
+<figure class="card"><h3>{t('幅広型・30世代','Broad · 30 generations')}</h3><video id="long-growth-lead" controls playsinline muted autoplay loop preload="metadata" poster="media/whole-growth/broad-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/broad-30-generations.mp4" type="video/mp4"></video><figcaption>{t('31実描画、12.1秒。','31 actual rendered states, 12.1 s.')} <a href="media/whole-growth/broad-30-generations.mp4">MP4</a></figcaption></figure>
+<figure class="card"><h3>{t('疎開型・30世代','Open · 30 generations')}</h3><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/open-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/open-30-generations.mp4" type="video/mp4"></video><figcaption>{t('31実描画、12.1秒。','31 actual rendered states, 12.1 s.')} <a href="media/whole-growth/open-30-generations.mp4">MP4</a></figcaption></figure>
+<figure class="card"><h3>{t('傾斜型・30世代','Lean · 30 generations')}</h3><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/lean-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/lean-30-generations.mp4" type="video/mp4"></video><figcaption>{t('31実描画、12.1秒。','31 actual rendered states, 12.1 s.')} <a href="media/whole-growth/lean-30-generations.mp4">MP4</a></figcaption></figure>
+</div>
+<p><strong>{t('幅広396・疎開396・傾斜308新枝。計1,100接続・4,400共通資源付与・52,656候補得点・1,097抽選を独立照合。','396 broad, 396 open, 308 lean new branches: 1,100 attachments, 4,400 shared-pool grants, 52,656 scores and 1,097 draws independently checked.')}</strong></p>
+{figure('media/whole-growth/three-grown-individuals.png',t('成長後の異なる個体','Distinct individuals after growth'),t('30世代後の実描画。枝の持続系譜と終端側枝を分け、指数的な枝数増加を抑制。','Actual thirty-generation endpoints. Continuing lineages and terminal lateral shoots bound branching.'))}
+<p>{github('research-g01-g06-whole-growth/g06-thirty-generations/README'+suffix+'.md',t('G06 定義・検証','G06 definition and checks'))}</p>
+<p class="note">{t('有限の枝数・活動芽上限を付けた30世代の研究試験。経過年数や実植物の成長率、全器官の生物学的連成を意味しません。','Finite 30-generation experiment with bounded branches and active buds; not elapsed biological years or calibrated full-plant dynamics.')}</p>
+<p><strong>{t('切断面ではなく近傍の新芽から成長し、残存枝も同じ時間軸で生育する。','Growth begins at nearby buds rather than cut surfaces, while surviving branches continue along the same timeline.')}</strong></p>
+<figure class="card"><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/whole-tree-before-after.png" width="1152" height="1000" aria-label="{t('全木同時生育の実描画','Actual concurrent whole-tree growth')}"><source src="media/whole-growth/concurrent-whole-tree.mp4" type="video/mp4"></video><figcaption>{t('G05：既存10主枝から70新枝、剪定系譜15新枝。9.6秒、33状態の実レンダリング。','G05: 70 new branches on ten surviving main limbs and 15 from the pruned lineage. 9.6 s, 33 actual rendered states.')}</figcaption></figure>
+<div class="grid">
+{figure('media/whole-growth/wound-bud-panel.png',t('傷面からではなく別の芽から','A distinct bud, not the wound'),t('G03の接写。23,125離散切断位置を独立照合。','G03 detail; 23,125 discrete cut positions independently compared.'))}
+{figure('media/whole-growth/generation-four-stages.png',t('新枝の4世代','Four descendant generations'),t('G04の1→3→7→15枝。親の成長を条件として出生。','G04: 1→3→7→15 cumulative branches; parent growth precedes births.'))}
+</div>
+{figure('media/whole-growth/orbit-comparison.png',t('群軌道・許容誤差付き器官共有','Group orbits and bounded organ proxies'),t('G01：2mm葉代理の位置データ31.09%減。固定観測、実行時速度は未検証。','G01: 31.09% smaller leaf position payload at 2 mm; fixed view, runtime speed unverified.'))}
+<p class="note">{t('モデルの定義・数値検証・造形を分離しています。生物学的な時刻、発芽確率、連続衝突や全体系統合を保証しません。','Definitions, numerical checks and geometry experiments are distinct. Biological time, bud probabilities, continuous collisions and full integration are not guaranteed.')}</p>
+<p>{github('research-g01-g06-whole-growth/README'+suffix+'.md',t('G01–G06・共通成長時計の定義と再現','G01–G06 definitions and reproduction'))}</p>
+
+</section>
 <section id="tcss"><h2>{t('TCSS v0.1 樹形色状態共有','TCSS v0.1 Tree Color State Sharing')}</h2>
 <div class="grid">
 {figure('media/tcss-v0.1/summer.png',t('夏','Summer'),t('3個体の形状・視点・照明を固定。','Three distinct individuals; fixed geometry, view and lighting.'))}
@@ -69,7 +92,7 @@ for ja in [True,False]:
 </section>
 <section id="coupled-growth"><h2>{t('v1.6 成長、剪定、再成長','v1.6 Growth, pruning and regrowth')}</h2>
 <div class="watch-grid"><figure class="card watch-player growth-player">
-<video id="growth-video" controls playsinline muted autoplay loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="{t('成長と剪定再成長の実3D動画','Actual 3D growth and pruning timelapse')}">
+<video id="growth-video" controls playsinline muted loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="{t('成長と剪定再成長の実3D動画','Actual 3D growth and pruning timelapse')}">
 <source src="media/v1.6-coupled-growth/TSG-growth-prune-regrowth.mp4" type="video/mp4">{t('動画は下のリンクからも再生できます。','The MP4 may also be opened directly.')}</video>
 <figcaption>{t('12.4秒・無音・72枚の実描画。成長→新しい枝の再成長。','12.4 s, silent, 72 actual renders. Growth, pruning, new branch growth.')}</figcaption></figure>
 <div class="watch-details"><p><strong>{t('根の乾燥が枝葉と幹根の肥大へ波及し、剪定した枝の代わりに新しい枝が育つ。','Root drought affects crown and radial growth; new branches replace pruned structures.')}</strong></p>

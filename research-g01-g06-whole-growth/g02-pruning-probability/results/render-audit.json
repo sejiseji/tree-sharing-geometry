@@ -1,0 +1,146 @@
+[
+  {
+    "tree": "broad",
+    "goal": "wide",
+    "intent": 0,
+    "seed": 7,
+    "candidate": 7,
+    "ticket": 97517,
+    "target_cm": [
+      300,
+      0,
+      60
+    ],
+    "chosen_endpoint_cm": [
+      168,
+      168,
+      140
+    ],
+    "end_error_m": 4.805480091749757e-07,
+    "max_socket_m": 7.152557373046875e-07,
+    "new_wood": 110,
+    "new_leaves": 657,
+    "fresh_wood_id_start": 1600,
+    "fresh_leaf_id_start": 11377
+  },
+  {
+    "tree": "broad",
+    "goal": "wide",
+    "intent": 2,
+    "seed": 7,
+    "candidate": 3,
+    "ticket": 82215,
+    "target_cm": [
+      300,
+      0,
+      60
+    ],
+    "chosen_endpoint_cm": [
+      276,
+      116,
+      60
+    ],
+    "end_error_m": 2.6656007498500226e-07,
+    "max_socket_m": 5.840038639982171e-07,
+    "new_wood": 110,
+    "new_leaves": 657,
+    "fresh_wood_id_start": 1600,
+    "fresh_leaf_id_start": 11377
+  },
+  {
+    "tree": "broad",
+    "goal": "wide",
+    "intent": 2,
+    "seed": 42,
+    "candidate": 46,
+    "ticket": 124717,
+    "target_cm": [
+      300,
+      0,
+      60
+    ],
+    "chosen_endpoint_cm": [
+      220,
+      -92,
+      140
+    ],
+    "end_error_m": 5.331201499700045e-07,
+    "max_socket_m": 9.902267292640298e-07,
+    "new_wood": 84,
+    "new_leaves": 475,
+    "fresh_wood_id_start": 1600,
+    "fresh_leaf_id_start": 11377
+  },
+  {
+    "tree": "broad",
+    "goal": "upright",
+    "intent": 2,
+    "seed": 7,
+    "candidate": 5,
+    "ticket": 61851,
+    "target_cm": [
+      140,
+      0,
+      260
+    ],
+    "chosen_endpoint_cm": [
+      128,
+      52,
+      260
+    ],
+    "end_error_m": 0.0,
+    "max_socket_m": 9.902267292640298e-07,
+    "new_wood": 110,
+    "new_leaves": 657,
+    "fresh_wood_id_start": 1600,
+    "fresh_leaf_id_start": 11377
+  },
+  {
+    "tree": "open",
+    "goal": "wide",
+    "intent": 2,
+    "seed": 17,
+    "candidate": 46,
+    "ticket": 133347,
+    "target_cm": [
+      300,
+      0,
+      60
+    ],
+    "chosen_endpoint_cm": [
+      220,
+      -92,
+      140
+    ],
+    "end_error_m": 0.0,
+    "max_socket_m": 1.0115243642614567e-06,
+    "new_wood": 115,
+    "new_leaves": 518,
+    "fresh_wood_id_start": 990,
+    "fresh_leaf_id_start": 5528
+  },
+  {
+    "tree": "lean",
+    "goal": "wide",
+    "intent": 2,
+    "seed": 42,
+    "candidate": 1,
+    "ticket": 69475,
+    "target_cm": [
+      300,
+      0,
+      60
+    ],
+    "chosen_endpoint_cm": [
+      240,
+      0,
+      140
+    ],
+    "end_error_m": 3.5762786865234375e-07,
+    "max_socket_m": 9.834766387939453e-07,
+    "new_wood": 84,
+    "new_leaves": 283,
+    "fresh_wood_id_start": 899,
+    "fresh_leaf_id_start": 3756
+  }
+]

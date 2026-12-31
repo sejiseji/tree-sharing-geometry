@@ -1,0 +1,3619 @@
+{
+  "scope": "synthetic finite four active buds, not actual plant or FPS benchmark",
+  "cases": {
+    "prune=False,easy=False,shade=False": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 0,
+            "c": 0
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 3,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 5,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 6,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 7,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 8,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 9,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 10,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 11,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 12,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 13,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 14,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 15,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 16,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        }
+      ],
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checked": 62,
+      "eval": 4,
+      "reuse": 58
+    },
+    "prune=False,easy=False,shade=True": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 0,
+            "c": 0
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 3,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 5,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 6,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 7,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 8,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 9,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 10,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 11,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 12,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 13,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 14,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 15,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 16,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        }
+      ],
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checked": 62,
+      "eval": 4,
+      "reuse": 58
+    },
+    "prune=False,easy=True,shade=False": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 3,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 4,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 5,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 6,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 7,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 8,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 9,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 10,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 11,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 12,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 13,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 14,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 15,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checked": 32,
+      "eval": 4,
+      "reuse": 28
+    },
+    "prune=False,easy=True,shade=True": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 3,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 3,
+            "a2": 3,
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 4,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 4,
+            "a2": 4,
+            "b": 4,
+            "c": 4
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 5,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 5,
+            "a2": 5,
+            "b": 5,
+            "c": 5
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 6,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 7,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 7,
+            "a2": 7,
+            "b": 7,
+            "c": 7
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 8,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 9,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 10,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 11,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 12,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 13,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 14,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 15,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 8,
+            "a2": 8,
+            "b": 8,
+            "c": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checked": 32,
+      "eval": 4,
+      "reuse": 28
+    },
+    "prune=True,easy=False,shade=False": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 0,
+            "c": 0
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 3,
+          "live": [
+            "b",
+            "c"
+          ],
+          "phase": {
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 3,
+            "c": 3,
+            "r": 0
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 5,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 4,
+            "c": 3,
+            "r": 1
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 6,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 5,
+            "c": 4,
+            "r": 1
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 7,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 6,
+            "c": 4,
+            "r": 2
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 8,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 7,
+            "c": 5,
+            "r": 2
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 9,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 5,
+            "r": 3
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 10,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 6,
+            "r": 4
+          },
+          "light": {
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 11,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 7,
+            "r": 5
+          },
+          "light": {
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 12,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 6
+          },
+          "light": {
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 13,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 7
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 14,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 15,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "b": 9,
+        "c": 12,
+        "r": 14
+      },
+      "checked": 36,
+      "eval": 5,
+      "reuse": 31
+    },
+    "prune=True,easy=False,shade=True": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 0,
+            "c": 0
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "c",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 3,
+          "live": [
+            "b",
+            "c"
+          ],
+          "phase": {
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 2,
+            "c": 3,
+            "r": 1
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 5,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 3,
+            "c": 4,
+            "r": 1
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 6,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 3,
+            "c": 5,
+            "r": 2
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 7,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 4,
+            "c": 6,
+            "r": 2
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 8,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 4,
+            "c": 7,
+            "r": 3
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 9,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 5,
+            "c": 8,
+            "r": 3
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 10,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 6,
+            "c": 8,
+            "r": 4
+          },
+          "light": {
+            "b": 4,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 11,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 7,
+            "c": 8,
+            "r": 5
+          },
+          "light": {
+            "b": 4,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 12,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 6
+          },
+          "light": {
+            "b": 4,
+            "r": 6
+          },
+          "grants": [
+            "r",
+            "b"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 13,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 7
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 14,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 15,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "c": 9,
+        "b": 12,
+        "r": 14
+      },
+      "checked": 36,
+      "eval": 7,
+      "reuse": 29
+    },
+    "prune=True,easy=True,shade=False": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 3,
+          "live": [
+            "b",
+            "c"
+          ],
+          "phase": {
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 4,
+            "c": 4,
+            "r": 1
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c",
+            "r"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 5,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 5,
+            "c": 5,
+            "r": 2
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c",
+            "r"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 6,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 6,
+            "c": 6,
+            "r": 3
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c",
+            "r"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 7,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 7,
+            "c": 7,
+            "r": 4
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c",
+            "r"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 8,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 5
+          },
+          "light": {
+            "b": 6,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "b",
+            "c",
+            "r"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 9,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 6
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 10,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 7
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 11,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 12,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 13,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 14,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 15,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checked": 28,
+      "eval": 5,
+      "reuse": 23
+    },
+    "prune=True,easy=True,shade=True": {
+      "steps": [
+        {
+          "tick": 1,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 1,
+            "a2": 1,
+            "b": 1,
+            "c": 1
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 2,
+          "live": [
+            "a1",
+            "a2",
+            "b",
+            "c"
+          ],
+          "phase": {
+            "a1": 2,
+            "a2": 2,
+            "b": 2,
+            "c": 2
+          },
+          "light": {
+            "a1": 6,
+            "a2": 6,
+            "b": 4,
+            "c": 6
+          },
+          "grants": [
+            "a1",
+            "a2",
+            "c",
+            "b"
+          ],
+          "w_supply": 4,
+          "c_supply": 8,
+          "w_used": 4,
+          "c_used": 8
+        },
+        {
+          "tick": 3,
+          "live": [
+            "b",
+            "c"
+          ],
+          "phase": {
+            "b": 3,
+            "c": 3
+          },
+          "light": {
+            "b": 6,
+            "c": 6
+          },
+          "grants": [
+            "b",
+            "c"
+          ],
+          "w_supply": 2,
+          "c_supply": 4,
+          "w_used": 2,
+          "c_used": 4
+        },
+        {
+          "tick": 4,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 4,
+            "c": 4,
+            "r": 1
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r",
+            "b"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 5,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 5,
+            "c": 5,
+            "r": 2
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r",
+            "b"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 6,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 6,
+            "c": 6,
+            "r": 3
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r",
+            "b"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 7,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 7,
+            "c": 7,
+            "r": 4
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r",
+            "b"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 8,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 5
+          },
+          "light": {
+            "b": 4,
+            "c": 6,
+            "r": 6
+          },
+          "grants": [
+            "c",
+            "r",
+            "b"
+          ],
+          "w_supply": 3,
+          "c_supply": 6,
+          "w_used": 3,
+          "c_used": 6
+        },
+        {
+          "tick": 9,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 6
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 10,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 7
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 11,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {
+            "r": 6
+          },
+          "grants": [
+            "r"
+          ],
+          "w_supply": 1,
+          "c_supply": 2,
+          "w_used": 1,
+          "c_used": 2
+        },
+        {
+          "tick": 12,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 13,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 14,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 15,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        },
+        {
+          "tick": 16,
+          "live": [
+            "b",
+            "c",
+            "r"
+          ],
+          "phase": {
+            "b": 8,
+            "c": 8,
+            "r": 8
+          },
+          "light": {},
+          "grants": [],
+          "w_supply": 0,
+          "c_supply": 0,
+          "w_used": 0,
+          "c_used": 0
+        }
+      ],
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checked": 28,
+      "eval": 7,
+      "reuse": 21
+    }
+  },
+  "summaries": {
+    "prune=False,easy=False,shade=False": {
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checks": 62,
+      "pure_evaluations": 4,
+      "pure_reuses": 58
+    },
+    "prune=False,easy=False,shade=True": {
+      "completed": {
+        "a1": 15,
+        "a2": 15,
+        "b": 16,
+        "c": 16
+      },
+      "checks": 62,
+      "pure_evaluations": 4,
+      "pure_reuses": 58
+    },
+    "prune=False,easy=True,shade=False": {
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checks": 32,
+      "pure_evaluations": 4,
+      "pure_reuses": 28
+    },
+    "prune=False,easy=True,shade=True": {
+      "completed": {
+        "a1": 8,
+        "a2": 8,
+        "b": 8,
+        "c": 8
+      },
+      "checks": 32,
+      "pure_evaluations": 4,
+      "pure_reuses": 28
+    },
+    "prune=True,easy=False,shade=False": {
+      "completed": {
+        "b": 9,
+        "c": 12,
+        "r": 14
+      },
+      "checks": 36,
+      "pure_evaluations": 5,
+      "pure_reuses": 31
+    },
+    "prune=True,easy=False,shade=True": {
+      "completed": {
+        "c": 9,
+        "b": 12,
+        "r": 14
+      },
+      "checks": 36,
+      "pure_evaluations": 7,
+      "pure_reuses": 29
+    },
+    "prune=True,easy=True,shade=False": {
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checks": 28,
+      "pure_evaluations": 5,
+      "pure_reuses": 23
+    },
+    "prune=True,easy=True,shade=True": {
+      "completed": {
+        "b": 8,
+        "c": 8,
+        "r": 11
+      },
+      "checks": 28,
+      "pure_evaluations": 7,
+      "pure_reuses": 21
+    }
+  },
+  "survivor_B": {
+    "prune=False,easy=False": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7,
+      8
+    ],
+    "prune=False,easy=True": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "prune=True,easy=False": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "prune=True,easy=True": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "survivor_B_light_easy": {
+    "False": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "True": [
+      4,
+      4,
+      6,
+      4,
+      4,
+      4,
+      4,
+      4,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

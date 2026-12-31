@@ -4,8 +4,31 @@
 <meta name="description" content="Sharing finite tree structure while separating growth, environment, and view-conditioned rendering."><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="watch.css">
 <link rel="icon" href="favicon.svg"><link rel="alternate" hreflang="ja" href="index.html"></head>
 <body><header><div class="top"><a href="https://github.com/sejiseji/tree-sharing-geometry">TSG · GitHub</a><a href="index.html">日本語</a></div>
-<h1>Tree Sharing Geometry</h1><p class="subtitle">Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.</p><nav aria-label="Page contents"><a href="#tcss">TCSS tree × color</a><a href="#adaptive-forest">v1.9 adaptive rendering</a><a href="#dynamic-observation">v1.8 dynamic observation</a><a href="#forest-growth">v1.7 forest growth</a><a href="#coupled-growth">v1.6 growth and pruning</a><a href="#continuous-view">v1.5 continuous view</a><a href="#environment-adaptation">v1.4 environment adaptation</a><a href="#individuals">Individuals and environment</a><a href="#complex-phase">v1.3 complex phase</a><a href="#four-stage">v1.2 adaptive</a><a href="#watch">Video</a><a href="#overview">Definition map</a><a href="#guides">Guides</a><a href="#canopy">Four species</a><a href="#research">Research</a></nav></header>
+<h1>Tree Sharing Geometry</h1><p class="subtitle">Sharing finite tree structure while separating growth, environment, and view-conditioned rendering.</p><nav aria-label="Page contents"><a href="#whole-growth">Group &amp; whole-tree growth</a><a href="#tcss">TCSS tree × color</a><a href="#adaptive-forest">v1.9 adaptive rendering</a><a href="#dynamic-observation">v1.8 dynamic observation</a><a href="#forest-growth">v1.7 forest growth</a><a href="#coupled-growth">v1.6 growth and pruning</a><a href="#continuous-view">v1.5 continuous view</a><a href="#environment-adaptation">v1.4 environment adaptation</a><a href="#individuals">Individuals and environment</a><a href="#complex-phase">v1.3 complex phase</a><a href="#four-stage">v1.2 adaptive</a><a href="#watch">Video</a><a href="#overview">Definition map</a><a href="#guides">Guides</a><a href="#canopy">Four species</a><a href="#research">Research</a></nav></header>
 <main>
+<section id="whole-growth"><h2>Whole-tree growth and pruning: from groups to a common clock</h2>
+<p>Thirty parent-to-child generations in both regrowth and retained lineages, across three distinct broadleaf individuals.</p>
+<figure class="card"><img src="media/whole-growth/long-growth-preview.gif" width="810" height="235" alt="Actual growth preview of three trees"><figcaption>Broad, open and lean forms, left to right. Eight sampled generation states in a lightweight loop.</figcaption></figure>
+<div class="grid long-growth-grid">
+<figure class="card"><h3>Broad · 30 generations</h3><video id="long-growth-lead" controls playsinline muted autoplay loop preload="metadata" poster="media/whole-growth/broad-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/broad-30-generations.mp4" type="video/mp4"></video><figcaption>31 actual rendered states, 12.1 s. <a href="media/whole-growth/broad-30-generations.mp4">MP4</a></figcaption></figure>
+<figure class="card"><h3>Open · 30 generations</h3><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/open-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/open-30-generations.mp4" type="video/mp4"></video><figcaption>31 actual rendered states, 12.1 s. <a href="media/whole-growth/open-30-generations.mp4">MP4</a></figcaption></figure>
+<figure class="card"><h3>Lean · 30 generations</h3><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/lean-poster.jpg" width="1152" height="1000"><source src="media/whole-growth/lean-30-generations.mp4" type="video/mp4"></video><figcaption>31 actual rendered states, 12.1 s. <a href="media/whole-growth/lean-30-generations.mp4">MP4</a></figcaption></figure>
+</div>
+<p><strong>396 broad, 396 open, 308 lean new branches: 1,100 attachments, 4,400 shared-pool grants, 52,656 scores and 1,097 draws independently checked.</strong></p>
+<figure class="card"><h3>Distinct individuals after growth</h3><a href="media/whole-growth/three-grown-individuals.png" aria-label="Distinct individuals after growth"><img src="media/whole-growth/three-grown-individuals.png" loading="lazy" alt="Distinct individuals after growth"></a><figcaption>Actual thirty-generation endpoints. Continuing lineages and terminal lateral shoots bound branching.</figcaption></figure>
+<p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-g01-g06-whole-growth/g06-thirty-generations/README.md">G06 definition and checks</a></p>
+<p class="note">Finite 30-generation experiment with bounded branches and active buds; not elapsed biological years or calibrated full-plant dynamics.</p>
+<p><strong>Growth begins at nearby buds rather than cut surfaces, while surviving branches continue along the same timeline.</strong></p>
+<figure class="card"><video controls playsinline muted loop preload="metadata" poster="media/whole-growth/whole-tree-before-after.png" width="1152" height="1000" aria-label="Actual concurrent whole-tree growth"><source src="media/whole-growth/concurrent-whole-tree.mp4" type="video/mp4"></video><figcaption>G05: 70 new branches on ten surviving main limbs and 15 from the pruned lineage. 9.6 s, 33 actual rendered states.</figcaption></figure>
+<div class="grid">
+<figure class="card"><h3>A distinct bud, not the wound</h3><a href="media/whole-growth/wound-bud-panel.png" aria-label="A distinct bud, not the wound"><img src="media/whole-growth/wound-bud-panel.png" loading="lazy" alt="A distinct bud, not the wound"></a><figcaption>G03 detail; 23,125 discrete cut positions independently compared.</figcaption></figure>
+<figure class="card"><h3>Four descendant generations</h3><a href="media/whole-growth/generation-four-stages.png" aria-label="Four descendant generations"><img src="media/whole-growth/generation-four-stages.png" loading="lazy" alt="Four descendant generations"></a><figcaption>G04: 1→3→7→15 cumulative branches; parent growth precedes births.</figcaption></figure>
+</div>
+<figure class="card"><h3>Group orbits and bounded organ proxies</h3><a href="media/whole-growth/orbit-comparison.png" aria-label="Group orbits and bounded organ proxies"><img src="media/whole-growth/orbit-comparison.png" loading="lazy" alt="Group orbits and bounded organ proxies"></a><figcaption>G01: 31.09% smaller leaf position payload at 2 mm; fixed view, runtime speed unverified.</figcaption></figure>
+<p class="note">Definitions, numerical checks and geometry experiments are distinct. Biological time, bud probabilities, continuous collisions and full integration are not guaranteed.</p>
+<p><a href="https://github.com/sejiseji/tree-sharing-geometry/blob/main/research-g01-g06-whole-growth/README.md">G01–G06 definitions and reproduction</a></p>
+
+</section>
 <section id="tcss"><h2>TCSS v0.1 Tree Color State Sharing</h2>
 <div class="grid">
 <figure class="card"><h3>Summer</h3><a href="media/tcss-v0.1/summer.png" aria-label="Summer"><img src="media/tcss-v0.1/summer.png" loading="lazy" alt="Summer"></a><figcaption>Three distinct individuals; fixed geometry, view and lighting.</figcaption></figure>
@@ -46,7 +69,7 @@
 </section>
 <section id="coupled-growth"><h2>v1.6 Growth, pruning and regrowth</h2>
 <div class="watch-grid"><figure class="card watch-player growth-player">
-<video id="growth-video" controls playsinline muted autoplay loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="Actual 3D growth and pruning timelapse">
+<video id="growth-video" controls playsinline muted loop preload="metadata" poster="media/v1.6-coupled-growth/decoded-t272.jpg" width="800" height="960" aria-label="Actual 3D growth and pruning timelapse">
 <source src="media/v1.6-coupled-growth/TSG-growth-prune-regrowth.mp4" type="video/mp4">The MP4 may also be opened directly.</video>
 <figcaption>12.4 s, silent, 72 actual renders. Growth, pruning, new branch growth.</figcaption></figure>
 <div class="watch-details"><p><strong>Root drought affects crown and radial growth; new branches replace pruned structures.</strong></p>

@@ -1,0 +1,235 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Fra:1 Mem:111.37M (Peak 124.69M) | Time:00:01.40 | Rendering 1 / 64 samples
+Fra:1 Mem:101.74M (Peak 124.69M) | Time:00:01.72 | Rendering 25 / 64 samples
+Fra:1 Mem:101.74M (Peak 124.69M) | Time:00:01.95 | Rendering 50 / 64 samples
+Fra:1 Mem:101.80M (Peak 124.69M) | Time:00:02.09 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-00.png'
+Time: 00:02.18 (Saving: 00:00.07)
+
+Fra:1 Mem:231.12M (Peak 244.41M) | Time:00:00.06 | Rendering 1 / 64 samples
+Fra:1 Mem:231.13M (Peak 244.41M) | Time:00:00.43 | Rendering 25 / 64 samples
+Fra:1 Mem:231.19M (Peak 244.41M) | Time:00:00.75 | Rendering 50 / 64 samples
+Fra:1 Mem:231.13M (Peak 244.41M) | Time:00:00.91 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-32.png'
+Time: 00:00.97 (Saving: 00:00.04)
+
+Fra:1 Mem:131.06M (Peak 144.60M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:131.07M (Peak 144.60M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:131.13M (Peak 144.60M) | Time:00:00.63 | Rendering 50 / 64 samples
+Fra:1 Mem:131.07M (Peak 144.60M) | Time:00:00.79 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-08.png'
+Time: 00:00.85 (Saving: 00:00.04)
+
+Fra:1 Mem:163.28M (Peak 176.78M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:163.28M (Peak 176.78M) | Time:00:00.38 | Rendering 25 / 64 samples
+Fra:1 Mem:163.34M (Peak 176.78M) | Time:00:00.67 | Rendering 50 / 64 samples
+Fra:1 Mem:163.28M (Peak 176.78M) | Time:00:00.83 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-16.png'
+Time: 00:00.89 (Saving: 00:00.04)
+
+Fra:1 Mem:198.28M (Peak 212.07M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:198.28M (Peak 212.07M) | Time:00:00.48 | Rendering 25 / 64 samples
+Fra:1 Mem:198.34M (Peak 212.07M) | Time:00:00.78 | Rendering 50 / 64 samples
+Fra:1 Mem:198.28M (Peak 212.07M) | Time:00:00.94 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-24.png'
+Time: 00:01.00 (Saving: 00:00.04)
+
+Fra:1 Mem:114.78M (Peak 128.01M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:114.79M (Peak 128.01M) | Time:00:00.32 | Rendering 25 / 64 samples
+Fra:1 Mem:114.85M (Peak 128.01M) | Time:00:00.59 | Rendering 50 / 64 samples
+Fra:1 Mem:114.79M (Peak 128.01M) | Time:00:00.74 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-01.png'
+Time: 00:00.82 (Saving: 00:00.06)
+
+Fra:1 Mem:114.85M (Peak 128.10M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:114.85M (Peak 128.10M) | Time:00:00.31 | Rendering 25 / 64 samples
+Fra:1 Mem:114.91M (Peak 128.10M) | Time:00:00.58 | Rendering 50 / 64 samples
+Fra:1 Mem:114.85M (Peak 128.10M) | Time:00:00.74 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-02.png'
+Time: 00:00.80 (Saving: 00:00.05)
+
+Fra:1 Mem:114.88M (Peak 128.14M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:114.88M (Peak 128.14M) | Time:00:00.30 | Rendering 25 / 64 samples
+Fra:1 Mem:114.94M (Peak 128.14M) | Time:00:00.57 | Rendering 50 / 64 samples
+Fra:1 Mem:114.88M (Peak 128.14M) | Time:00:00.72 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-03.png'
+Time: 00:00.78 (Saving: 00:00.04)
+
+Fra:1 Mem:125.08M (Peak 138.33M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:125.08M (Peak 138.33M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:125.15M (Peak 138.33M) | Time:00:00.57 | Rendering 50 / 64 samples
+Fra:1 Mem:125.08M (Peak 138.33M) | Time:00:00.72 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-04.png'
+Time: 00:00.79 (Saving: 00:00.06)
+
+Fra:1 Mem:125.01M (Peak 138.27M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:125.01M (Peak 138.27M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:125.08M (Peak 138.27M) | Time:00:00.62 | Rendering 50 / 64 samples
+Fra:1 Mem:125.01M (Peak 138.27M) | Time:00:00.77 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-05.png'
+Time: 00:00.82 (Saving: 00:00.04)
+
+Fra:1 Mem:125.07M (Peak 138.35M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:125.07M (Peak 138.35M) | Time:00:00.26 | Rendering 25 / 64 samples
+Fra:1 Mem:125.13M (Peak 138.35M) | Time:00:00.53 | Rendering 50 / 64 samples
+Fra:1 Mem:125.07M (Peak 138.35M) | Time:00:00.68 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-06.png'
+Time: 00:00.74 (Saving: 00:00.05)
+
+Fra:1 Mem:125.12M (Peak 138.42M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:125.12M (Peak 138.42M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:125.18M (Peak 138.42M) | Time:00:00.57 | Rendering 50 / 64 samples
+Fra:1 Mem:125.12M (Peak 138.42M) | Time:00:00.72 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-07.png'
+Time: 00:00.80 (Saving: 00:00.06)
+
+Fra:1 Mem:136.70M (Peak 149.95M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:136.70M (Peak 149.95M) | Time:00:00.33 | Rendering 25 / 64 samples
+Fra:1 Mem:136.77M (Peak 149.95M) | Time:00:00.59 | Rendering 50 / 64 samples
+Fra:1 Mem:136.70M (Peak 149.95M) | Time:00:00.75 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-09.png'
+Time: 00:00.81 (Saving: 00:00.04)
+
+Fra:1 Mem:136.80M (Peak 150.07M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:136.80M (Peak 150.07M) | Time:00:00.37 | Rendering 25 / 64 samples
+Fra:1 Mem:136.86M (Peak 150.07M) | Time:00:00.66 | Rendering 50 / 64 samples
+Fra:1 Mem:136.80M (Peak 150.07M) | Time:00:00.83 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-10.png'
+Time: 00:00.90 (Saving: 00:00.06)
+
+Fra:1 Mem:136.84M (Peak 150.13M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:136.85M (Peak 150.13M) | Time:00:00.42 | Rendering 25 / 64 samples
+Fra:1 Mem:136.91M (Peak 150.13M) | Time:00:00.72 | Rendering 50 / 64 samples
+Fra:1 Mem:136.85M (Peak 150.13M) | Time:00:00.87 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-11.png'
+Time: 00:00.95 (Saving: 00:00.06)
+
+Fra:1 Mem:156.68M (Peak 169.81M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:156.68M (Peak 169.81M) | Time:00:00.38 | Rendering 25 / 64 samples
+Fra:1 Mem:156.74M (Peak 169.81M) | Time:00:00.68 | Rendering 50 / 64 samples
+Fra:1 Mem:156.68M (Peak 169.81M) | Time:00:00.85 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-12.png'
+Time: 00:00.92 (Saving: 00:00.06)
+
+Fra:1 Mem:156.75M (Peak 169.91M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:156.75M (Peak 169.91M) | Time:00:00.42 | Rendering 25 / 64 samples
+Fra:1 Mem:156.82M (Peak 169.91M) | Time:00:00.73 | Rendering 50 / 64 samples
+Fra:1 Mem:156.75M (Peak 169.91M) | Time:00:00.89 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-13.png'
+Time: 00:00.96 (Saving: 00:00.06)
+
+Fra:1 Mem:156.87M (Peak 170.06M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:156.87M (Peak 170.06M) | Time:00:00.41 | Rendering 25 / 64 samples
+Fra:1 Mem:156.93M (Peak 170.06M) | Time:00:00.69 | Rendering 50 / 64 samples
+Fra:1 Mem:156.87M (Peak 170.06M) | Time:00:00.85 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-14.png'
+Time: 00:00.91 (Saving: 00:00.04)
+
+Fra:1 Mem:156.96M (Peak 170.18M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:156.96M (Peak 170.18M) | Time:00:00.36 | Rendering 25 / 64 samples
+Fra:1 Mem:157.02M (Peak 170.18M) | Time:00:00.65 | Rendering 50 / 64 samples
+Fra:1 Mem:156.96M (Peak 170.18M) | Time:00:00.81 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-15.png'
+Time: 00:00.89 (Saving: 00:00.06)
+
+Fra:1 Mem:169.33M (Peak 182.62M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:169.33M (Peak 182.62M) | Time:00:00.35 | Rendering 25 / 64 samples
+Fra:1 Mem:169.40M (Peak 182.62M) | Time:00:00.64 | Rendering 50 / 64 samples
+Fra:1 Mem:169.33M (Peak 182.62M) | Time:00:00.80 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-17.png'
+Time: 00:00.88 (Saving: 00:00.06)
+
+Fra:1 Mem:169.41M (Peak 182.72M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:169.41M (Peak 182.72M) | Time:00:00.44 | Rendering 25 / 64 samples
+Fra:1 Mem:169.47M (Peak 182.72M) | Time:00:00.73 | Rendering 50 / 64 samples
+Fra:1 Mem:169.41M (Peak 182.72M) | Time:00:00.89 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-18.png'
+Time: 00:00.95 (Saving: 00:00.05)
+
+Fra:1 Mem:169.45M (Peak 182.77M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:169.45M (Peak 182.77M) | Time:00:00.43 | Rendering 25 / 64 samples
+Fra:1 Mem:169.51M (Peak 182.77M) | Time:00:00.73 | Rendering 50 / 64 samples
+Fra:1 Mem:169.45M (Peak 182.77M) | Time:00:00.89 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-19.png'
+Time: 00:00.97 (Saving: 00:00.06)
+
+Fra:1 Mem:190.48M (Peak 203.87M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:190.49M (Peak 203.87M) | Time:00:00.40 | Rendering 25 / 64 samples
+Fra:1 Mem:190.55M (Peak 203.87M) | Time:00:00.69 | Rendering 50 / 64 samples
+Fra:1 Mem:190.49M (Peak 203.87M) | Time:00:00.85 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-20.png'
+Time: 00:00.92 (Saving: 00:00.06)
+
+Fra:1 Mem:190.58M (Peak 203.99M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:190.58M (Peak 203.99M) | Time:00:00.46 | Rendering 25 / 64 samples
+Fra:1 Mem:190.64M (Peak 203.99M) | Time:00:00.75 | Rendering 50 / 64 samples
+Fra:1 Mem:190.58M (Peak 203.99M) | Time:00:00.92 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-21.png'
+Time: 00:01.00 (Saving: 00:00.06)
+
+Fra:1 Mem:190.68M (Peak 204.13M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:190.68M (Peak 204.13M) | Time:00:00.45 | Rendering 25 / 64 samples
+Fra:1 Mem:190.75M (Peak 204.13M) | Time:00:00.74 | Rendering 50 / 64 samples
+Fra:1 Mem:190.68M (Peak 204.13M) | Time:00:00.91 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-22.png'
+Time: 00:00.99 (Saving: 00:00.06)
+
+Fra:1 Mem:190.77M (Peak 204.25M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:190.77M (Peak 204.25M) | Time:00:00.45 | Rendering 25 / 64 samples
+Fra:1 Mem:190.83M (Peak 204.25M) | Time:00:00.76 | Rendering 50 / 64 samples
+Fra:1 Mem:190.77M (Peak 204.25M) | Time:00:00.92 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-23.png'
+Time: 00:01.00 (Saving: 00:00.06)
+
+Fra:1 Mem:205.40M (Peak 218.93M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:205.40M (Peak 218.93M) | Time:00:00.45 | Rendering 25 / 64 samples
+Fra:1 Mem:205.47M (Peak 218.93M) | Time:00:00.76 | Rendering 50 / 64 samples
+Fra:1 Mem:205.40M (Peak 218.93M) | Time:00:00.92 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-25.png'
+Time: 00:00.99 (Saving: 00:00.05)
+
+Fra:1 Mem:205.48M (Peak 219.03M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:205.48M (Peak 219.03M) | Time:00:00.45 | Rendering 25 / 64 samples
+Fra:1 Mem:205.54M (Peak 219.03M) | Time:00:00.75 | Rendering 50 / 64 samples
+Fra:1 Mem:205.48M (Peak 219.03M) | Time:00:00.91 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-26.png'
+Time: 00:00.98 (Saving: 00:00.06)
+
+Fra:1 Mem:205.52M (Peak 219.08M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:205.52M (Peak 219.08M) | Time:00:00.43 | Rendering 25 / 64 samples
+Fra:1 Mem:205.58M (Peak 219.08M) | Time:00:00.71 | Rendering 50 / 64 samples
+Fra:1 Mem:205.52M (Peak 219.08M) | Time:00:00.88 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-27.png'
+Time: 00:00.95 (Saving: 00:00.06)
+
+Fra:1 Mem:230.88M (Peak 244.07M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:230.88M (Peak 244.07M) | Time:00:00.48 | Rendering 25 / 64 samples
+Fra:1 Mem:230.94M (Peak 244.07M) | Time:00:00.77 | Rendering 50 / 64 samples
+Fra:1 Mem:230.88M (Peak 244.07M) | Time:00:00.94 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-28.png'
+Time: 00:01.01 (Saving: 00:00.06)
+
+Fra:1 Mem:230.96M (Peak 244.17M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:230.96M (Peak 244.17M) | Time:00:00.46 | Rendering 25 / 64 samples
+Fra:1 Mem:231.02M (Peak 244.17M) | Time:00:00.77 | Rendering 50 / 64 samples
+Fra:1 Mem:230.96M (Peak 244.17M) | Time:00:00.95 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-29.png'
+Time: 00:01.02 (Saving: 00:00.06)
+
+Fra:1 Mem:231.07M (Peak 244.32M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:231.07M (Peak 244.32M) | Time:00:00.47 | Rendering 25 / 64 samples
+Fra:1 Mem:231.14M (Peak 244.32M) | Time:00:00.77 | Rendering 50 / 64 samples
+Fra:1 Mem:231.07M (Peak 244.32M) | Time:00:00.94 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-30.png'
+Time: 00:01.00 (Saving: 00:00.05)
+
+Fra:1 Mem:231.17M (Peak 244.45M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:231.17M (Peak 244.45M) | Time:00:00.45 | Rendering 25 / 64 samples
+Fra:1 Mem:231.23M (Peak 244.45M) | Time:00:00.77 | Rendering 50 / 64 samples
+Fra:1 Mem:231.17M (Peak 244.45M) | Time:00:00.93 | Rendering 64 / 64 samples
+Saved: '<study>/results/close-31.png'
+Time: 00:00.99 (Saving: 00:00.05)
+
+PASS {'pruned': [1, 2, 4, 8], 'retained': [10, 20, 20, 20]} hosts [109, 245, 345, 502, 669, 805, 931, 1098, 1203, 1334] grants 680 supply [680, 1360]
+
+Blender quit

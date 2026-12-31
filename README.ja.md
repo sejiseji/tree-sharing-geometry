@@ -2,6 +2,10 @@
 
 **幹・枝・葉・根を共有できる構造と個体ごとの生育に分け、視点に応じた描画を選ぶゲーム・映像向けの研究です。**
 
+[![3個体・30世代の実描画ループ](docs/media/whole-growth/long-growth-preview.gif)](https://sejiseji.github.io/tree-sharing-geometry/#whole-growth)
+
+**群拡張・剪定・全木共通成長時計（研究版）** — 3個体の25,628器官、23,125切断位置、4世代の再成長、残存樹冠と剪定系譜の同時生育を段階的に実証。G05では残存10主枝を含む85新枝、680成長許可を独立照合。G06では3個体の剪定・残存系譜を30世代まで追跡。実植物の較正・全体系の統合は未実施。 [動画・結果](https://sejiseji.github.io/tree-sharing-geometry/#whole-growth) · [定義と再現](research-g01-g06-whole-growth/README.ja.md)
+
 <a href="https://sejiseji.github.io/tree-sharing-geometry/#tcss"><img src="docs/media/tcss-v0.1/summer.png" width="49%" alt="夏の実描画"> <img src="docs/media/tcss-v0.1/late.png" width="49%" alt="晩秋の実描画"></a>
 
 **TCSS v0.1：樹形色状態共有（色共有幾何との接続）** — 個体の形状を固定し、336,743面を256色応答クラスで復元。45,123,562面状態の直接比較が完全一致。通常シェーダーとのGPU性能差は未検証。 [定義・検証・再現](research-tcss-v0.1/README.ja.md) · [6状態の実描画](https://sejiseji.github.io/tree-sharing-geometry/#tcss)

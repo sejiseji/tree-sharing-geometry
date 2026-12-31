@@ -45,3 +45,8 @@ Not a perceptual, shadow/reflection, GPU-time or actual plant-growth guarantee. 
 ## v1.9 Resource-Adaptive Rendering Selection (RARS) / 資源適応型描画選択（RARS）
 
 No overall memory reduction, general speedup or FPS guarantee. Error safety is independent of cost predictions. Logical 64/128 MiB preferences are not whole-process memory caps. RSS can increase. [Research evidence](research-v1.9-adaptive-forest/README.md) / [日本語](research-v1.9-adaptive-forest/README.ja.md)。
+
+
+## Group extension and concurrent growth / 群拡張・並行成長
+
+The G01–G05 studies are separate finite research examples. G02's old cut-socket rule is historical and superseded by G03. G03 has discrete sampled cuts; G04/G05 staged branch development; the common clock is a proposed integration contract with a synthetic example. No calibrated natural growth time, all-species validation, repeated continuous-cut guarantee, closed-curve collision guarantee, or fully coupled root/trunk/crown integration. / 既存の固定タグを変更せず、各候補の検証範囲を区別する。

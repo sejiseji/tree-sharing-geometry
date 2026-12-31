@@ -1,0 +1,32 @@
+[
+  {
+    "organ": 0,
+    "ring": 18,
+    "bud_slot": 16,
+    "distinct_distance_m": 0.4503287900017339,
+    "removed_wood": 931,
+    "removed_leaf": 6683,
+    "candidate": 41,
+    "scope": "local direction demonstration; no occupancy for this interior render"
+  },
+  {
+    "organ": 9,
+    "ring": 7,
+    "bud_slot": 6,
+    "distinct_distance_m": 0.4528651879984581,
+    "removed_wood": 68,
+    "removed_leaf": 472,
+    "candidate": 44,
+    "scope": "local direction demonstration; no occupancy for this interior render"
+  },
+  {
+    "organ": 10,
+    "ring": 2,
+    "bud_slot": 1,
+    "distinct_distance_m": 0.1578545693261241,
+    "removed_wood": 30,
+    "removed_leaf": 213,
+    "candidate": 2,
+    "scope": "local direction demonstration; no occupancy for this interior render"
+  }
+]

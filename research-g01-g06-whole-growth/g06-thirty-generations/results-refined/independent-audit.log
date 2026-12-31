@@ -1,0 +1,15 @@
+warning: unused variable: `n`
+  --> <study>/audit.rs:12:22
+   |
+12 |   let v=&r[2..5];let n=&r[5..8];let g=&r[8..11];let pressure=(1..=4).map(|a|{let p:Vec<_>=v.iter().map(|x|x*a/4).collect();pts[j].it...
+   |                      ^ help: if this is intentional, prefix it with an underscore: `_n`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: 1 warning emitted
+
+PASS independent Rust: 52656 direction candidates, 1097 categorical draws
+PASS broad depths {'pruned': 30, 'retained': 30} branches 396 initial leader sectors 9 terminal side shoots 126 both-lineage ticks 120 grants 1584
+PASS open depths {'pruned': 30, 'retained': 30} branches 396 initial leader sectors 9 terminal side shoots 126 both-lineage ticks 120 grants 1584
+PASS lean depths {'pruned': 30, 'retained': 30} branches 308 initial leader sectors 7 terminal side shoots 98 both-lineage ticks 120 grants 1232
+PASS total 1100 actual mesh attachments, 4400 shared-pool grants, max base center error 9.72852981750724e-07

@@ -1,0 +1,67 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 02:14:25)
+Fra:1 Mem:110.45M (Peak 124.54M) | Time:00:01.41 | Rendering 1 / 64 samples
+Fra:1 Mem:100.26M (Peak 124.54M) | Time:00:01.73 | Rendering 25 / 64 samples
+Fra:1 Mem:100.26M (Peak 124.54M) | Time:00:01.98 | Rendering 50 / 64 samples
+Fra:1 Mem:100.32M (Peak 124.54M) | Time:00:02.11 | Rendering 64 / 64 samples
+Saved: '<study>/results/before.png'
+Time: 00:02.20 (Saving: 00:00.07)
+
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:108.50M (Peak 121.70M) | Time:00:00.55 | Rendering 50 / 64 samples
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.71 | Rendering 64 / 64 samples
+Saved: '<study>/results/pruned.png'
+Time: 00:00.76 (Saving: 00:00.04)
+
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.20 | Rendering 25 / 64 samples
+Fra:1 Mem:108.51M (Peak 121.70M) | Time:00:00.37 | Rendering 50 / 64 samples
+Fra:1 Mem:108.44M (Peak 121.70M) | Time:00:00.46 | Rendering 64 / 64 samples
+Saved: '<study>/results/pruned-close.png'
+Time: 00:00.51 (Saving: 00:00.04)
+
+Fra:1 Mem:108.75M (Peak 122.04M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:108.75M (Peak 122.04M) | Time:00:00.19 | Rendering 25 / 64 samples
+Fra:1 Mem:108.81M (Peak 122.04M) | Time:00:00.37 | Rendering 50 / 64 samples
+Fra:1 Mem:108.75M (Peak 122.04M) | Time:00:00.46 | Rendering 64 / 64 samples
+Saved: '<study>/results/bud-close.png'
+Time: 00:00.51 (Saving: 00:00.04)
+
+Fra:1 Mem:109.29M (Peak 122.57M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:109.29M (Peak 122.57M) | Time:00:00.19 | Rendering 25 / 64 samples
+Fra:1 Mem:109.36M (Peak 122.57M) | Time:00:00.36 | Rendering 50 / 64 samples
+Fra:1 Mem:109.29M (Peak 122.57M) | Time:00:00.46 | Rendering 64 / 64 samples
+Saved: '<study>/results/shoot-close.png'
+Time: 00:00.51 (Saving: 00:00.04)
+
+Fra:1 Mem:112.70M (Peak 126.85M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:112.70M (Peak 126.85M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:112.76M (Peak 126.85M) | Time:00:00.57 | Rendering 50 / 64 samples
+Fra:1 Mem:112.70M (Peak 126.85M) | Time:00:00.71 | Rendering 64 / 64 samples
+Saved: '<study>/results/broad-regrown.png'
+Time: 00:00.77 (Saving: 00:00.04)
+
+Fra:1 Mem:112.70M (Peak 126.86M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:112.70M (Peak 126.86M) | Time:00:00.20 | Rendering 25 / 64 samples
+Fra:1 Mem:112.76M (Peak 126.86M) | Time:00:00.39 | Rendering 50 / 64 samples
+Fra:1 Mem:112.70M (Peak 126.86M) | Time:00:00.49 | Rendering 64 / 64 samples
+Saved: '<study>/results/regrown-close.png'
+Time: 00:00.54 (Saving: 00:00.04)
+
+Fra:1 Mem:94.74M (Peak 102.55M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:94.74M (Peak 102.55M) | Time:00:00.33 | Rendering 25 / 64 samples
+Fra:1 Mem:94.80M (Peak 102.55M) | Time:00:00.59 | Rendering 50 / 64 samples
+Fra:1 Mem:94.74M (Peak 102.55M) | Time:00:00.74 | Rendering 64 / 64 samples
+Saved: '<study>/results/open-regrown.png'
+Time: 00:00.80 (Saving: 00:00.04)
+
+Fra:1 Mem:88.90M (Peak 94.64M) | Time:00:00.03 | Rendering 1 / 64 samples
+Fra:1 Mem:88.90M (Peak 94.64M) | Time:00:00.29 | Rendering 25 / 64 samples
+Fra:1 Mem:88.96M (Peak 94.64M) | Time:00:00.55 | Rendering 50 / 64 samples
+Fra:1 Mem:88.90M (Peak 94.64M) | Time:00:00.69 | Rendering 64 / 64 samples
+Saved: '<study>/results/lean-regrown.png'
+Time: 00:00.74 (Saving: 00:00.04)
+
+RENDER PASS [{'tree': 'broad', 'goal': 'wide', 'intent': 2, 'seed': 7, 'candidate': 1, 'ticket': 158076, 'target_cm': (300, 0, 60), 'chosen_endpoint_cm': (240, 0, 140), 'end_error_m': 2.384185791015625e-07, 'max_socket_m': 6.848052318737541e-07, 'new_wood': 110, 'new_leaves': 657, 'fresh_wood_id_start': 1615, 'bud_id': 1601, 'bud_slot': 6, 'wound_slot': 8, 'anchor_world': [0.2690427601337433, -0.32749155163764954, 1.195388913154602], 'wound_world': [0.27089986205101013, -0.2694883644580841, 1.5700417757034302], 'fresh_leaf_id_start': 11377}, {'tree': 'open', 'goal': 'wide', 'intent': 2, 'seed': 17, 'candidate': 0, 'ticket': 820779, 'target_cm': (300, 0, 60), 'chosen_endpoint_cm': (300, 0, 60), 'end_error_m': 2.457562461863554e-07, 'max_socket_m': 1.0666567187412548e-06, 'new_wood': 115, 'new_leaves': 518, 'fresh_wood_id_start': 1005, 'bud_id': 1001, 'bud_slot': 9, 'wound_slot': 8, 'anchor_world': [0.2688283920288086, 0.304818332195282, 2.6149487495422363], 'wound_world': [0.4389621913433075, 0.27791154384613037, 2.322206974029541], 'fresh_leaf_id_start': 5528}, {'tree': 'lean', 'goal': 'wide', 'intent': 2, 'seed': 42, 'candidate': 46, 'ticket': 587589, 'target_cm': (300, 0, 60), 'chosen_endpoint_cm': (220, -92, 140), 'end_error_m': 5.960464477539063e-08, 'max_socket_m': 1.066240299940009e-06, 'new_wood': 84, 'new_leaves': 283, 'fresh_wood_id_start': 914, 'bud_id': 903, 'bud_slot': 10, 'wound_slot': 11, 'anchor_world': [0.3258463740348816, -0.5650336146354675, 2.2701525688171387], 'wound_world': [0.3654943108558655, -0.5000770092010498, 2.4866371154785156], 'fresh_leaf_id_start': 3756}]
+
+Blender quit

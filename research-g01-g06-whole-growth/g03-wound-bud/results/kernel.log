@@ -1,0 +1,1 @@
+{'trees': 3, 'eligible_buds': {'broad': 9, 'open': 9, 'lean': 12}, 'wound_slots': {'broad': 8, 'open': 8, 'lean': 11}, 'fixtures': 12, 'candidate_rotation_checks': 207360, 'draws': 6144, 'negative_candidate_checks': 720, 'easy_stages': [8, 8, 8], 'zero_stages': [0, 0, 0]}

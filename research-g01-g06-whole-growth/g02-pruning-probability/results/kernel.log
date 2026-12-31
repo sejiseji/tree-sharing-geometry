@@ -1,0 +1,37 @@
+broad cut wide 0 0.09370917009436244
+broad cut wide 2 0.6242121396956474
+broad cut upright 0 0.0033719728130567716
+broad cut upright 2 0.26184357481322446
+broad two_cuts wide 0 0.08449857790577286
+broad two_cuts wide 2 0.6242121396956474
+broad two_cuts upright 0 0.003040544560935845
+broad two_cuts upright 2 0.25992841957966684
+broad uncut wide 0 no growth
+broad uncut wide 2 no growth
+broad uncut upright 0 no growth
+broad uncut upright 2 no growth
+open cut wide 0 0.05611065662638727
+open cut wide 2 0.593311926741887
+open cut upright 0 0.11745377397543812
+open cut upright 2 0.6807867968300759
+open two_cuts wide 0 0.05611065662638727
+open two_cuts wide 2 0.593311926741887
+open two_cuts upright 0 0.11745377397543812
+open two_cuts upright 2 0.6807867968300759
+open uncut wide 0 no growth
+open uncut wide 2 no growth
+open uncut upright 0 no growth
+open uncut upright 2 no growth
+lean cut wide 0 0.06082526204059971
+lean cut wide 2 0.593311926741887
+lean cut upright 0 0.2260280394498253
+lean cut upright 2 0.7979917718429678
+lean two_cuts wide 0 0.04924907457177531
+lean two_cuts wide 2 0.593311926741887
+lean two_cuts upright 0 0.19086890515483698
+lean two_cuts upright 2 0.7573190821475361
+lean uncut wide 0 no growth
+lean uncut wide 2 no growth
+lean uncut upright 0 no growth
+lean uncut upright 2 no growth
+PASS {'fixtures': 36, 'candidate_scores': 1728, 'equivariance_candidate_checks': 41472, 'samples': 18432, 'cache_classes': 24, 'fixed_world_negative': True}
