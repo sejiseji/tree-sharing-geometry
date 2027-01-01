@@ -6,6 +6,27 @@
 
 **群拡張・剪定・全木共通成長時計（研究版）** — 3個体の25,628器官、23,125切断位置、4世代の再成長、残存樹冠と剪定系譜の同時生育を段階的に実証。G05では残存10主枝を含む85新枝、680成長許可を独立照合。G06では3個体の剪定・残存系譜を30世代まで追跡。実植物の較正・全体系の統合は未実施。 [動画・結果](https://sejiseji.github.io/tree-sharing-geometry/#whole-growth) · [定義と再現](research-g01-g06-whole-growth/README.ja.md)
 
+<!-- research-presentation-summary -->
+
+## 研究の要点
+
+**樹形の共通構造と、個体固有の成長・観測を分ける。**
+
+| 確認したこと・限界 | 内容 |
+|---|---|
+| 証左・条件 | G06：異なる3個体を30世代、1,100接続で独立照合。G08：12条件・288時刻で直接・共有・逆列挙が一致。 [固定版の証左](https://github.com/sejiseji/tree-sharing-geometry/blob/820120cb2aef08ea74d9b82c4fb5f1da61813a18/research-g08-real-anchors/README.ja.md) |
+| 適用限界 | 有限モデルの検証。実植物の成長率・生理、連続3D衝突、一般的な速度向上は未保証。 |
+
+[![共有計算の概念図](docs/presentation/overview-ja.svg)](https://sejiseji.github.io/tree-sharing-geometry/index.html#research-model)
+
+*概念図：共有する規則と個体の状態を分離する。G06・G08は別々の有限検証である。*
+
+[図と動画を読む](https://sejiseji.github.io/tree-sharing-geometry/index.html#whole-growth) · [検証と限界](https://sejiseji.github.io/tree-sharing-geometry/index.html#g08) · [定義と構成](https://sejiseji.github.io/tree-sharing-geometry/index.html#research)
+
+[資料設計の方針・参考資料](docs/PRESENTATION-DESIGN.md)
+
+<!-- /research-presentation-summary -->
+
 [![G07 同一尺度の有限モデル比較](docs/media/g07/comparison.png)](https://sejiseji.github.io/tree-sharing-geometry/#g07)
 
 **G07：ゲーム活用からの展開研究** — 初期枝と新枝の肥大、共同資源・空間解決、反復剪定を共通時計へ統合。3合成樹形×資源2条件×剪定時刻2条件の288時刻で直接・共有・逆列挙の全履歴一致。十分な資源の6条件で再剪定と再成長が成立し、有限資源では24時刻内に未成立。独立360時刻、Lean14補題＋5例。2D整数模式モデルであり、実植物・3D衝突・実時間高速化・ゲームへの新方式統合は未検証。 [図と結果](https://sejiseji.github.io/tree-sharing-geometry/#g07) · [定義・再現](research-g07-frozen-growth/README.ja.md)

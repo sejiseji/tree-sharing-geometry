@@ -1,0 +1,57 @@
+{
+  "key": "tree",
+  "accent": "#3b6a43",
+  "tint": "#eff5ee",
+  "section": "whole-growth",
+  "media": "long-growth-preview.gif",
+  "ja": {
+    "claim": "樹形の共通構造と、個体固有の成長・観測を分ける。",
+    "proof": "G06：異なる3個体を30世代、1,100接続で独立照合。G08：12条件・288時刻で直接・共有・逆列挙が一致。",
+    "limit": "有限モデルの検証。実植物の成長率・生理、連続3D衝突、一般的な速度向上は未保証。",
+    "evidence": "#g08",
+    "details": "#research",
+    "steps": [
+      [
+        "入力",
+        "樹形・環境・剪定・視点"
+      ],
+      [
+        "共有",
+        "器官構造、成長時計、観測契約"
+      ],
+      [
+        "個別化",
+        "個体の履歴・形状・描画を選択"
+      ]
+    ],
+    "flow_caption": "概念図：共有する規則と個体の状態を分離する。G06・G08は別々の有限検証である。",
+    "fixed_evidence": "https://github.com/sejiseji/tree-sharing-geometry/blob/820120cb2aef08ea74d9b82c4fb5f1da61813a18/research-g08-real-anchors/README.ja.md",
+    "visual_source": "https://github.com/sejiseji/tree-sharing-geometry/blob/820120cb2aef08ea74d9b82c4fb5f1da61813a18/research-g01-g06-whole-growth/g06-thirty-generations/README.ja.md",
+    "comparison_scope": "G06の抜粋実描画。G08の接続試験は別検証。"
+  },
+  "en": {
+    "claim": "Separate reusable tree structure from individual growth and observation.",
+    "proof": "G06 independently checked 1,100 connections across 30 generations of three individuals. G08 matched direct, shared and reverse enumeration over 12 conditions and 288 times.",
+    "limit": "Finite model evidence only. Plant growth rates and physiology, continuous 3D collision and general speedup are not guaranteed.",
+    "evidence": "#g08",
+    "details": "#research",
+    "steps": [
+      [
+        "Input",
+        "Tree shapes, environment, pruning and viewpoint"
+      ],
+      [
+        "Share",
+        "Organ structure, growth clock, observation contract"
+      ],
+      [
+        "Individualize",
+        "Select individual history, geometry and rendering"
+      ]
+    ],
+    "flow_caption": "Concept diagram: separate reusable rules from individual states. G06 and G08 are distinct finite tests.",
+    "fixed_evidence": "https://github.com/sejiseji/tree-sharing-geometry/blob/820120cb2aef08ea74d9b82c4fb5f1da61813a18/research-g08-real-anchors/README.md",
+    "visual_source": "https://github.com/sejiseji/tree-sharing-geometry/blob/820120cb2aef08ea74d9b82c4fb5f1da61813a18/research-g01-g06-whole-growth/g06-thirty-generations/README.md",
+    "comparison_scope": "G06 render excerpt; the G08 attachment test is separate."
+  }
+}

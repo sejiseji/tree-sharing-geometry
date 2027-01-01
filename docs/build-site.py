@@ -222,3 +222,7 @@ for ja in [True,False]:
 <footer>{link(G,'GitHub')} · {github('LICENSE','MIT')} · {link(alternate,langtext)} · {t('実描画と概念図を区別しています。','Actual renders are distinguished from conceptual diagrams.')}</footer>
 <script src="site.js" defer></script><script src="watch.js" defer></script></body></html>'''
  (P/t('index.html','index.en.html')).write_text(page)
+
+# Presentation layer: preserve original figures, data and anchors.
+from presentation import restyle_site
+restyle_site(Path(__file__).resolve().parent)
